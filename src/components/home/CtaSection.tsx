@@ -104,7 +104,7 @@ export function CtaSection() {
                 </h4>
 
                 {/* Email Channel with Blue Circle Icon */}
-                <div className="flex items-center gap-4">
+                <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-full bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-md">
                     <Mail className="w-5 h-5" />
                   </div>
@@ -112,17 +112,22 @@ export function CtaSection() {
                     <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">
                       Official Email
                     </p>
-                    <a
-                      href={`mailto:${COMPANY_DETAILS.contact.email}`}
-                      className="text-sm sm:text-base font-semibold text-slate-900 hover:text-blue-600 transition-colors"
-                    >
-                      {COMPANY_DETAILS.contact.email}
-                    </a>
+                    <div className="flex flex-col gap-0.5">
+                      {COMPANY_DETAILS.contact.emails.map((emailAddr) => (
+                        <a
+                          key={emailAddr}
+                          href={`mailto:${emailAddr}`}
+                          className="text-sm sm:text-base font-semibold text-slate-900 hover:text-blue-600 transition-colors break-all"
+                        >
+                          {emailAddr}
+                        </a>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
                 {/* Phone Channels with Blue Circle Icon */}
-                <div className="flex items-center gap-4">
+                <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-full bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-md">
                     <Phone className="w-5 h-5" />
                   </div>
@@ -130,20 +135,18 @@ export function CtaSection() {
                     <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">
                       Direct Hotlines
                     </p>
-                    <div className="flex flex-wrap items-center gap-2 text-sm sm:text-base font-semibold text-slate-900">
-                      <a
-                        href={`tel:${COMPANY_DETAILS.contact.phone}`}
-                        className="hover:text-blue-600 transition-colors"
-                      >
-                        {COMPANY_DETAILS.contact.phoneDisplay}
-                      </a>
-                      <span className="text-slate-300">|</span>
-                      <a
-                        href="tel:+919986666633"
-                        className="hover:text-blue-600 transition-colors"
-                      >
-                        +91 99866 66633
-                      </a>
+                    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm sm:text-base font-semibold text-slate-900">
+                      {COMPANY_DETAILS.contact.phones.map((p, idx) => (
+                        <React.Fragment key={p.raw}>
+                          {idx > 0 && <span className="text-slate-300">|</span>}
+                          <a
+                            href={`tel:${p.raw}`}
+                            className="hover:text-blue-600 transition-colors whitespace-nowrap"
+                          >
+                            {p.display}
+                          </a>
+                        </React.Fragment>
+                      ))}
                     </div>
                   </div>
                 </div>

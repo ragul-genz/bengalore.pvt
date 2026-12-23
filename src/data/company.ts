@@ -74,9 +74,18 @@ export const COMPANY_DETAILS = {
   description:
     "New Link Technologies Bangalore Pvt. Ltd. is an integrated technology solutions provider delivering enterprise IT systems, hardware, software, digital infrastructure, and technology consulting for modern businesses, universities, and government bodies.",
   contact: {
-    phone: "+91 9535314141",
+    phone: "+919535314141",
     phoneDisplay: "+91 95353 14141",
-    email: "girish.mg@newlinktec.com",
+    phones: [
+      { display: "+91 95359 63131", raw: "+919535963131" },
+      { display: "+91 95353 14141", raw: "+919535314141" },
+      { display: "+91 95356 31616", raw: "+919535631616" },
+    ],
+    email: "sales-support@newlinktec.com",
+    emails: [
+      "sales-support@newlinktec.com",
+      "girish.mg@newlinktec.com",
+    ],
     address: {
       line1: "No. 12/1, 1st Floor,",
       line2: "11th 'B' Main Road, 36th Cross,",

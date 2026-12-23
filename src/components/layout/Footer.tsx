@@ -101,30 +101,36 @@ export function Footer() {
                 </div>
 
                 {/* Phone */}
-                <div className="flex items-center gap-3">
-                  <Phone className="w-4 h-4 text-brand-blue shrink-0" />
-                  <div>
+                <div className="flex items-start gap-3">
+                  <Phone className="w-4 h-4 text-brand-blue shrink-0 mt-1" />
+                  <div className="space-y-0.5">
                     <p className="text-[11px] text-slate-400">Direct Contact</p>
-                    <a
-                      href={`tel:${COMPANY_DETAILS.contact.phone}`}
-                      className="font-medium text-white hover:text-blue-300 transition-colors"
-                    >
-                      {COMPANY_DETAILS.contact.phoneDisplay}
-                    </a>
+                    {COMPANY_DETAILS.contact.phones.map((p) => (
+                      <a
+                        key={p.raw}
+                        href={`tel:${p.raw}`}
+                        className="block font-medium text-white hover:text-blue-300 transition-colors"
+                      >
+                        {p.display}
+                      </a>
+                    ))}
                   </div>
                 </div>
 
                 {/* Email */}
-                <div className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-brand-blue shrink-0" />
-                  <div>
+                <div className="flex items-start gap-3">
+                  <Mail className="w-4 h-4 text-brand-blue shrink-0 mt-1" />
+                  <div className="space-y-0.5">
                     <p className="text-[11px] text-slate-400">Official Correspondence</p>
-                    <a
-                      href={`mailto:${COMPANY_DETAILS.contact.email}`}
-                      className="font-medium text-white hover:text-blue-300 transition-colors break-all"
-                    >
-                      {COMPANY_DETAILS.contact.email}
-                    </a>
+                    {COMPANY_DETAILS.contact.emails.map((emailAddr) => (
+                      <a
+                        key={emailAddr}
+                        href={`mailto:${emailAddr}`}
+                        className="block font-medium text-white hover:text-blue-300 transition-colors break-all"
+                      >
+                        {emailAddr}
+                      </a>
+                    ))}
                   </div>
                 </div>
               </div>

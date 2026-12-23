@@ -22,7 +22,7 @@ import { COMPANY_DETAILS } from "@/data/company";
 export const metadata: Metadata = {
   title: "Contact Us | Rajajinagar Office, Bangalore",
   description:
-    "Connect with New Link Technologies Bangalore Pvt. Ltd. at No. 12/1, 1st Floor, 11th 'B' Main Road, Rajajinagar, Bangalore. Phone: +91 9535314141, Email: girish.mg@newlinktec.com.",
+    "Connect with New Link Technologies Bangalore Pvt. Ltd. at No. 12/1, 1st Floor, 11th 'B' Main Road, Rajajinagar, Bangalore. Phone: +91 95359 63131, +91 95353 14141, +91 95356 31616, Email: sales-support@newlinktec.com.",
   alternates: {
     canonical: "/contact",
   },
@@ -118,7 +118,8 @@ export default function ContactPage() {
               <h3 className="text-xl sm:text-2xl font-extrabold font-heading tracking-tight text-white">
                 Direct Calls
               </h3>
-              <p className="text-xs text-slate-300 font-mono mt-1">+91 95353 14141</p>
+              <p className="text-xs text-slate-300 font-mono mt-1">+91 95359 63131 &bull; +91 95353 14141</p>
+              <p className="text-xs text-slate-300 font-mono mt-0.5">+91 95356 31616</p>
             </div>
 
             <div className="bg-white rounded-3xl p-6 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[140px]">
@@ -219,34 +220,40 @@ export default function ContactPage() {
                   </div>
 
                   {/* Telephone with Click-to-Call */}
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-start gap-3">
                     <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#DC2626] shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
-                    <div>
+                    <div className="space-y-0.5">
                       <p className="text-[10px] font-mono uppercase text-slate-400">Direct Telephone</p>
-                      <a
-                        href={`tel:${COMPANY_DETAILS.contact.phone}`}
-                        className="text-sm font-bold font-mono text-white hover:text-blue-300 transition-colors"
-                      >
-                        {COMPANY_DETAILS.contact.phoneDisplay}
-                      </a>
+                      {COMPANY_DETAILS.contact.phones.map((p) => (
+                        <a
+                          key={p.raw}
+                          href={`tel:${p.raw}`}
+                          className="block text-sm font-bold font-mono text-white hover:text-blue-300 transition-colors"
+                        >
+                          {p.display}
+                        </a>
+                      ))}
                     </div>
                   </div>
 
                   {/* Email with mailto */}
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-start gap-3">
                     <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#DC2626] shrink-0">
                       <Mail className="w-4 h-4" />
                     </div>
-                    <div>
-                      <p className="text-[10px] font-mono uppercase text-slate-400">Official Tender &amp; Inquiries</p>
-                      <a
-                        href={`mailto:${COMPANY_DETAILS.contact.email}`}
-                        className="text-sm font-bold font-mono text-white hover:text-blue-300 transition-colors break-all"
-                      >
-                        {COMPANY_DETAILS.contact.email}
-                      </a>
+                    <div className="space-y-0.5">
+                      <p className="text-[10px] font-mono uppercase text-slate-400">Official Tender &amp; Sales Support</p>
+                      {COMPANY_DETAILS.contact.emails.map((emailAddr) => (
+                        <a
+                          key={emailAddr}
+                          href={`mailto:${emailAddr}`}
+                          className="block text-sm font-bold font-mono text-white hover:text-blue-300 transition-colors break-all"
+                        >
+                          {emailAddr}
+                        </a>
+                      ))}
                     </div>
                   </div>
 
