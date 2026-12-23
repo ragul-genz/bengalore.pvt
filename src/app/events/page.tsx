@@ -73,6 +73,16 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
         image: "/events/kannadotsava/marathon-crowd-2026.jpg",
       },
       {
+        title: "Ceremonial Lamp Lighting & Inauguration",
+        caption: "Inaugural lamp lighting ceremony with dignitaries, Raksana Foundation, and New Link Technologies leadership.",
+        image: "/events/kannadotsava/marathon-inauguration-2026.jpg",
+      },
+      {
+        title: "Marathon Winners & Trophy Honors",
+        caption: "Podium finishers receiving commemorative trophies and medals on the Kannadotsava Marathon stage.",
+        image: "/events/kannadotsava/marathon-winners-2026.jpg",
+      },
+      {
         title: "Community Runners Assembly",
         caption: "Vibrant assembly of participants celebrating Kannada unity at Bangalore University campus.",
         image: "/events/kannadotsava/hero-group.webp",
