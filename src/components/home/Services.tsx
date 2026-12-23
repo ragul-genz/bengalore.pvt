@@ -70,7 +70,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "auditorium-solutions",
     client: "Institutional Auditoriums & Executive Boardrooms",
     specs: "Acoustic Tuning • Automated DSP Switching • 4K Laser Projection",
-    image: "/clients/photos/sjbit-lab-setup.jpg",
+    image: "/services/auditorium-led-hall.jpg",
   },
   {
     number: "07.",
@@ -79,7 +79,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "hardware-solutions",
     client: "State Government & Public Sector Undertakings",
     specs: "HP Enterprise & Dell PowerEdge • SAN Storage Arrays • VMware",
-    image: "/clients/photos/sjbit-rack-inspection.jpg",
+    image: "/services/data-centre-monitoring.jpg",
   },
   {
     number: "08.",

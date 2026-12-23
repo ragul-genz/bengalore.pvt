@@ -198,5 +198,19 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     image: "/projects/project-sjbit-campus-fiber.png",
     caption: "Official handover and felicitation ceremony for 14-building campus networking at SJB Institute of Technology.",
   },
+  {
+    id: "gal-12",
+    title: "Turnkey EPC Infrastructure Site Supervision",
+    category: "Turnkey EPC",
+    image: "/projects/turnkey-epc-site-engineer.jpg",
+    caption: "On-site civil and infrastructure engineering supervision for institutional and campus turnkey deployments.",
+  },
+  {
+    id: "gal-13",
+    title: "Civil & Infrastructure Blueprint Survey",
+    category: "Turnkey EPC",
+    image: "/projects/turnkey-epc-blueprint-survey.jpg",
+    caption: "Precision laser-level site surveying, architectural blueprint planning, and structural readiness inspection.",
+  },
 ];
 

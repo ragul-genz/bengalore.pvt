@@ -55,7 +55,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Auditorium Solutions",
     tag: "Large Venue AV",
     iconName: "Presentation",
-    image: "/services/auditorium-solutions.png",
+    image: "/services/auditorium-led-hall.jpg",
     shortDescription:
       "Turnkey auditorium integration including acoustic wall paneling, false ceilings, stage lighting, pro sound, and large-format projection.",
     fullDescription:
@@ -164,7 +164,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Networking and Cabling",
     tag: "Core Infrastructure",
     iconName: "Network",
-    image: "/services/networking-cabling.png",
+    image: "/services/networking-cabling-rack.jpg",
     diagramImage: "/services/optical-fiber-infrastructure.png",
     brands: ["D-Link", "Belden", "3M", "Molex", "Cisco"],
     shortDescription:
@@ -194,7 +194,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Data Centre Solutions",
     tag: "Mission-Critical",
     iconName: "Server",
-    image: "/services/data-centre.png",
+    image: "/services/data-centre-monitoring.jpg",
     diagramImage: "/projects/project-modular-datacenter.png",
     shortDescription:
       "Modular data centre design, server rack infrastructure, precision cooling, power redundancy, and turnkey commissioning for enterprise computing.",
