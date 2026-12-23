@@ -361,7 +361,21 @@ export default function ProjectsPage() {
                 y={18}
                 className="group relative rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-md hover:border-[#2563EB] hover:shadow-xl transition-all duration-300"
               >
-                <div className="relative aspect-4/3 w-full overflow-hidden bg-black/60">
+                <div
+                  className={`relative aspect-4/3 w-full overflow-hidden ${
+                    item.isPortrait ? "bg-[#0B1F3A]" : "bg-black/60"
+                  }`}
+                >
+                  {item.isPortrait && (
+                    <Image
+                      src={item.image}
+                      alt=""
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      aria-hidden="true"
+                      className="object-cover object-top blur-xl scale-110 opacity-40 pointer-events-none"
+                    />
+                  )}
                   <Image
                     src={item.image}
                     alt={item.title}
@@ -373,7 +387,9 @@ export default function ProjectsPage() {
                       item.image.includes("standards") ||
                       item.image.includes("cert")
                         ? "object-contain p-4 group-hover:scale-105 transition-transform duration-700"
-                        : "object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                        : item.isPortrait
+                        ? "object-contain object-center group-hover:scale-105 transition-transform duration-700"
+                        : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                     }
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-85 group-hover:opacity-95 transition-opacity pointer-events-none" />

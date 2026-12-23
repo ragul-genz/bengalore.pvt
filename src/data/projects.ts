@@ -17,6 +17,7 @@ export interface GalleryItem {
   category: string;
   image: string;
   caption: string;
+  isPortrait?: boolean;
 }
 
 export const PROJECTS_DATA: ProjectItem[] = [
@@ -204,6 +205,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Turnkey EPC",
     image: "/projects/turnkey-epc-site-engineer.jpg",
     caption: "On-site civil and infrastructure engineering supervision for institutional and campus turnkey deployments.",
+    isPortrait: true,
   },
   {
     id: "gal-13",
@@ -211,6 +213,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Turnkey EPC",
     image: "/projects/turnkey-epc-blueprint-survey.jpg",
     caption: "Precision laser-level site surveying, architectural blueprint planning, and structural readiness inspection.",
+    isPortrait: true,
   },
   {
     id: "gal-14",
@@ -218,6 +221,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Data Centre",
     image: "/projects/datacenter-aisle-corridor.jpg",
     caption: "Symmetrical high-density server aisle with overhead cable trays and precision climate control.",
+    isPortrait: true,
   },
   {
     id: "gal-15",
@@ -225,6 +229,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Data Centre",
     image: "/projects/modular-datacenter-racks.jpg",
     caption: "Integrated 42U server rack enclosures with smart PDU power distribution and status lighting.",
+    isPortrait: true,
   },
   {
     id: "gal-16",
@@ -232,6 +237,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Networking",
     image: "/projects/fiber-patch-matrix.jpg",
     caption: "Enterprise core switch interconnects with high-throughput optical fiber patch cords.",
+    isPortrait: true,
   },
   {
     id: "gal-17",
@@ -239,6 +245,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "IT & Software",
     image: "/projects/enterprise-workstation-analytics.jpg",
     caption: "Modern executive workstation setup with real-time operational analytics and endpoint integration.",
+    isPortrait: true,
   },
   {
     id: "gal-18",
@@ -253,6 +260,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Consulting",
     image: "/projects/technology-connecting-values.jpg",
     caption: "Connecting engineering expertise with next-generation digital infrastructure under 'Connecting Values'.",
+    isPortrait: true,
   },
   {
     id: "gal-20",
@@ -260,6 +268,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Consulting",
     image: "/projects/digital-consulting-analytics.jpg",
     caption: "Data-driven enterprise strategy, analytics, and digital growth consulting.",
+    isPortrait: true,
   },
   {
     id: "gal-21",
@@ -274,6 +283,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Auditorium AV",
     image: "/projects/auditorium-stage-lighting.jpg",
     caption: "Full-venue acoustic engineering, line-array sound, and concert-grade stage lighting.",
+    isPortrait: true,
   },
   {
     id: "gal-23",
@@ -281,6 +291,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Interior & AV",
     image: "/projects/smart-interior-ceiling-design.jpg",
     caption: "Integrated false ceiling lighting, acoustic wall paneling, and executive display units.",
+    isPortrait: true,
   },
   {
     id: "gal-24",
@@ -288,6 +299,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Turnkey EPC",
     image: "/projects/architectural-master-planning.jpg",
     caption: "End-to-end structural conceptualization and smart campus infrastructure planning.",
+    isPortrait: true,
   },
   {
     id: "gal-25",
@@ -295,6 +307,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Event AV",
     image: "/projects/corporate-convention-led-wall.jpg",
     caption: "Turnkey truss lighting, widescreen LED backdrop, and conference audio for large corporate gatherings.",
+    isPortrait: true,
   },
   {
     id: "gal-26",
@@ -302,6 +315,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Software & AI",
     image: "/projects/ai-automation-robot.jpg",
     caption: "Next-generation AI-assisted monitoring, predictive maintenance, and automated system operations.",
+    isPortrait: true,
   },
   {
     id: "gal-27",
@@ -309,6 +323,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Turnkey EPC",
     image: "/projects/smart-city-blueprint.jpg",
     caption: "Integrated smart building architecture, high-rise digital backbones, and urban campus planning.",
+    isPortrait: true,
   },
   {
     id: "gal-28",
@@ -323,6 +338,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Hardware",
     image: "/projects/enterprise-hardware-processor.jpg",
     caption: "High-performance processor, server motherboard, and enterprise computing hardware integration.",
+    isPortrait: true,
   },
   {
     id: "gal-30",
@@ -428,6 +444,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "IT & Software",
     image: "/projects/enterprise-super-app-ui.jpg",
     caption: "Unified mobile enterprise applications for smart campus operations, healthcare, and facility automation.",
+    isPortrait: true,
   },
   {
     id: "gal-45",
@@ -435,6 +452,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Clean Energy",
     image: "/projects/solar-inverter-battery-bank.jpg",
     caption: "Wall-mounted hybrid solar inverter with rack-mounted lithium battery energy storage and AC/DC protection.",
+    isPortrait: true,
   },
   {
     id: "gal-46",
@@ -449,6 +467,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Networking",
     image: "/projects/brocade-core-switching-racks.jpg",
     caption: "Color-coded Cat6A and optical fiber trunk dressing across enterprise core and distribution switches.",
+    isPortrait: true,
   },
   {
     id: "gal-48",
@@ -456,6 +475,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Clean Energy",
     image: "/projects/rooftop-solar-pv-sunset.jpg",
     caption: "Large-scale grid-tied rooftop photovoltaic arrays engineered for high-yield institutional clean power.",
+    isPortrait: true,
   },
   {
     id: "gal-49",
@@ -463,6 +483,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Hardware",
     image: "/projects/gpu-compute-server-stack.jpg",
     caption: "Multi-node high-performance compute and GPU server chassis engineered for AI and enterprise workloads.",
+    isPortrait: true,
   },
   {
     id: "gal-50",
@@ -477,6 +498,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "IT & Software",
     image: "/projects/digital-connectivity-mobility.jpg",
     caption: "Connected enterprise platforms, cloud collaboration, and multi-channel digital engagement.",
+    isPortrait: true,
   },
   {
     id: "gal-52",
@@ -484,6 +506,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Power & Electrical",
     image: "/projects/substation-hv-cable-termination.jpg",
     caption: "Heavy-duty armored HV/LV power cable terminations and outdoor substation switchgear.",
+    isPortrait: true,
   },
   {
     id: "gal-53",
@@ -491,6 +514,44 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     category: "Data Centre",
     image: "/projects/datacenter-blue-patch-aisle.jpg",
     caption: "Symmetrical cold-aisle server containment with overhead fiber trays and uniform blue Cat6A patching.",
+  },
+  {
+    id: "gal-54",
+    title: "Android & Enterprise Mobility Solutions",
+    category: "IT & Software",
+    image: "/projects/android-enterprise-mobility.jpg",
+    caption: "Custom mobile applications, device management, and enterprise Android ecosystems.",
+    isPortrait: true,
+  },
+  {
+    id: "gal-55",
+    title: "Mission-Critical Server Aisle & Telemetry",
+    category: "Data Centre",
+    image: "/projects/server-aisle-telemetry.jpg",
+    caption: "Real-time environmental monitoring, rack telemetry, and high-availability server corridors.",
+    isPortrait: true,
+  },
+  {
+    id: "gal-56",
+    title: "Live Event Production & AV Stage Management",
+    category: "Event AV",
+    image: "/projects/event-production-checklist.jpg",
+    caption: "On-site technical direction, acoustic checks, and live stage cue management.",
+  },
+  {
+    id: "gal-57",
+    title: "Industrial EPC Engineering & Infrastructure",
+    category: "Turnkey EPC",
+    image: "/projects/industrial-epc-engineer.jpg",
+    caption: "End-to-end engineering, procurement, and commissioning for large-scale industrial facilities.",
+  },
+  {
+    id: "gal-58",
+    title: "MEP, HVAC & 3D BIM Infrastructure Planning",
+    category: "Turnkey EPC",
+    image: "/projects/mep-bim-engineering-team.jpg",
+    caption: "Collaborative 3D BIM modeling for mechanical, electrical, plumbing, and network ducting.",
+    isPortrait: true,
   },
 ];
 

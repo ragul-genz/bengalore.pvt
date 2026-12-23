@@ -168,13 +168,27 @@ export default function ServicesPage() {
               >
                 <div>
                   {/* Image */}
-                  <div className="relative aspect-16/10 w-full overflow-hidden bg-slate-900 border-b border-slate-200">
+                  <div className="relative aspect-16/10 w-full overflow-hidden bg-[#0B1F3A] border-b border-slate-200">
+                    {service.isPortrait && (
+                      <Image
+                        src={service.image}
+                        alt=""
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        aria-hidden="true"
+                        className="object-cover object-center blur-xl scale-110 opacity-40 pointer-events-none"
+                      />
+                    )}
                     <Image
                       src={service.image}
                       alt={service.title}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                      className={
+                        service.isPortrait
+                          ? "object-contain object-center group-hover:scale-105 transition-transform duration-700"
+                          : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
+                      }
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 pointer-events-none" />
 

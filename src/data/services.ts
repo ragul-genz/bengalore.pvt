@@ -5,6 +5,7 @@ export interface ServiceItem {
   fullDescription: string;
   iconName: string;
   image: string;
+  isPortrait?: boolean;
   diagramImage?: string;
   tag: string;
   brands?: string[];
@@ -56,6 +57,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     tag: "Large Venue AV",
     iconName: "Presentation",
     image: "/services/auditorium-led-hall.jpg",
+    isPortrait: true,
     shortDescription:
       "Turnkey auditorium integration including acoustic wall paneling, false ceilings, stage lighting, pro sound, and large-format projection.",
     fullDescription:
@@ -165,6 +167,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     tag: "Core Infrastructure",
     iconName: "Network",
     image: "/services/networking-cabling-rack.jpg",
+    isPortrait: true,
     diagramImage: "/services/optical-fiber-infrastructure.png",
     brands: ["D-Link", "Belden", "3M", "Molex", "Cisco"],
     shortDescription:
@@ -195,6 +198,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     tag: "Mission-Critical",
     iconName: "Server",
     image: "/services/data-centre-monitoring.jpg",
+    isPortrait: true,
     diagramImage: "/projects/project-modular-datacenter.png",
     shortDescription:
       "Modular data centre design, server rack infrastructure, precision cooling, power redundancy, and turnkey commissioning for enterprise computing.",
@@ -222,6 +226,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     tag: "Energy & Fire Safety",
     iconName: "Sun",
     image: "/services/solar-pv-closeup.jpg",
+    isPortrait: true,
     diagramImage: "/services/fire-safety-equipment-oem.png",
     brands: ["Bosch", "Honeywell", "Agni Protection", "ITI Limited"],
     shortDescription:

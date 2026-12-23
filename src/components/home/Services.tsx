@@ -15,6 +15,7 @@ interface ServiceItemData {
   client: string;
   specs: string;
   image: string;
+  isPortrait?: boolean;
 }
 
 const SERVICES_SPLIT_LIST: ServiceItemData[] = [
@@ -53,6 +54,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     client: "NAAC Bangalore (Executed through ITI Limited)",
     specs: "220 kWp Solar PV Array • Tier-1 Inverters • Net-Metering Compliant",
     image: "/services/solar-engineer-install.jpg",
+    isPortrait: true,
   },
   {
     number: "05.",
@@ -62,6 +64,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     client: "State Technical Directorate Facility, Bangalore",
     specs: "Fluke Certified • Color-Coded Trunk Dressing • 42U Server Enclosures",
     image: "/projects/fiber-patch-matrix.jpg",
+    isPortrait: true,
   },
   {
     number: "06.",
@@ -71,6 +74,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     client: "Institutional Auditoriums & Executive Boardrooms",
     specs: "Acoustic Tuning • Automated DSP Switching • 4K Laser Projection",
     image: "/services/auditorium-led-hall.jpg",
+    isPortrait: true,
   },
   {
     number: "07.",
@@ -80,6 +84,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     client: "State Government & Public Sector Undertakings",
     specs: "HP Enterprise & Dell PowerEdge • SAN Storage Arrays • VMware",
     image: "/services/data-centre-monitoring.jpg",
+    isPortrait: true,
   },
   {
     number: "08.",
@@ -139,15 +144,29 @@ export function Services() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.98 }}
                 transition={{ duration: 0.35, ease: CINEMATIC_EASE }}
-                className="relative h-[260px] sm:h-[420px] lg:h-[540px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white/20 group"
+                className="relative h-[260px] sm:h-[420px] lg:h-[540px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white/20 group bg-[#090C15]"
               >
+                {activeService.isPortrait && (
+                  <Image
+                    src={activeService.image}
+                    alt=""
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 60vw"
+                    aria-hidden="true"
+                    className="object-cover object-center blur-xl scale-110 opacity-40 pointer-events-none"
+                  />
+                )}
                 <Image
                   src={activeService.image}
                   alt={activeService.title}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 60vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={
+                    activeService.isPortrait
+                      ? "object-contain object-center transition-transform duration-700 group-hover:scale-105"
+                      : "object-cover object-[center_20%] transition-transform duration-700 group-hover:scale-105"
+                  }
                 />
 
                 {/* Dark Vignette Overlay */}
