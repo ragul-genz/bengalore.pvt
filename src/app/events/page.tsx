@@ -43,6 +43,7 @@ interface EventCaseStudy {
     title: string;
     caption: string;
     image: string;
+    isPortrait?: boolean;
   }[];
 }
 
@@ -253,6 +254,7 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
         title: "Stage & Podium Full View",
         caption: "Complete stage setup with Grand Magrath lectern and presenter audio.",
         image: "/events/manufacturer-forum/forum-09-speaker-podium-2.jpg",
+        isPortrait: true,
       },
       {
         title: "Technical Keynote Briefing",
@@ -263,26 +265,31 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
         title: "Panel Moderator & Coordination",
         caption: "Session moderator equipped with wireless headset mic managing Q&A.",
         image: "/events/manufacturer-forum/forum-11-moderator.jpg",
+        isPortrait: true,
       },
       {
         title: "Program Leadership Address",
         caption: "Shankar AG (Director, Programs - Swasti) addressing forum participants.",
         image: "/events/manufacturer-forum/forum-12-speaker-shankar.jpg",
+        isPortrait: true,
       },
       {
         title: "Executive Podium Session",
         caption: "Keynote remarks from the Grand Magrath main stage.",
         image: "/events/manufacturer-forum/forum-13-speaker-podium-4.jpg",
+        isPortrait: true,
       },
       {
         title: "Expert Panel Discussion",
         caption: "Panelist sharing compliance perspectives during the interactive session.",
         image: "/events/manufacturer-forum/forum-14-panelist.jpg",
+        isPortrait: true,
       },
       {
         title: "Forum Participant Candid",
         caption: "International delegate participating in the Bangalore forum discussions.",
         image: "/events/manufacturer-forum/forum-01-delegate.jpg",
+        isPortrait: true,
       },
     ],
   },
@@ -545,7 +552,7 @@ export default function EventsPage() {
                           event.mainImage.includes("certificate") ||
                           event.mainImage.includes("medal")
                             ? "object-contain p-6 sm:p-10 bg-white group-hover:scale-105 transition-transform duration-700"
-                            : "object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                            : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                         }
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none" />
@@ -695,9 +702,21 @@ export default function EventsPage() {
                                 initial={{ opacity: 0, y: 15 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: idx * 0.08, duration: 0.4 }}
-                                className="group/photo relative aspect-4/3 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm hover:shadow-md cursor-pointer"
+                                className={`group/photo relative aspect-4/3 rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md cursor-pointer ${
+                                  photo.isPortrait ? "bg-[#0B1F3A]" : "bg-slate-100"
+                                }`}
                                 onClick={() => openLightbox(photo.image, photo.title, photo.caption)}
                               >
+                                {photo.isPortrait && (
+                                  <Image
+                                    src={photo.image}
+                                    alt=""
+                                    fill
+                                    sizes="(max-width: 640px) 100vw, 25vw"
+                                    aria-hidden="true"
+                                    className="object-cover object-top blur-xl scale-110 opacity-40 pointer-events-none"
+                                  />
+                                )}
                                 <Image
                                   src={photo.image}
                                   alt={photo.title}
@@ -706,10 +725,12 @@ export default function EventsPage() {
                                   className={
                                     isGraphicOrProduct
                                       ? "object-contain p-3.5 bg-white group-hover/photo:scale-105 transition-transform duration-500"
-                                      : "object-cover object-top group-hover/photo:scale-105 transition-transform duration-500"
+                                      : photo.isPortrait
+                                      ? "object-contain object-top group-hover/photo:scale-105 transition-transform duration-500"
+                                      : "object-cover object-[center_18%] group-hover/photo:scale-105 transition-transform duration-500"
                                   }
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-75 group-hover/photo:opacity-90 transition-opacity pointer-events-none" />
+                                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent opacity-75 group-hover/photo:opacity-90 transition-opacity pointer-events-none" />
 
                                 <div className="absolute bottom-2.5 left-3 right-3 text-white pointer-events-none">
                                   <p className="text-xs font-bold font-heading line-clamp-1 text-white">
