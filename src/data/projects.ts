@@ -254,5 +254,47 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     image: "/projects/technology-connecting-values.jpg",
     caption: "Connecting engineering expertise with next-generation digital infrastructure under 'Connecting Values'.",
   },
+  {
+    id: "gal-20",
+    title: "Digital Transformation & IT Consulting",
+    category: "Consulting",
+    image: "/projects/digital-consulting-analytics.jpg",
+    caption: "Data-driven enterprise strategy, analytics, and digital growth consulting.",
+  },
+  {
+    id: "gal-21",
+    title: "High-Availability Modular Server Racks",
+    category: "Data Centre",
+    image: "/projects/server-rack-infrastructure.jpg",
+    caption: "Enterprise server enclosure array with precision cooling and redundant power.",
+  },
+  {
+    id: "gal-22",
+    title: "Large-Scale Auditorium AV & Stage Lighting",
+    category: "Auditorium AV",
+    image: "/projects/auditorium-stage-lighting.jpg",
+    caption: "Full-venue acoustic engineering, line-array sound, and concert-grade stage lighting.",
+  },
+  {
+    id: "gal-23",
+    title: "Smart Interior Fit-Out & Acoustic Design",
+    category: "Interior & AV",
+    image: "/projects/smart-interior-ceiling-design.jpg",
+    caption: "Integrated false ceiling lighting, acoustic wall paneling, and executive display units.",
+  },
+  {
+    id: "gal-24",
+    title: "Architectural Engineering & Master Planning",
+    category: "Turnkey EPC",
+    image: "/projects/architectural-master-planning.jpg",
+    caption: "End-to-end structural conceptualization and smart campus infrastructure planning.",
+  },
+  {
+    id: "gal-25",
+    title: "Corporate Convention Hall & LED Wall Production",
+    category: "Event AV",
+    image: "/projects/corporate-convention-led-wall.jpg",
+    caption: "Turnkey truss lighting, widescreen LED backdrop, and conference audio for large corporate gatherings.",
+  },
 ];
 
