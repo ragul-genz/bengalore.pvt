@@ -221,7 +221,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Solar and Fire Safety Solutions",
     tag: "Energy & Fire Safety",
     iconName: "Sun",
-    image: "/projects/project-solar-naac.png",
+    image: "/services/solar-pv-closeup.jpg",
     diagramImage: "/services/fire-safety-equipment-oem.png",
     brands: ["Bosch", "Honeywell", "Agni Protection", "ITI Limited"],
     shortDescription:

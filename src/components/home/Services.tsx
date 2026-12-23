@@ -52,7 +52,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "solar-power-solutions",
     client: "NAAC Bangalore (Executed through ITI Limited)",
     specs: "220 kWp Solar PV Array • Tier-1 Inverters • Net-Metering Compliant",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
+    image: "/services/solar-engineer-install.jpg",
   },
   {
     number: "05.",
@@ -61,7 +61,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "structured-cabling",
     client: "State Technical Directorate Facility, Bangalore",
     specs: "Fluke Certified • Color-Coded Trunk Dressing • 42U Server Enclosures",
-    image: "/projects/project-color-patching-dressing.png",
+    image: "/projects/fiber-patch-matrix.jpg",
   },
   {
     number: "06.",

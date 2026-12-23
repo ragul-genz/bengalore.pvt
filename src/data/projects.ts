@@ -212,5 +212,47 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     image: "/projects/turnkey-epc-blueprint-survey.jpg",
     caption: "Precision laser-level site surveying, architectural blueprint planning, and structural readiness inspection.",
   },
+  {
+    id: "gal-14",
+    title: "Cold-Aisle Containment Data Centre Corridor",
+    category: "Data Centre",
+    image: "/projects/datacenter-aisle-corridor.jpg",
+    caption: "Symmetrical high-density server aisle with overhead cable trays and precision climate control.",
+  },
+  {
+    id: "gal-15",
+    title: "Modular Data Centre Enclosure Array",
+    category: "Data Centre",
+    image: "/projects/modular-datacenter-racks.jpg",
+    caption: "Integrated 42U server rack enclosures with smart PDU power distribution and status lighting.",
+  },
+  {
+    id: "gal-16",
+    title: "High-Speed Optical Fiber Patch Matrix",
+    category: "Networking",
+    image: "/projects/fiber-patch-matrix.jpg",
+    caption: "Enterprise core switch interconnects with high-throughput optical fiber patch cords.",
+  },
+  {
+    id: "gal-17",
+    title: "Enterprise Workstation & Analytics Deployment",
+    category: "IT & Software",
+    image: "/projects/enterprise-workstation-analytics.jpg",
+    caption: "Modern executive workstation setup with real-time operational analytics and endpoint integration.",
+  },
+  {
+    id: "gal-18",
+    title: "Enterprise AI & Software Integration Hub",
+    category: "Software & AI",
+    image: "/projects/ai-software-integration.jpg",
+    caption: "Intelligent automation workflows and multi-platform enterprise software integration.",
+  },
+  {
+    id: "gal-19",
+    title: "Human-Centric Technology & Consulting",
+    category: "Consulting",
+    image: "/projects/technology-connecting-values.jpg",
+    caption: "Connecting engineering expertise with next-generation digital infrastructure under 'Connecting Values'.",
+  },
 ];
 
