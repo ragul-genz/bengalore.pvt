@@ -50,11 +50,11 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
   {
     id: "kannadotsava-marathon",
     index: "001",
-    total: "003",
+    total: "004",
     title: "KANNADOTSAVA MARATHON 2026",
     nativeTitle: "ಕನ್ನಡೋತ್ಸವ ಮ್ಯಾರಥಾನ್ 2026",
     tagline: "3 KM Walk & 5 KM Run • Saturday, 19 December 2026 • Bangalore University Campus",
-    mainImage: "/events/kannadotsava/hero-group.webp",
+    mainImage: "/events/kannadotsava/marathon-crowd-2026.jpg",
     yearTag: "19 DEC 2026",
     description:
       "KANNADOTSAVA MARATHON 2026 IS MORE THAN A WALK OR RUN; IT IS A MASS COMMUNITY MOVEMENT (ಜನಾಂದೋಲನ) TO CELEBRATE, PROTECT, AND PROMOTE THE KANNADA LANGUAGE AND CULTURE. OPEN TO FAMILIES, STUDENTS, ATHLETES, AND CITIZENS OF ALL AGES. ನಮ್ಮ ಭಾಷೆ ನಮ್ಮ ಹೆಮ್ಮೆ, ನಮ್ಮ ಸಂಸ್ಕೃತಿ ನಮ್ಮ ಶಕ್ತಿ! ಎಲ್ಲರೂ ಕನ್ನಡವನ್ನೇ ಬಳಸಿ · ಕನ್ನಡ ಉಳಿಸಿ, ಬೆಳೆಸಿ, ಕಲಿಸಿ.",
@@ -67,6 +67,11 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
       "To promote Kannada as a language of knowledge, science, education, and technology",
     ],
     photos: [
+      {
+        title: "Kannadotsava Marathon 2026 Runners Assembly",
+        caption: "Thousands of enthusiastic participants celebrating Kannada unity at Bangalore University campus.",
+        image: "/events/kannadotsava/marathon-crowd-2026.jpg",
+      },
       {
         title: "Community Runners Assembly",
         caption: "Vibrant assembly of participants celebrating Kannada unity at Bangalore University campus.",
@@ -92,7 +97,7 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
   {
     id: "schedule-amenities",
     index: "002",
-    total: "003",
+    total: "004",
     title: "EVENT ITINERARY & RUNNER AMENITIES",
     nativeTitle: "ವೇಳಾಪಟ್ಟಿ & ಸವಲತ್ತುಗಳು",
     tagline: "Tentative Schedule • ₹1,250 All-Inclusive Runner Kit • Medals & Finisher Apparel",
@@ -142,7 +147,7 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
   {
     id: "mission-partnership",
     index: "003",
-    total: "003",
+    total: "004",
     title: "MISSION, IDENTITY & PARTNERSHIP",
     nativeTitle: "ನಮ್ಮ ದೃಷ್ಟಿಕೋನ · Our Vision",
     tagline: "Concept by Raksana Foundation • Strategic Partner: New Link Technologies",
@@ -181,6 +186,96 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
       },
     ],
   },
+  {
+    id: "manufacturer-forum-2023",
+    index: "004",
+    total: "004",
+    title: "2023 MANUFACTURER FORUM • BANGALORE",
+    nativeTitle: "Corporate Conference & AV Production",
+    tagline: "Presented by Sustainable Apparel Coalition • The Grand Magrath, Bengaluru",
+    mainImage: "/events/manufacturer-forum/forum-07-stage-wide.jpg",
+    yearTag: "CONFERENCE & AV",
+    description:
+      "TURNKEY AUDIO-VISUAL, STAGE PROJECTION, WIRELESS HEADSET MICROPHONES, AND LIVE CONFERENCE PRODUCTION DELIVERED FOR THE 2023 MANUFACTURER FORUM IN BENGALURU. HOSTING INDUSTRY LEADERS, INTERNATIONAL DELEGATES, AND PANEL DISCUSSIONS WITH FLAWLESS ACOUSTIC CLARITY AND PRESENTATION SYSTEMS.",
+    highlights: [
+      "Full-stage dual-screen projection & LED backdrop integration",
+      "Wireless lapel & headset microphone systems for keynote speakers",
+      "Delegate registration, networking lounge & full-hall audience sound",
+      "Zero-downtime live AV coordination at The Grand Magrath Hotel, Bengaluru",
+    ],
+    photos: [
+      {
+        title: "Main Stage & Keynote Address",
+        caption: "Wide view of the main stage, dual presentation screens, and full-hall seating.",
+        image: "/events/manufacturer-forum/forum-07-stage-wide.jpg",
+      },
+      {
+        title: "Keynote Speaker at Podium",
+        caption: "Opening keynote address at The Grand Magrath podium with wireless headset audio.",
+        image: "/events/manufacturer-forum/forum-02-keynote-podium.jpg",
+      },
+      {
+        title: "Welcome & Registration Desk",
+        caption: "Delegate welcome standee for the 2023 Manufacturer Forum, Bangalore.",
+        image: "/events/manufacturer-forum/forum-03-welcome-banner.jpg",
+      },
+      {
+        title: "Delegate Networking Session",
+        caption: "Industry leaders and sustainability delegates connecting during the forum break.",
+        image: "/events/manufacturer-forum/forum-04-networking.jpg",
+      },
+      {
+        title: "Conference Hall Audience",
+        caption: "Engaged audience of industry executives attending technical sessions.",
+        image: "/events/manufacturer-forum/forum-05-audience.jpg",
+      },
+      {
+        title: "Official Delegate Credentials",
+        caption: "Customized participant and member identification badges for the forum.",
+        image: "/events/manufacturer-forum/forum-06-badges.jpg",
+      },
+      {
+        title: "Interactive Session Presentation",
+        caption: "Speaker delivering insights with wireless slide control and podium laptop setup.",
+        image: "/events/manufacturer-forum/forum-08-speaker-podium-1.jpg",
+      },
+      {
+        title: "Stage & Podium Full View",
+        caption: "Complete stage setup with Grand Magrath lectern and presenter audio.",
+        image: "/events/manufacturer-forum/forum-09-speaker-podium-2.jpg",
+      },
+      {
+        title: "Technical Keynote Briefing",
+        caption: "Industry specialist presenting sustainability metrics at the main lectern.",
+        image: "/events/manufacturer-forum/forum-10-speaker-podium-3.jpg",
+      },
+      {
+        title: "Panel Moderator & Coordination",
+        caption: "Session moderator equipped with wireless headset mic managing Q&A.",
+        image: "/events/manufacturer-forum/forum-11-moderator.jpg",
+      },
+      {
+        title: "Program Leadership Address",
+        caption: "Shankar AG (Director, Programs - Swasti) addressing forum participants.",
+        image: "/events/manufacturer-forum/forum-12-speaker-shankar.jpg",
+      },
+      {
+        title: "Executive Podium Session",
+        caption: "Keynote remarks from the Grand Magrath main stage.",
+        image: "/events/manufacturer-forum/forum-13-speaker-podium-4.jpg",
+      },
+      {
+        title: "Expert Panel Discussion",
+        caption: "Panelist sharing compliance perspectives during the interactive session.",
+        image: "/events/manufacturer-forum/forum-14-panelist.jpg",
+      },
+      {
+        title: "Forum Participant Candid",
+        caption: "International delegate participating in the Bangalore forum discussions.",
+        image: "/events/manufacturer-forum/forum-01-delegate.jpg",
+      },
+    ],
+  },
 ];
 
 export default function EventsPage() {
@@ -188,6 +283,7 @@ export default function EventsPage() {
     "kannadotsava-marathon": true,
     "schedule-amenities": true,
     "mission-partnership": false,
+    "manufacturer-forum-2023": true,
   });
 
   const [lightbox, setLightbox] = useState<{
@@ -600,7 +696,7 @@ export default function EventsPage() {
                                   className={
                                     isGraphicOrProduct
                                       ? "object-contain p-3.5 bg-white group-hover/photo:scale-105 transition-transform duration-500"
-                                      : "object-cover object-center group-hover/photo:scale-105 transition-transform duration-500"
+                                      : "object-cover object-top group-hover/photo:scale-105 transition-transform duration-500"
                                   }
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-75 group-hover/photo:opacity-90 transition-opacity pointer-events-none" />
