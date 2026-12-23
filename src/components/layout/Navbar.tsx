@@ -14,6 +14,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { COMPANY_DETAILS } from "@/data/company";
+import { SocialLinks } from "@/components/common";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -280,6 +281,14 @@ export function Navbar() {
                       {COMPANY_DETAILS.contact.address.full}
                     </span>
                   </div>
+                </div>
+
+                {/* Social Media Channels */}
+                <div className="space-y-2.5 pt-3 border-t border-white/10">
+                  <p className="text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-slate-400">
+                    Connect on Social Media
+                  </p>
+                  <SocialLinks showLabels />
                 </div>
 
                 {/* Corporate Compliance Badge */}

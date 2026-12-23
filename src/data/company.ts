@@ -95,6 +95,20 @@ export const COMPANY_DETAILS = {
       full: "No. 12/1, 1st Floor, 11th 'B' Main Road, 36th Cross, 2nd Block, Rajajinagar, Bangalore - 560010.",
     },
   },
+  social: [
+    {
+      name: "Instagram",
+      href: "https://www.instagram.com/newlinktechnologies2026?utm_source=qr&lqvp=ZGQ2ZnNqZWJudW96",
+    },
+    {
+      name: "Facebook",
+      href: "https://www.facebook.com/share/1CmNq1ynsX/",
+    },
+    {
+      name: "LinkedIn",
+      href: "https://www.linkedin.com/in/mg-girish-438a0438?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    },
+  ],
   categories: [
     {
       title: "IT",

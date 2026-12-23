@@ -69,7 +69,10 @@ export function JsonLd() {
           "Solar Rooftop Power Plants",
           "Fire Alarm & Suppression Systems",
         ],
-        sameAs: ["https://wa.me/919535314141"],
+        sameAs: [
+          "https://wa.me/919535314141",
+          ...COMPANY_DETAILS.social.map((s) => s.href),
+        ],
       },
       {
         "@type": "WebSite",

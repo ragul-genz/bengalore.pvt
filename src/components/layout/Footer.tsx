@@ -8,7 +8,7 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
-import { Container, Logo, CurrentYear } from "@/components/common";
+import { Container, Logo, CurrentYear, SocialLinks } from "@/components/common";
 import { COMPANY_DETAILS } from "@/data/company";
 
 export function Footer() {
@@ -39,6 +39,14 @@ export function Footer() {
               <div className="pt-2 flex items-center gap-2 text-xs text-slate-400">
                 <ShieldCheck className="w-4 h-4 text-brand-blue shrink-0" />
                 <span>Enterprise Grade Technology & Infrastructure</span>
+              </div>
+
+              {/* Official Social Media Channels */}
+              <div className="pt-1 space-y-2">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400 font-semibold">
+                  Follow Us
+                </p>
+                <SocialLinks />
               </div>
             </div>
 

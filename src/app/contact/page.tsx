@@ -16,6 +16,7 @@ import {
   FadeIn,
   StaggerGroup,
   StaggerItem,
+  SocialLinks,
 } from "@/components/common";
 import { COMPANY_DETAILS } from "@/data/company";
 
@@ -296,6 +297,19 @@ export default function ContactPage() {
                   <MessageCircle className="w-4 h-4 text-slate-950" />
                   <span>Connect</span>
                 </a>
+              </StaggerItem>
+
+              {/* Official Social Media Channels */}
+              <StaggerItem y={16} className="bg-[#0B1F3A] text-white rounded-3xl p-6 border border-[#142B4A] shadow-xl space-y-3">
+                <div className="space-y-1">
+                  <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400 font-bold">
+                    Official Social Channels
+                  </p>
+                  <h4 className="text-base font-bold font-heading text-white">
+                    Follow New Link Technologies
+                  </h4>
+                </div>
+                <SocialLinks showLabels />
               </StaggerItem>
 
               {/* Official Corporate Contact Presentation Card */}
