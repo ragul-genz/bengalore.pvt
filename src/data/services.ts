@@ -81,7 +81,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Boardroom Solutions",
     tag: "Executive AV",
     iconName: "MonitorCheck",
-    image: "/services/boardroom-solutions.png",
+    image: "/services/boardroom-dual-display.jpg",
     diagramImage: "/services/boardroom-features-diagram.png",
     shortDescription:
       "Modern executive meeting environments equipped with smart interactive touch screens, digital conference systems, booking management, and pro sound.",
@@ -109,7 +109,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Video Conferencing Solutions",
     tag: "Hybrid Collaboration",
     iconName: "Video",
-    image: "/services/video-conferencing.png",
+    image: "/services/yealink-video-conferencing.jpg",
     brands: ["Polycom", "Cisco"],
     shortDescription:
       "Enterprise video conferencing systems featuring PTZ optical zoom cameras, dual-display video walls, beamforming audio, and multi-party connectivity.",
