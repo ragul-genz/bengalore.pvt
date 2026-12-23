@@ -43,7 +43,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "video-solutions",
     client: "New Link High-Tech Operations Command, Bangalore",
     specs: "Ultra-Narrow Bezel Matrix • 4K Real-Time Video Switching",
-    image: "/projects/project-command-room-video-wall.png",
+    image: "/services/cctv-command-center.jpg",
   },
   {
     number: "04.",

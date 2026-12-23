@@ -136,7 +136,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "CCTV and Surveillance",
     tag: "Surveillance & Video Walls",
     iconName: "Camera",
-    image: "/services/cctv-surveillance.png",
+    image: "/services/cctv-command-center.jpg",
     diagramImage: "/services/command-room-video-wall.png",
     brands: ["Bosch", "Honeywell", "Axis Communications", "Sony", "Cisco"],
     shortDescription:

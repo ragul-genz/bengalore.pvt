@@ -296,5 +296,26 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     image: "/projects/corporate-convention-led-wall.jpg",
     caption: "Turnkey truss lighting, widescreen LED backdrop, and conference audio for large corporate gatherings.",
   },
+  {
+    id: "gal-26",
+    title: "AI & Intelligent Infrastructure Automation",
+    category: "Software & AI",
+    image: "/projects/ai-automation-robot.jpg",
+    caption: "Next-generation AI-assisted monitoring, predictive maintenance, and automated system operations.",
+  },
+  {
+    id: "gal-27",
+    title: "Smart City & Campus Master Infrastructure",
+    category: "Turnkey EPC",
+    image: "/projects/smart-city-blueprint.jpg",
+    caption: "Integrated smart building architecture, high-rise digital backbones, and urban campus planning.",
+  },
+  {
+    id: "gal-28",
+    title: "24/7 CCTV Command & Control Center",
+    category: "Surveillance",
+    image: "/services/cctv-command-center.jpg",
+    caption: "Multi-display IP surveillance wall with real-time perimeter monitoring and central command consoles.",
+  },
 ];
 
