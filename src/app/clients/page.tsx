@@ -145,7 +145,7 @@ export default function ClientsPage() {
       {/* ======================================================== */}
       {/* 1. HERO SECTION: ICONIC OVERLAPPING "CLIENT PARTNERS" LAYOUT */}
       {/* ======================================================== */}
-      <section className="relative pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-28 sm:pt-32 pb-12 sm:pb-16 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Philosophy & Client Partnership Purpose */}
@@ -217,7 +217,7 @@ export default function ClientsPage() {
       {/* ======================================================== */}
       {/* 2. FOUR HORIZONTAL VALUE CARDS */}
       {/* ======================================================== */}
-      <section className="py-12 sm:py-16 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-8 sm:py-12 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             <div className="bg-white rounded-3xl p-6 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[140px]">
@@ -252,7 +252,7 @@ export default function ClientsPage() {
       </section>
 
       {/* Proof Metrics & Credibility Bar in Official Logo Navy */}
-      <section className="bg-[#0B1F3A] text-white py-12 border-b border-[#142B4A] relative overflow-hidden">
+      <section className="bg-[#0B1F3A] text-white py-8 sm:py-10 border-b border-[#142B4A] relative overflow-hidden">
         <Container size="default">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <FadeIn mode="view" delay={0.05} y={10} className="space-y-1 p-4 rounded-2xl bg-white/[0.04] border border-white/10">
@@ -276,10 +276,10 @@ export default function ClientsPage() {
       </section>
 
       {/* Main Clients Directory Section */}
-      <section className="py-16 md:py-24 relative overflow-hidden bg-white border-b border-slate-200">
+      <section className="py-12 md:py-16 relative overflow-hidden bg-white border-b border-slate-200">
         <Container size="default" className="relative z-10">
           {/* Header & Search */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-10">
             <div className="space-y-3">
               <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
                 Client Directory
@@ -495,9 +495,9 @@ export default function ClientsPage() {
       </section>
 
       {/* Client On-Site Delivery & Handover Photographic Showcase */}
-      <section className="py-16 md:py-24 bg-[#081120] border-t border-b border-white/10 relative overflow-hidden">
+      <section className="py-12 md:py-16 bg-[#081120] border-t border-b border-white/10 relative overflow-hidden">
         <Container size="default">
-          <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-2.5">
             <FadeIn as="span" mode="view" delay={0.04} y={8} className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-200 text-xs font-mono uppercase tracking-wider">
               <Camera className="w-3.5 h-3.5 text-white" />
               <span>Photographic Evidence • Field Deployments</span>
@@ -657,10 +657,10 @@ export default function ClientsPage() {
       </section>
 
       {/* Verified Government Appreciation & Completion Certificates Section */}
-      <section className="py-16 md:py-24 relative overflow-hidden">
+      <section className="py-12 md:py-16 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden">
         <Container size="default">
-          <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
-            <FadeIn as="span" mode="view" delay={0.04} y={8} className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-[#DC2626] text-xs font-mono uppercase tracking-wider font-bold">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-2.5">
+            <FadeIn as="span" mode="view" delay={0.04} y={8} className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#DC2626]/10 border border-[#DC2626]/20 text-[#DC2626] text-xs font-mono uppercase tracking-wider font-bold">
               <Award className="w-3.5 h-3.5 text-[#DC2626]" />
               <span>Government &amp; Institutional Commendations</span>
             </FadeIn>
@@ -671,9 +671,9 @@ export default function ClientsPage() {
               delay={0.08}
               stagger={0.045}
               text="Verified Completion & Appreciation Certificates"
-              className="text-2xl sm:text-4xl md:text-5xl font-extrabold font-heading text-white tracking-tight"
+              className="text-2xl sm:text-4xl md:text-5xl font-extrabold font-heading text-[#0F172A] tracking-tight"
             />
-            <FadeIn as="p" mode="view" delay={0.22} y={14} className="text-base text-slate-300 font-light leading-relaxed">
+            <FadeIn as="p" mode="view" delay={0.22} y={14} className="text-base text-slate-600 font-normal leading-relaxed">
               Authentic project completion and performance certificates awarded to New Link Technologies Bangalore Pvt. Ltd. by public sector enterprises, state universities, and autonomous government bodies.
             </FadeIn>
           </div>
@@ -763,7 +763,7 @@ export default function ClientsPage() {
       </section>
 
       {/* Strategic OEM Technology Partners Alliance */}
-      <section className="py-16 md:py-20 bg-[#081120] border-t border-b border-white/10 relative overflow-hidden">
+      <section className="py-12 md:py-16 bg-[#081120] border-t border-b border-white/10 relative overflow-hidden">
         <Container size="default">
           <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[#DC2626] text-xs font-mono uppercase tracking-wider font-bold">
@@ -798,7 +798,7 @@ export default function ClientsPage() {
       </section>
 
       {/* Call to Action for Enterprise & Government Inquiries in Logo Navy */}
-      <section className="py-20 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-t border-slate-200">
+      <section className="py-10 md:py-14 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-t border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-10 sm:p-14 text-center text-white shadow-2xl space-y-6">
             <span className="inline-block text-[11px] font-mono font-bold uppercase tracking-wider text-amber-400 bg-white/10 px-3 py-1 rounded-full border border-white/20">
