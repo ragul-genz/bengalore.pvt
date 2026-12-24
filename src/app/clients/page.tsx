@@ -364,19 +364,19 @@ export default function ClientsPage() {
                   className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group text-[#0F172A]"
                 >
                   <div className="space-y-4">
-                    {/* Official Client Photo / Logo Container (White Capsule for Perfect Contrast) */}
-                    <div className="relative w-full h-32 rounded-2xl bg-slate-50 border border-slate-200 p-4 flex items-center justify-center overflow-hidden shadow-xs group-hover:scale-[1.02] transition-all">
+                    {/* Official Client Photo / Logo Container (Large Capsule for Maximum Clarity) */}
+                    <div className="relative w-full h-40 rounded-2xl bg-slate-50 border border-slate-200 p-3 flex items-center justify-center overflow-hidden shadow-xs group-hover:scale-[1.02] transition-all">
                       {client.logo ? (
                         <Image
                           src={client.logo}
                           alt={`${client.name} official emblem`}
-                          width={240}
-                          height={120}
-                          className="max-h-20 max-w-[85%] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                          width={320}
+                          height={160}
+                          className="max-h-32 max-w-[92%] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
                         />
                       ) : (
-                        <div className="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center">
-                          {categoryIcons[client.type] || <Building2 className="w-6 h-6 text-[#2563EB]" />}
+                        <div className="w-16 h-16 rounded-xl bg-slate-100 flex items-center justify-center">
+                          {categoryIcons[client.type] || <Building2 className="w-8 h-8 text-[#2563EB]" />}
                         </div>
                       )}
                     </div>
@@ -471,13 +471,13 @@ export default function ClientsPage() {
                 )
               }
             >
-              <div className="relative w-80 sm:w-96 h-52 rounded-2xl overflow-hidden border border-white/20 bg-black/60 shadow-xl group-hover:border-white/50 transition-colors">
+              <div className="relative w-80 sm:w-[440px] aspect-[1000/655] rounded-2xl overflow-hidden border border-white/20 bg-black/60 shadow-xl group-hover:border-white/50 transition-colors">
                 <Image
                   src="/clients/client-partners-grid.png"
                   alt="New Link Technologies Official Client and Partner Emblem Sheet"
                   fill
-                  sizes="384px"
-                  className="object-contain p-2.5 group-hover:scale-105 transition-transform duration-300"
+                  sizes="440px"
+                  className="object-contain p-1.5 group-hover:scale-105 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <span className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/95 text-xs font-bold font-mono text-slate-900 shadow-lg">
@@ -560,15 +560,23 @@ export default function ClientsPage() {
                 <div>
                   {/* Photo Container */}
                   <div
-                    className="relative aspect-16/10 w-full overflow-hidden bg-black/60 cursor-pointer"
+                    className="relative aspect-16/10 w-full overflow-hidden bg-[#0A1220] cursor-pointer"
                     onClick={() => openLightbox(photo.image, photo.title, `${photo.client} • ${photo.location} — ${photo.caption}`)}
                   >
+                    <Image
+                      src={photo.image}
+                      alt=""
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      aria-hidden="true"
+                      className="object-cover object-center blur-xl scale-110 opacity-35 pointer-events-none"
+                    />
                     <Image
                       src={photo.image}
                       alt={photo.title}
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                      className="object-contain object-center group-hover:scale-105 transition-transform duration-700"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 pointer-events-none" />
 
@@ -769,13 +777,13 @@ export default function ClientsPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-5">
             {OEM_BRAND_PARTNERS.slice(0, 12).map((brand) => (
               <div
                 key={brand.name}
-                className="bg-white/95 p-3 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-16 group hover:scale-105 transition-all"
+                className="bg-white/95 p-3.5 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-24 sm:h-28 group hover:scale-105 transition-all"
               >
-                <div className="relative w-full h-10">
+                <div className="relative w-full h-16 sm:h-20">
                   <Image
                     src={brand.logo}
                     alt={`${brand.name} OEM Partner`}
