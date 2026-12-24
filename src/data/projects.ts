@@ -553,5 +553,21 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     caption: "Collaborative 3D BIM modeling for mechanical, electrical, plumbing, and network ducting.",
     isPortrait: true,
   },
+  {
+    id: "gal-59",
+    title: "Grid-Tied Solar Photovoltaic Array",
+    category: "Clean Energy",
+    image: "/services/solar-pv-closeup.jpg",
+    caption: "High-efficiency monocrystalline solar PV modules engineered for institutional clean power.",
+    isPortrait: true,
+  },
+  {
+    id: "gal-60",
+    title: "Institutional Auditorium LED & Pro Audio",
+    category: "Auditorium AV",
+    image: "/services/auditorium-led-hall.jpg",
+    caption: "Turnkey auditorium projection, widescreen LED display, and acoustic integration.",
+    isPortrait: true,
+  },
 ];
 

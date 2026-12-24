@@ -16,3 +16,4 @@ export * from "./PremiumBackground";
 export * from "./SmoothScroll";
 export * from "./RouteTransition";
 export * from "./SocialLinks";
+export * from "./PillarEmblem";

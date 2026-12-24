@@ -17,6 +17,7 @@ import {
   StaggerGroup,
   StaggerItem,
   SectionReveal,
+  PillarEmblem,
 } from "@/components/common";
 import {
   PROJECTS_DATA,
@@ -95,9 +96,25 @@ export default function ProjectsPage() {
 
             {/* Right: Vertical Pillar - Modern Editorial High-Contrast Typography */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end order-first lg:order-last mb-4 lg:mb-0">
-              <div className="relative w-full max-w-[320px] sm:max-w-[360px] md:w-[380px] lg:w-[400px] h-[320px] sm:h-[420px] md:h-[480px] rounded-3xl bg-[#090C15] border border-white/10 p-6 sm:p-8 md:p-9 shadow-2xl flex flex-col justify-end overflow-hidden select-none">
+              <div className="relative w-full max-w-[320px] sm:max-w-[360px] md:w-[380px] lg:w-[400px] h-[340px] sm:h-[420px] md:h-[480px] rounded-3xl bg-[#090C15] border border-white/10 p-6 sm:p-8 md:p-9 shadow-2xl flex flex-col justify-between overflow-hidden select-none">
                 {/* Brand Red Accent Stroke (Matching New Link Logo) */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-[#DC2626]" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-[#DC2626] z-20" />
+
+                {/* Subtle Authentic Background */}
+                <div className="absolute inset-0 pointer-events-none opacity-20">
+                  <Image
+                    src="/projects/datacenter-blue-patch-aisle.jpg"
+                    alt=""
+                    fill
+                    sizes="400px"
+                    aria-hidden="true"
+                    className="object-cover object-center"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#090C15] via-[#090C15]/85 to-[#090C15]/70" />
+                </div>
+
+                {/* Animated Emblem */}
+                <PillarEmblem theme="projects" badgeText="60+ FIELD DEPLOYMENTS" />
 
                 <div className="relative z-10 text-left space-y-0.5 sm:space-y-1 overflow-visible whitespace-nowrap">
                   <span className="block text-3xl sm:text-4xl md:text-5xl lg:text-[50px] font-black font-heading tracking-tight text-white leading-[0.9]">
@@ -106,7 +123,7 @@ export default function ProjectsPage() {
                   <span className="block text-3xl sm:text-4xl md:text-5xl lg:text-[50px] font-black font-heading tracking-tight text-white leading-[0.9]">
                     Projects
                   </span>
-                  <p className="pt-3 sm:pt-4 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-slate-400 font-bold">
+                  <p className="pt-3 sm:pt-4 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-slate-300 font-bold">
                     CONNECTING VALUES
                   </p>
                 </div>
@@ -431,7 +448,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 6. CTA STRIP IN LOGO NAVY */}
       {/* ======================================================== */}
-      <SectionReveal className="py-20 bg-[#F8FAFC] text-[#0F172A]">
+      <SectionReveal className="py-12 sm:py-16 bg-[#F8FAFC] text-[#0F172A]">
         <Container size="default">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-6 sm:p-14 text-center text-white shadow-2xl space-y-6">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-200 text-xs font-mono uppercase tracking-wider">
