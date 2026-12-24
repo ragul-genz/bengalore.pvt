@@ -11,7 +11,7 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
-import { Container, CINEMATIC_EASE, VIEWPORT_CONFIG } from "@/components/common";
+import { Container, PillarEmblem, CINEMATIC_EASE, VIEWPORT_CONFIG } from "@/components/common";
 import { COMPANY_DETAILS } from "@/data/company";
 
 const CINEMA_SLIDES = [
@@ -131,21 +131,8 @@ export function AboutClient() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#090C15] via-[#090C15]/80 to-[#090C15]/70" />
                 </div>
 
-                {/* Top Framed Brand Identity & Turnkey Summary */}
-                <div className="relative z-10 w-full rounded-2xl bg-white/[0.07] backdrop-blur-md border border-white/15 p-4 shadow-xl space-y-3">
-                  <div className="bg-white rounded-xl px-4 py-2.5 flex items-center justify-center shadow-sm">
-                    <Image
-                      src="/logo/company-logo.png"
-                      alt="New Link Technologies Bangalore Pvt. Ltd."
-                      width={180}
-                      height={52}
-                      className="h-9 sm:h-11 w-auto object-contain"
-                    />
-                  </div>
-                  <p className="text-[11px] font-mono text-slate-200 text-center leading-relaxed">
-                    Turnkey Modular Data Centres &bull; Campus Optical Fiber &bull; Smart AV &amp; Solar EPC
-                  </p>
-                </div>
+                {/* Animated Brand Emblem (Matching Services, Projects, Clients & Contact) */}
+                <PillarEmblem theme="about" badgeText="ISO 9001:2015 • BENGALURU" />
 
                 {/* Bold Editorial Headline: About Us */}
                 <div className="relative z-10 text-left space-y-0.5 sm:space-y-1 overflow-visible whitespace-nowrap pt-4">
