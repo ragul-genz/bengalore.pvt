@@ -14,7 +14,7 @@ export type PillarTheme = "services" | "projects" | "clients" | "contact" | "abo
 
 interface PillarEmblemProps {
   theme: PillarTheme;
-  badgeText: string;
+  badgeText?: string;
 }
 
 const THEME_CONFIG: Record<
@@ -52,7 +52,7 @@ const THEME_CONFIG: Record<
   },
 };
 
-export function PillarEmblem({ theme, badgeText }: PillarEmblemProps) {
+export function PillarEmblem({ theme }: PillarEmblemProps) {
   const { Icon, accentBg, ringColor } = THEME_CONFIG[theme];
 
   return (
@@ -79,11 +79,6 @@ export function PillarEmblem({ theme, badgeText }: PillarEmblemProps) {
           <Icon className="w-8 h-8 sm:w-9 sm:h-9 text-white drop-shadow-md" />
         </motion.div>
       </div>
-
-      {/* Crisp Micro-Status Pill */}
-      <span className="mt-3 px-3.5 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-[10px] font-mono font-bold uppercase tracking-[0.18em] text-slate-200">
-        {badgeText}
-      </span>
     </div>
   );
 }
