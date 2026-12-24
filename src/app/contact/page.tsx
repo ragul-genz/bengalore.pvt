@@ -140,15 +140,68 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      {/* Main Grid: Form + Corporate Information */}
-      <section className="py-16 md:py-24 relative overflow-hidden bg-[#F8FAFC]">
+      {/* Main Grid: Form + Balanced Corporate Information */}
+      <section className="py-10 md:py-14 relative overflow-hidden bg-[#F8FAFC]">
 
         <Container size="default" className="relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            {/* Form Column (7 cols) */}
-            <FadeIn mode="view" delay={0.06} y={16} className="lg:col-span-7">
-              <ContactForm />
-            </FadeIn>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            {/* Left Column: Form + Credentials & Map (7 cols) */}
+            <div className="lg:col-span-7 space-y-6">
+              <FadeIn mode="view" delay={0.06} y={16}>
+                <ContactForm />
+              </FadeIn>
+
+              {/* Credentials & Map balanced directly below the form on the left side */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {/* Official Corporate Contact Presentation Card */}
+                <FadeIn mode="view" delay={0.1} y={16} className="bg-[#0B1F3A] rounded-3xl border border-[#142B4A] p-5 shadow-xl space-y-3 text-white flex flex-col justify-between">
+                  <div className="flex items-center gap-2 text-[11px] font-mono font-bold text-white">
+                    <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>ISO 9001:2015 &amp; PSU CREDENTIALS</span>
+                  </div>
+                  <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden border border-white/10 bg-black/40">
+                    <Image
+                      src="/contact/company-contact-slide.png"
+                      alt="New Link Technologies Official Corporate Contact Slide"
+                      fill
+                      className="object-contain"
+                    />
+                  </div>
+                </FadeIn>
+
+                {/* Directions & Map Card */}
+                <FadeIn mode="view" delay={0.12} y={16} className="bg-[#0B1F3A] rounded-3xl border border-[#142B4A] p-5 shadow-xl space-y-3 text-white flex flex-col justify-between">
+                  <div className="flex items-center justify-between gap-2">
+                    <h4 className="text-xs sm:text-sm font-bold font-heading text-white truncate">
+                      Rajajinagar Office Map
+                    </h4>
+                    <a
+                      href={mapsSearchUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-[11px] font-mono font-semibold text-white hover:text-slate-200 transition-colors shrink-0"
+                    >
+                      <span>Maps</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  </div>
+
+                  <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden border border-white/15 bg-black/60 shadow-inner">
+                    <iframe
+                      title="New Link Technologies Location Map - Rajajinagar Bangalore"
+                      src="https://maps.google.com/maps?q=No.+12%2F1%2C+11th+%27B%27+Main+Road%2C+36th+Cross%2C+2nd+Block%2C+Rajajinagar%2C+Bangalore+-+560010&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                      width="100%"
+                      height="100%"
+                      style={{ border: 0 }}
+                      allowFullScreen={false}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      className="w-full h-full filter invert-[0.9] hue-rotate-180 contrast-125"
+                    />
+                  </div>
+                </FadeIn>
+              </div>
+            </div>
 
             {/* Direct Contact Details & Action Cards (5 cols) */}
             <StaggerGroup mode="view" stagger={0.09} delay={0.1} className="lg:col-span-5 space-y-6">
@@ -310,55 +363,6 @@ export default function ContactPage() {
                   </h4>
                 </div>
                 <SocialLinks showLabels />
-              </StaggerItem>
-
-              {/* Official Corporate Contact Presentation Card */}
-              <StaggerItem y={16} className="bg-[#0B1F3A] rounded-3xl border border-[#142B4A] p-6 shadow-xl space-y-3 text-white">
-                <div className="flex items-center gap-2 text-xs font-mono font-bold text-white">
-                  <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span>ISO 9001:2015 &amp; PSU COMPLIANT CREDENTIALS</span>
-                </div>
-                <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden border border-white/10 bg-black/40">
-                  <Image
-                    src="/contact/company-contact-slide.png"
-                    alt="New Link Technologies Official Corporate Contact Slide"
-                    fill
-                    className="object-contain"
-                  />
-                </div>
-              </StaggerItem>
-
-              {/* Directions & Map Card */}
-              <StaggerItem y={16} className="bg-[#0B1F3A] rounded-3xl border border-[#142B4A] p-6 shadow-xl space-y-4 text-white">
-                <div className="flex items-center justify-between">
-                  <h4 className="text-sm font-bold font-heading text-white">
-                    Rajajinagar Office Location Map
-                  </h4>
-                  <a
-                    href={mapsSearchUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-white hover:text-slate-200 transition-colors"
-                  >
-                    <span>Open in Maps</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-
-                {/* Embedded Responsive Google Maps iframe */}
-                <div className="relative aspect-16/10 w-full rounded-2xl overflow-hidden border border-white/15 bg-black/60 shadow-inner">
-                  <iframe
-                    title="New Link Technologies Location Map - Rajajinagar Bangalore"
-                    src="https://maps.google.com/maps?q=No.+12%2F1%2C+11th+%27B%27+Main+Road%2C+36th+Cross%2C+2nd+Block%2C+Rajajinagar%2C+Bangalore+-+560010&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                    width="100%"
-                    height="100%"
-                    style={{ border: 0 }}
-                    allowFullScreen={false}
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    className="w-full h-full filter invert-[0.9] hue-rotate-180 contrast-125"
-                  />
-                </div>
               </StaggerItem>
             </StaggerGroup>
           </div>

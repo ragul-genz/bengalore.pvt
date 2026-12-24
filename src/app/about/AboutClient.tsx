@@ -114,21 +114,49 @@ export function AboutClient() {
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.7, delay: 0.15, ease: CINEMATIC_EASE }}
-                className="relative w-full max-w-[320px] sm:max-w-[360px] md:w-[380px] lg:w-[400px] h-[320px] sm:h-[420px] md:h-[480px] rounded-3xl bg-[#090C15] border border-white/10 p-6 sm:p-8 md:p-9 shadow-2xl flex flex-col justify-end overflow-hidden select-none"
+                className="relative w-full max-w-[320px] sm:max-w-[360px] md:w-[380px] lg:w-[400px] h-[340px] sm:h-[420px] md:h-[480px] rounded-3xl bg-[#090C15] border border-white/10 p-6 sm:p-8 md:p-9 shadow-2xl flex flex-col justify-between overflow-hidden select-none"
               >
                 {/* Brand Red Accent Stroke (Matching New Link Logo) */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-[#DC2626]" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-[#DC2626] z-20" />
+
+                {/* Subtle Authentic Infrastructure Background */}
+                <div className="absolute inset-0 pointer-events-none opacity-25">
+                  <Image
+                    src="/projects/datacenter-blue-patch-aisle.jpg"
+                    alt="New Link Technologies Data Centre Infrastructure"
+                    fill
+                    sizes="400px"
+                    className="object-cover object-center"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#090C15] via-[#090C15]/80 to-[#090C15]/70" />
+                </div>
+
+                {/* Top Framed Brand Identity & Turnkey Summary */}
+                <div className="relative z-10 w-full rounded-2xl bg-white/[0.07] backdrop-blur-md border border-white/15 p-4 shadow-xl space-y-3">
+                  <div className="bg-white rounded-xl px-4 py-2.5 flex items-center justify-center shadow-sm">
+                    <Image
+                      src="/logo/company-logo.png"
+                      alt="New Link Technologies Bangalore Pvt. Ltd."
+                      width={180}
+                      height={52}
+                      className="h-9 sm:h-11 w-auto object-contain"
+                    />
+                  </div>
+                  <p className="text-[11px] font-mono text-slate-200 text-center leading-relaxed">
+                    Turnkey Modular Data Centres &bull; Campus Optical Fiber &bull; Smart AV &amp; Solar EPC
+                  </p>
+                </div>
 
                 {/* Bold Editorial Headline: About Us */}
-                <div className="relative z-10 text-left space-y-0.5 sm:space-y-1 overflow-visible whitespace-nowrap">
+                <div className="relative z-10 text-left space-y-0.5 sm:space-y-1 overflow-visible whitespace-nowrap pt-4">
                   <span className="block text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-heading tracking-tight text-white leading-[0.9]">
                     About
                   </span>
                   <span className="block text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-heading tracking-tight text-white leading-[0.9]">
                     Us
                   </span>
-                  <p className="pt-3 sm:pt-4 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-slate-400 font-bold">
-                    CONNECTING VALUES
+                  <p className="pt-3 sm:pt-4 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-slate-300 font-bold">
+                    CONNECTING VALUES &bull; BENGALURU
                   </p>
                 </div>
               </motion.div>
@@ -214,7 +242,7 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:14 - 00:16) */}
       {/* Alternating White Solid Cards & Dark Glass Cards on Brand Black Canvas */}
       {/* ======================================================== */}
-      <section className="py-16 sm:py-20 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-14 sm:py-16 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {/* Card 1: Collaborate (Solid White Card) */}
@@ -223,11 +251,14 @@ export function AboutClient() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_CONFIG}
               transition={{ duration: 0.5, delay: 0.05, ease: CINEMATIC_EASE }}
-              className="bg-white rounded-3xl p-8 sm:p-10 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[160px]"
+              className="bg-white rounded-3xl p-7 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[150px] space-y-2"
             >
               <h4 className="text-2xl sm:text-3xl font-extrabold font-heading tracking-tight text-[#0F172A]">
                 Collaborate
               </h4>
+              <p className="text-xs text-slate-600 font-normal leading-relaxed">
+                Partnering with universities, PSUs &amp; defense institutions
+              </p>
             </motion.div>
 
             {/* Card 2: Elevate (Dark Glass Card) */}
@@ -236,11 +267,14 @@ export function AboutClient() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_CONFIG}
               transition={{ duration: 0.5, delay: 0.1, ease: CINEMATIC_EASE }}
-              className="bg-white/[0.06] border border-white/15 rounded-3xl p-8 sm:p-10 text-white flex flex-col justify-center items-center text-center shadow-xl hover:bg-white/10 transition-all duration-300 min-h-[160px]"
+              className="bg-white/[0.06] border border-white/15 rounded-3xl p-7 sm:p-8 text-white flex flex-col justify-center items-center text-center shadow-xl hover:bg-white/10 transition-all duration-300 min-h-[150px] space-y-2"
             >
               <h4 className="text-2xl sm:text-3xl font-extrabold font-heading tracking-tight text-white">
                 Elevate
               </h4>
+              <p className="text-xs text-slate-300 font-light leading-relaxed">
+                Modernizing campus networks, smart AV &amp; data centres
+              </p>
             </motion.div>
 
             {/* Card 3: And Transform (Solid White Card) */}
@@ -249,11 +283,14 @@ export function AboutClient() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_CONFIG}
               transition={{ duration: 0.5, delay: 0.15, ease: CINEMATIC_EASE }}
-              className="bg-white rounded-3xl p-8 sm:p-10 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[160px]"
+              className="bg-white rounded-3xl p-7 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[150px] space-y-2"
             >
               <h4 className="text-2xl sm:text-3xl font-extrabold font-heading tracking-tight text-[#0F172A]">
                 And Transform
               </h4>
+              <p className="text-xs text-slate-600 font-normal leading-relaxed">
+                Engineering clean solar energy &amp; smart digital ecosystems
+              </p>
             </motion.div>
 
             {/* Card 4: Infrastructure With A Purpose (Dark Glass Card) */}
@@ -262,11 +299,14 @@ export function AboutClient() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={VIEWPORT_CONFIG}
               transition={{ duration: 0.5, delay: 0.2, ease: CINEMATIC_EASE }}
-              className="bg-white/[0.06] border border-white/15 rounded-3xl p-8 sm:p-10 text-white flex flex-col justify-center items-center text-center shadow-xl hover:bg-white/10 transition-all duration-300 min-h-[160px]"
+              className="bg-white/[0.06] border border-white/15 rounded-3xl p-7 sm:p-8 text-white flex flex-col justify-center items-center text-center shadow-xl hover:bg-white/10 transition-all duration-300 min-h-[150px] space-y-2"
             >
               <h4 className="text-xl sm:text-2xl font-bold font-heading tracking-tight text-center text-white">
                 Infrastructure With A Purpose
               </h4>
+              <p className="text-xs text-slate-300 font-light leading-relaxed">
+                ISO 9001:2015 certified turnkey SLA accountability
+              </p>
             </motion.div>
           </div>
         </Container>
@@ -277,9 +317,9 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:17 - 00:20) */}
       {/* Left: Detailed Mission Text | Right: Real Photographic Mosaic */}
       {/* ======================================================== */}
-      <section className="py-20 sm:py-32 bg-white border-b border-slate-200 relative overflow-hidden text-[#0F172A]">
+      <section className="py-16 sm:py-24 bg-white border-b border-slate-200 relative overflow-hidden text-[#0F172A]">
         <Container size="default">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left: Detailed Mission Narrative (Matching Text from Frame 00:20) */}
             <div className="lg:col-span-6 space-y-6">
               <div className="space-y-4 text-base sm:text-lg text-[#334155] font-normal leading-relaxed">
@@ -304,13 +344,13 @@ export function AboutClient() {
             </div>
 
             {/* Right: Photographic Mosaic (Matching Photo Container at Frame 00:20) */}
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-6 space-y-4">
               <div className="relative aspect-16/10 w-full rounded-3xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xl group">
                 <Image
                   src="/clients/photos/naac-solar-leadership.jpg"
                   alt="New Link Technologies Leadership and Engineering Directorate"
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
                 <div className="absolute bottom-4 left-6 right-6 text-white space-y-1">
@@ -319,6 +359,34 @@ export function AboutClient() {
                   </p>
                   <p className="text-xs text-slate-300 font-mono">
                     Director M.G. Girish &amp; Divya D K with Engineering Directorate
+                  </p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 gap-4">
+                <div className="relative aspect-16/9 rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-md group">
+                  <Image
+                    src="/clients/photos/sjbit-campus-fiber-handover.jpg"
+                    alt="14-Building Campus Optical Fiber Backbone"
+                    fill
+                    className="object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                  <p className="absolute bottom-2.5 left-3 right-3 text-[11px] font-mono font-bold text-white truncate">
+                    Campus OFC &amp; Switching
+                  </p>
+                </div>
+
+                <div className="relative aspect-16/9 rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-md group">
+                  <Image
+                    src="/services/cctv-command-center.jpg"
+                    alt="24/7 Command & Surveillance Operations"
+                    fill
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                  <p className="absolute bottom-2.5 left-3 right-3 text-[11px] font-mono font-bold text-white truncate">
+                    24/7 Command &amp; AV
                   </p>
                 </div>
               </div>
@@ -331,7 +399,7 @@ export function AboutClient() {
       {/* 5. "FOUNDER'S NOTE" */}
       {/* Frames: Director M.G. Girish Manifesto & Authentic Portrait */}
       {/* ======================================================== */}
-      <section className="py-24 sm:py-36 bg-[#0B1F3A] text-white relative overflow-hidden select-none border-b border-[#142B4A]">
+      <section className="py-16 sm:py-24 bg-[#0B1F3A] text-white relative overflow-hidden select-none border-b border-[#142B4A]">
         <Container size="default" className="relative z-10 space-y-12">
           {/* Header */}
           <div className="text-center max-w-4xl mx-auto space-y-4">
@@ -426,7 +494,7 @@ export function AboutClient() {
       {/* ======================================================== */}
       {/* 6. "HUMANS OF NEW LINK" LEADERSHIP BOARD (2 AUTHENTIC DIRECTORS) */}
       {/* ======================================================== */}
-      <section className="py-24 sm:py-36 bg-[#0E274A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
+      <section className="py-16 sm:py-24 bg-[#0E274A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
         <Container size="default" className="relative z-10 space-y-16">
           <div className="text-center max-w-4xl mx-auto space-y-3">
             <h2 className="text-4xl sm:text-6xl md:text-7xl font-extrabold font-heading text-white tracking-tight leading-none">
@@ -501,7 +569,7 @@ export function AboutClient() {
       {/* ======================================================== */}
       {/* 7. EXECUTIVE TURNKEY CONSULTATION CTA */}
       {/* ======================================================== */}
-      <section className="py-20 sm:py-28 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden">
+      <section className="py-14 sm:py-20 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden">
         <Container size="default">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-10 sm:p-14 text-center text-white shadow-2xl space-y-6">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-slate-200 text-xs font-mono uppercase tracking-wider">
