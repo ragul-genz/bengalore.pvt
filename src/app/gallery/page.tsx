@@ -123,7 +123,7 @@ export default function GalleryPage() {
             ))}
           </div>
 
-          {/* Photo Grid */}
+          {/* Photo Grid (Zero-Crop object-contain + Clean Card Footer + Full-Screen Lightbox) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             {filteredPhotos.map((photo) => (
               <button
@@ -137,45 +137,42 @@ export default function GalleryPage() {
                     caption: photo.category,
                   })
                 }
-                className={`group relative aspect-4/3 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer ${
-                  photo.isPortrait ? "bg-[#0B1F3A]" : "bg-slate-900"
-                }`}
+                className="group rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:border-[#2563EB]/40 transition-all duration-300 text-left cursor-pointer flex flex-col"
               >
-                {photo.isPortrait && (
+                <div className="relative aspect-4/3 w-full bg-[#0B1F3A] overflow-hidden">
                   <Image
                     src={photo.src}
                     alt=""
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     aria-hidden="true"
-                    className="object-cover object-top blur-xl scale-110 opacity-40 pointer-events-none"
+                    className="object-cover object-center blur-2xl scale-110 opacity-35 pointer-events-none"
                   />
-                )}
-                <Image
-                  src={photo.src}
-                  alt={photo.title}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className={
-                    photo.isPortrait
-                      ? "object-contain object-center p-2 group-hover:scale-105 transition-transform duration-500"
-                      : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500"
-                  }
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
+                  <Image
+                    src={photo.src}
+                    alt={photo.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500"
+                  />
 
-                <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-black/75 border border-white/20 text-[10px] font-mono font-bold text-white uppercase tracking-wider">
-                  {photo.category}
-                </span>
+                  <span className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-black/65 border border-white/25 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-md">
+                    <Maximize2 className="w-3.5 h-3.5" />
+                  </span>
+                </div>
 
-                <span className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-black/60 border border-white/20 text-white flex items-center justify-center group-hover:scale-110 transition-transform">
-                  <Maximize2 className="w-3.5 h-3.5" />
-                </span>
-
-                <div className="absolute bottom-3 left-4 right-4">
-                  <p className="text-sm font-bold text-white leading-snug line-clamp-2">
-                    {photo.title}
-                  </p>
+                <div className="p-3.5 sm:p-4 bg-white border-t border-slate-100 flex items-center justify-between gap-2">
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#DC2626]">
+                      {photo.category}
+                    </p>
+                    <p className="text-sm font-bold text-[#0F172A] leading-snug line-clamp-1">
+                      {photo.title}
+                    </p>
+                  </div>
+                  <span className="text-[10px] font-mono font-semibold text-slate-400 group-hover:text-[#2563EB] shrink-0">
+                    Full Screen ↗
+                  </span>
                 </div>
               </button>
             ))}
