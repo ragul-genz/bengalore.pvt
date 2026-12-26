@@ -76,7 +76,7 @@ export function Hero() {
     const introTimer = setTimeout(() => {
       setShowIntroLogo(false);
       triggerRapidMontage();
-    }, 1600);
+    }, 550);
 
     return () => clearTimeout(introTimer);
   }, []);
