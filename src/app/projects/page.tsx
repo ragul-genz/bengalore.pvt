@@ -197,9 +197,9 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 4. PRIMARY PROJECT CASE STUDIES */}
       {/* ======================================================== */}
-      <SectionReveal className="py-12 md:py-16 relative overflow-hidden bg-white border-b border-slate-200">
+      <SectionReveal className="py-8 md:py-10 relative overflow-hidden bg-white border-b border-slate-200">
         <Container size="default" className="relative z-10">
-          <div className="max-w-3xl mb-8 sm:mb-10 space-y-2.5">
+          <div className="max-w-3xl mb-6 sm:mb-8 space-y-2">
             <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
               Key Project Deliveries
             </FadeIn>
@@ -227,7 +227,7 @@ export default function ProjectsPage() {
                   mode="view"
                   delay={0.06}
                   y={18}
-                  className="rounded-3xl border border-slate-200 bg-white shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10 hover:shadow-2xl transition-all duration-300 text-[#0F172A]"
+                  className="rounded-3xl border border-slate-200 bg-white shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-6 items-center p-5 sm:p-8 hover:shadow-2xl transition-all duration-300 text-[#0F172A]"
                 >
                   {/* Image Column (6 cols) */}
                   <div
@@ -442,9 +442,9 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 6. CTA STRIP IN LOGO NAVY */}
       {/* ======================================================== */}
-      <SectionReveal className="py-10 sm:py-12 bg-[#F8FAFC] text-[#0F172A]">
+      <SectionReveal className="py-6 sm:py-8 bg-[#F8FAFC] text-[#0F172A]">
         <Container size="default">
-          <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-6 sm:p-10 text-center text-white shadow-2xl space-y-5">
+          <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-6 sm:p-8 text-center text-white shadow-2xl space-y-4">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-200 text-xs font-mono uppercase tracking-wider">
               CONNECTING VALUES
             </span>

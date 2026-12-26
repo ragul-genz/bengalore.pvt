@@ -93,13 +93,13 @@ export function Partners() {
 
                 <div className="space-y-4">
                   {partner.logo ? (
-                    <div className="h-20 w-full rounded-xl bg-slate-50 p-2 flex items-center justify-center border border-slate-100 group-hover:scale-102 transition-transform">
+                    <div className="h-28 w-full rounded-xl bg-slate-50 p-1.5 flex items-center justify-center border border-slate-100 group-hover:scale-102 transition-transform">
                       <Image
                         src={partner.logo}
                         alt={`${partner.name} official emblem`}
-                        width={200}
-                        height={80}
-                        className="max-h-16 max-w-[92%] w-auto h-auto object-contain"
+                        width={240}
+                        height={100}
+                        className="max-h-24 max-w-[95%] w-auto h-auto object-contain"
                       />
                     </div>
                   ) : (
@@ -156,14 +156,14 @@ export function Partners() {
               {[...row1Brands, ...row1Brands].map((brand, i) => (
                 <div
                   key={`r1-${brand.name}-${i}`}
-                  className="w-48 sm:w-56 h-24 rounded-2xl bg-white p-3 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
+                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
                 >
                   <Image
                     src={brand.logo}
                     alt={`${brand.name} official logo`}
-                    width={160}
-                    height={56}
-                    className="max-h-13 max-w-[90%] w-auto h-auto object-contain"
+                    width={190}
+                    height={72}
+                    className="max-h-16 max-w-[94%] w-auto h-auto object-contain"
                     loading="lazy"
                   />
                   <span className="text-[11px] font-bold text-slate-800 mt-1 truncate">
@@ -178,14 +178,14 @@ export function Partners() {
               {[...row2Brands, ...row2Brands].map((brand, i) => (
                 <div
                   key={`r2-${brand.name}-${i}`}
-                  className="w-48 sm:w-56 h-24 rounded-2xl bg-white p-3 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
+                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
                 >
                   <Image
                     src={brand.logo}
                     alt={`${brand.name} official logo`}
-                    width={160}
-                    height={56}
-                    className="max-h-13 max-w-[90%] w-auto h-auto object-contain"
+                    width={190}
+                    height={72}
+                    className="max-h-16 max-w-[94%] w-auto h-auto object-contain"
                     loading="lazy"
                   />
                   <span className="text-[11px] font-bold text-slate-800 mt-1 truncate">
@@ -234,13 +234,13 @@ export function Partners() {
                   className="p-3 rounded-2xl border border-slate-200 bg-white hover:border-[#2563EB] hover:-translate-y-1 hover:shadow-md transition-all duration-300 text-center flex flex-col justify-between items-center group shadow-xs"
                 >
                   {/* Brand Logo Container */}
-                  <div className="w-full h-20 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center p-2 group-hover:scale-102 transition-transform">
+                  <div className="w-full h-24 sm:h-28 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center p-1.5 group-hover:scale-102 transition-transform">
                     <Image
                       src={brand.logo}
                       alt={`${brand.name} official logo`}
-                      width={170}
-                      height={64}
-                      className="max-h-14 max-w-[92%] w-auto h-auto object-contain"
+                      width={200}
+                      height={84}
+                      className="max-h-20 max-w-[94%] w-auto h-auto object-contain"
                       loading="lazy"
                     />
                   </div>
