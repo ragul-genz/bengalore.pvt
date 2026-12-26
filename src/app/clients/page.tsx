@@ -95,11 +95,6 @@ export default function ClientsPage() {
       label: "Auditoriums & AV (Tumkur Univ)",
       count: CLIENT_PROJECT_PHOTOS.filter((p) => p.sectorTag === "auditorium").length,
     },
-    {
-      id: "healthcare",
-      label: "Healthcare Infrastructure (IGICH)",
-      count: CLIENT_PROJECT_PHOTOS.filter((p) => p.sectorTag === "healthcare").length,
-    },
   ];
 
   const filteredPhotos = useMemo(() => {

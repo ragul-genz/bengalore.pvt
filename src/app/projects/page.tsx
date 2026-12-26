@@ -323,7 +323,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 5. INSTALLATION GALLERY */}
       {/* ======================================================== */}
-      <SectionReveal className="py-8 md:py-10 bg-[#F8FAFC] border-b border-slate-200 relative overflow-hidden">
+      <section className="py-8 md:py-10 bg-[#F8FAFC] border-b border-slate-200 relative overflow-hidden">
         <Container size="default">
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-7 space-y-2">
             <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
@@ -437,7 +437,7 @@ export default function ProjectsPage() {
             ))}
           </div>
         </Container>
-      </SectionReveal>
+      </section>
 
       {/* ======================================================== */}
       {/* 6. CTA STRIP IN LOGO NAVY */}
