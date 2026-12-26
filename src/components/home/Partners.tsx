@@ -154,9 +154,13 @@ export function Partners() {
             {/* Row 1: Forward Infinite Glide */}
             <div className="animate-marquee-infinite flex gap-4">
               {[...row1Brands, ...row1Brands].map((brand, i) => (
-                <div
+                <a
                   key={`r1-${brand.name}-${i}`}
-                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
+                  href={brand.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`Visit ${brand.name} official website`}
+                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105 hover:border-[#2563EB] cursor-pointer"
                 >
                   <Image
                     src={brand.logo}
@@ -169,16 +173,20 @@ export function Partners() {
                   <span className="text-[11px] font-bold text-slate-800 mt-1 truncate">
                     {brand.name}
                   </span>
-                </div>
+                </a>
               ))}
             </div>
 
             {/* Row 2: Reverse Infinite Glide */}
             <div className="animate-marquee-reverse-infinite flex gap-4">
               {[...row2Brands, ...row2Brands].map((brand, i) => (
-                <div
+                <a
                   key={`r2-${brand.name}-${i}`}
-                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105"
+                  href={brand.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`Visit ${brand.name} official website`}
+                  className="w-52 sm:w-64 h-28 rounded-2xl bg-white p-2 flex flex-col items-center justify-center border border-slate-200 shadow-sm shrink-0 transition-transform hover:scale-105 hover:border-[#2563EB] cursor-pointer"
                 >
                   <Image
                     src={brand.logo}
@@ -191,7 +199,7 @@ export function Partners() {
                   <span className="text-[11px] font-bold text-slate-800 mt-1 truncate">
                     {brand.name}
                   </span>
-                </div>
+                </a>
               ))}
             </div>
           </div>
@@ -229,9 +237,13 @@ export function Partners() {
             {/* Filtered OEM Brands Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5">
               {filteredBrands.map((brand) => (
-                <div
+                <a
                   key={brand.name}
-                  className="p-3 rounded-2xl border border-slate-200 bg-white hover:border-[#2563EB] hover:-translate-y-1 hover:shadow-md transition-all duration-300 text-center flex flex-col justify-between items-center group shadow-xs"
+                  href={brand.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`Visit ${brand.name} official website`}
+                  className="p-3 rounded-2xl border border-slate-200 bg-white hover:border-[#2563EB] hover:-translate-y-1 hover:shadow-md transition-all duration-300 text-center flex flex-col justify-between items-center group shadow-xs cursor-pointer"
                 >
                   {/* Brand Logo Container */}
                   <div className="w-full h-24 sm:h-28 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center p-1.5 group-hover:scale-102 transition-transform">
@@ -254,7 +266,7 @@ export function Partners() {
                       {brand.category}
                     </span>
                   </div>
-                </div>
+                </a>
               ))}
             </div>
           </div>

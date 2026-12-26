@@ -157,6 +157,7 @@ export interface OEMBrandPartner {
   category: string;
   subtitle?: string;
   logo: string;
+  website: string;
   tag: "network" | "av" | "security" | "computing";
 }
 
@@ -166,6 +167,7 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     name: "Cisco",
     category: "Networking & Video Collaboration",
     logo: "/partners/brands/cisco.png",
+    website: "https://www.cisco.com",
     tag: "network",
   },
   {
@@ -173,6 +175,7 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Enterprise Switching & Routing",
     subtitle: "Building Networks for People",
     logo: "/partners/brands/dlink.png",
+    website: "https://www.dlink.com",
     tag: "network",
   },
   {
@@ -180,6 +183,7 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Industrial & Structured Cabling",
     subtitle: "Sending All The Right Signals",
     logo: "/partners/brands/belden.png",
+    website: "https://www.belden.com",
     tag: "network",
   },
   {
@@ -187,12 +191,14 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Structured Cabling & Connectivity",
     subtitle: "A World of Innovation",
     logo: "/partners/brands/molex.png",
+    website: "https://www.molex.com",
     tag: "network",
   },
   {
     name: "3M",
     category: "High-Performance Cabling Systems",
     logo: "/partners/brands/3m.png",
+    website: "https://www.3m.com",
     tag: "network",
   },
   {
@@ -200,18 +206,21 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Ruckus Wireless & Optical Infrastructure",
     subtitle: "Ruckus Wireless",
     logo: "/partners/brands/commscope.png",
+    website: "https://www.commscope.com",
     tag: "network",
   },
   {
     name: "Juniper Networks",
     category: "Core Routing & AI Enterprise Switching",
     logo: "/partners/brands/juniper.png",
+    website: "https://www.juniper.net",
     tag: "network",
   },
   {
     name: "Legrand",
     category: "Structured Cable Management & Racks",
     logo: "/partners/brands/legrand.png",
+    website: "https://www.legrand.co.in",
     tag: "network",
   },
 
@@ -220,6 +229,7 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     name: "Bose",
     category: "Pro Audio & Premium Acoustics",
     logo: "/partners/brands/bose.png",
+    website: "https://www.bose.com",
     tag: "av",
   },
   {
@@ -227,18 +237,21 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Pro Audio & Digital Mixing Consoles",
     subtitle: "Make Waves",
     logo: "/partners/brands/yamaha.png",
+    website: "https://www.yamaha.com",
     tag: "av",
   },
   {
     name: "JBL",
     category: "Commercial & Auditorium Sound Systems",
     logo: "/partners/brands/jbl.png",
+    website: "https://www.jbl.com",
     tag: "av",
   },
   {
     name: "Sennheiser",
     category: "Wireless Microphone Systems",
     logo: "/partners/brands/sennheiser.png",
+    website: "https://www.sennheiser.com",
     tag: "av",
   },
   {
@@ -246,18 +259,21 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Professional AV Integration",
     subtitle: "A Samsung Company",
     logo: "/partners/brands/harman.png",
+    website: "https://www.harman.com",
     tag: "av",
   },
   {
     name: "Polycom",
     category: "Enterprise Video Conferencing",
     logo: "/partners/brands/polycom.png",
+    website: "https://www.hp.com/us-en/poly.html",
     tag: "av",
   },
   {
     name: "Sony",
     category: "HD Video & Security Displays",
     logo: "/partners/brands/sony.png",
+    website: "https://www.sony.co.in",
     tag: "av",
   },
   {
@@ -265,12 +281,14 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     category: "Public Address Systems",
     subtitle: "80 Years of Reliability",
     logo: "/partners/brands/ahuja.png",
+    website: "https://www.ahujaradios.com",
     tag: "av",
   },
   {
     name: "Heinrich",
     category: "Commercial Audio & PA Systems",
     logo: "/partners/brands/heinrich.png",
+    website: "https://www.heinrichlimited.com",
     tag: "av",
   },
 
@@ -279,36 +297,42 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     name: "Bosch",
     category: "Security & Public Address Systems",
     logo: "/partners/brands/bosch.png",
+    website: "https://www.boschsecurity.com",
     tag: "security",
   },
   {
     name: "Honeywell",
     category: "Life Safety & Building Surveillance",
     logo: "/partners/brands/honeywell.png",
+    website: "https://www.honeywell.com",
     tag: "security",
   },
   {
     name: "Axis Communications",
     category: "Network IP Cameras & Analytics",
     logo: "/partners/brands/axis.png",
+    website: "https://www.axis.com",
     tag: "security",
   },
   {
     name: "Hikvision",
     category: "AI Video Surveillance Solutions",
     logo: "/partners/brands/hikvision.png",
+    website: "https://www.hikvision.com",
     tag: "security",
   },
   {
     name: "Agni Protection",
     category: "Fire Alarm Panels & Safety Systems",
     logo: "/partners/brands/agni.png",
+    website: "https://www.agnidevices.com",
     tag: "security",
   },
   {
     name: "Panasonic",
     category: "Commercial Displays & Security",
     logo: "/partners/brands/panasonic.png",
+    website: "https://www.panasonic.com",
     tag: "security",
   },
 
@@ -317,30 +341,35 @@ export const OEM_BRAND_PARTNERS: OEMBrandPartner[] = [
     name: "HP",
     category: "Enterprise Workstations & Computing",
     logo: "/partners/brands/hp.png",
+    website: "https://www.hp.com",
     tag: "computing",
   },
   {
     name: "Dell",
     category: "Enterprise Servers & Storage Systems",
     logo: "/partners/brands/dell.png",
+    website: "https://www.dell.com",
     tag: "computing",
   },
   {
     name: "Lenovo",
     category: "Workstations & Commercial Desktops",
     logo: "/partners/brands/lenovo.png",
+    website: "https://www.lenovo.com",
     tag: "computing",
   },
   {
     name: "Fortinet",
     category: "Cybersecurity & Next-Gen Firewalls",
     logo: "/partners/brands/fortinet.png",
+    website: "https://www.fortinet.com",
     tag: "computing",
   },
   {
     name: "Samsung",
     category: "Commercial Displays & Video Walls",
     logo: "/partners/brands/samsung.png",
+    website: "https://www.samsung.com",
     tag: "computing",
   },
 ];

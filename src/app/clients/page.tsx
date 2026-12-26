@@ -774,9 +774,13 @@ export default function ClientsPage() {
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-5">
             {OEM_BRAND_PARTNERS.slice(0, 12).map((brand) => (
-              <div
+              <a
                 key={brand.name}
-                className="bg-white/95 p-2.5 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-28 sm:h-32 group hover:scale-105 transition-all"
+                href={brand.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`Visit ${brand.name} official website`}
+                className="bg-white/95 p-2.5 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-28 sm:h-32 group hover:scale-105 hover:border-[#2563EB] transition-all cursor-pointer"
               >
                 <div className="relative w-full h-20 sm:h-24">
                   <Image
@@ -786,7 +790,7 @@ export default function ClientsPage() {
                     className="object-contain p-0.5"
                   />
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </Container>
