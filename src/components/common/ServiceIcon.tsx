@@ -10,6 +10,7 @@ import {
   Sun,
   Shield,
   Layers,
+  Zap,
   type LucideProps,
 } from "lucide-react";
 
@@ -29,6 +30,7 @@ export function ServiceIcon({ name, className, ...props }: ServiceIconProps) {
     Sun,
     Shield,
     Layers,
+    Zap,
   };
 
   const IconComponent = iconMap[name] || Server;

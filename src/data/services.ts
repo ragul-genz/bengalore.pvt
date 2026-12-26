@@ -250,6 +250,35 @@ export const SERVICES_DATA: ServiceItem[] = [
     referenceHighlights:
       "220 KW Solar Rooftop Power Plant successfully executed through ITI Limited for client NAAC Bengaluru with official Appreciation Certificate.",
   },
+  {
+    slug: "electrical-substation",
+    title: "Electrical Substation Solutions",
+    tag: "HV/LV Power & Switchgear",
+    iconName: "Zap",
+    image: "/projects/substation-hv-cable-termination.jpg",
+    isPortrait: true,
+    brands: ["Schneider Electric", "ABB", "Siemens", "Mitsubishi Electric"],
+    shortDescription:
+      "Turnkey HT/LT electrical substation engineering, 11kV/33kV transformer yards, RMU switchgear, HV cable termination, earthing, and institutional power distribution.",
+    fullDescription:
+      "New Link Technologies Bangalore Pvt. Ltd. designs, supplies, erects, and commissions turnkey HT/LT electrical substations and power distribution infrastructure for campuses, data centres, and public sector facilities. From 11kV/33kV step-down transformers, Ring Main Units (RMUs), and VCB panels to precision HV cable terminations, busbar trunking, and chemical earthing grids, every installation meets CEIG and IS/IEC safety standards.",
+    features: [
+      "11kV / 33kV HT & LT transformer yard engineering and commissioning",
+      "Ring Main Units (RMU), Vacuum Circuit Breakers (VCB), and PCC/MCC panels",
+      "High-voltage XLPE cable laying, jointing, and heat-shrink termination",
+      "Automated Power Factor Correction (APFC) & synchronization panels",
+      "IS 3043 compliant chemical earthing pits and lightning protection grids",
+      "Statutory CEIG / BESCOM inspection coordination and safety documentation",
+    ],
+    deliverables: [
+      "Electrical load study, single-line diagram (SLD), and substation layout",
+      "Transformer, switchgear, HT/LT panel, and cable trench installation",
+      "Hi-pot, relay protection, and earth resistance testing & certification",
+      "As-built schematics, O&M manuals, and preventive maintenance support",
+    ],
+    referenceHighlights:
+      "Turnkey HT/LT substation, switchgear, and mission-critical power distribution infrastructure engineered for institutional campuses and data centres across Karnataka.",
+  },
 ];
 
 export function getServiceBySlug(slug: string): ServiceItem | undefined {
