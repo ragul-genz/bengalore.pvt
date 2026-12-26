@@ -27,7 +27,6 @@ const GALLERY_PHOTOS: PhotoItem[] = [
   { src: "/clients/photos/tumkur-computer-lab.jpg", title: "Tumkur University — Computer Lab", category: "Project Sites" },
   { src: "/clients/photos/tumkur-inauguration.jpg", title: "Tumkur University — Project Inauguration", category: "Project Sites" },
   { src: "/clients/photos/sjbit-campus-fiber-handover.jpg", title: "SJBIT — Campus Optical Fiber Handover", category: "Project Sites" },
-  { src: "/clients/photos/igich-hospital-campus.jpg", title: "IGICH — Hospital Campus Deployment", category: "Project Sites" },
 
   // Kannadotsava Marathon Event Photos
   { src: "/events/kannadotsava/marathon-inauguration-2026.jpg", title: "Kannadotsava Marathon — Inauguration", category: "Kannadotsava" },

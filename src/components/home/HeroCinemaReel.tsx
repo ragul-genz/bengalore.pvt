@@ -67,11 +67,6 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
   },
   {
-    id: "igich-campus",
-    title: "Hospital Campus Networking & Digital Infrastructure — IGICH",
-    image: "/clients/photos/igich-hospital-campus.jpg",
-  },
-  {
     id: "command-room",
     title: "Enterprise Multi-Display Video Wall & Security Command",
     image: "/services/cctv-command-center.jpg",

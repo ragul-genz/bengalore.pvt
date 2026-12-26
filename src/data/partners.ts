@@ -479,15 +479,4 @@ export const CLIENT_PROJECT_PHOTOS: ClientProjectPhoto[] = [
     caption: "Continuous 24/7 monitoring workstation overseeing campus fiber link status, bandwidth distribution, and data centre telemetry.",
     highlights: ["24/7 Telemetry Monitoring", "Campus Fiber Link Status", "Core Switch Telemetry"],
   },
-  {
-    id: "igich-hospital-campus",
-    title: "Pediatric Healthcare Campus Technology Infrastructure",
-    client: "Indira Gandhi Institute of Child Health (IGICH)",
-    category: "Healthcare Infrastructure",
-    sectorTag: "healthcare",
-    location: "Bengaluru, Karnataka",
-    image: "/clients/photos/igich-hospital-campus.jpg",
-    caption: "Enterprise technology and networking infrastructure supporting specialized pediatric clinical operations and administrative workflows.",
-    highlights: ["Healthcare-Grade Cabling", "High-Reliability Architecture", "Public Hospital Support"],
-  },
 ];
