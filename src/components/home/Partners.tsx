@@ -42,11 +42,11 @@ export function Partners() {
   const row2Brands = OEM_BRAND_PARTNERS.slice(half);
 
   return (
-    <section className="py-24 md:py-32 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-b border-slate-200">
-      <Container size="default" className="relative z-10 space-y-20">
+    <section className="py-10 md:py-14 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-b border-slate-200">
+      <Container size="default" className="relative z-10 space-y-10 sm:space-y-12">
         {/* 1. Public Sector Strategic Collaborations */}
         <div>
-          <div className="text-center max-w-4xl mx-auto mb-14 space-y-4">
+          <div className="text-center max-w-4xl mx-auto mb-8 sm:mb-10 space-y-4">
             <FadeIn
               mode="view"
               delay={0.03}

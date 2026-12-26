@@ -32,7 +32,7 @@ export function CtaSection() {
       {/* ======================================================== */}
       {/* 1. CORPORATE LOGO NAVY "Got a vision? Let's make it real." BANNER */}
       {/* ======================================================== */}
-      <section className="relative w-full py-28 sm:py-36 md:py-44 bg-[#0B1F3A] text-white flex flex-col items-center justify-center text-center px-6 overflow-hidden select-none border-b border-[#142B4A]">
+      <section className="relative w-full py-12 sm:py-16 md:py-20 bg-[#0B1F3A] text-white flex flex-col items-center justify-center text-center px-6 overflow-hidden select-none border-b border-[#142B4A]">
         <Container size="default" className="relative z-10 max-w-4xl mx-auto space-y-6">
           <motion.h2
             initial={{ opacity: 0, y: 25 }}
@@ -83,7 +83,7 @@ export function CtaSection() {
       {/* ======================================================== */}
       <section
         id="contact-form-section"
-        className="py-24 sm:py-32 bg-white text-slate-900 relative overflow-hidden border-t border-slate-200"
+        className="py-10 sm:py-14 bg-white text-slate-900 relative overflow-hidden border-t border-slate-200"
       >
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start max-w-6xl mx-auto">

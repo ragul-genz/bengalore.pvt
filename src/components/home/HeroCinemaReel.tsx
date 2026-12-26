@@ -73,9 +73,9 @@ export function HeroCinemaReel() {
   }, [isPaused, goNext]);
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6">
+    <div className="max-w-7xl mx-auto px-3 sm:px-6">
       <div
-        className="relative w-full h-[210px] sm:h-[320px] md:h-[370px] lg:h-[410px] rounded-2xl sm:rounded-3xl overflow-hidden select-none bg-[#050B14] border border-white/15 shadow-2xl"
+        className="relative w-full h-[210px] sm:h-[320px] md:h-[360px] lg:h-[400px] rounded-2xl sm:rounded-3xl overflow-hidden select-none bg-[#050B14] border border-white/15 shadow-2xl"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >

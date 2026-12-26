@@ -32,13 +32,13 @@ const LEADERSHIP_TEAM: TeamMember[] = [
 
 export function TeamSection() {
   return (
-    <section className="py-24 md:py-36 bg-[#F0F2F5] text-slate-900 relative overflow-hidden border-b border-slate-300/80 select-none">
+    <section className="py-10 md:py-14 bg-[#F0F2F5] text-slate-900 relative overflow-hidden border-b border-slate-300/80 select-none">
       {/* Background Ambient Grid */}
       <div className="absolute inset-0 pointer-events-none opacity-40">
         <div className="absolute inset-0 bg-[radial-gradient(#0000000a_1px,transparent_1px)] [background-size:24px_24px]" />
       </div>
 
-      <Container size="default" className="relative z-10 space-y-20">
+      <Container size="default" className="relative z-10 space-y-10 sm:space-y-12">
         {/* ======================================================== */}
         {/* 1. SECTION HEADER MATCHING "Humans of EUR" EXACT STYLE */}
         {/* ======================================================== */}
@@ -110,7 +110,7 @@ export function TeamSection() {
         {/* Full-Width Interactive Photo: Grayscale -> Color on Hover */}
         {/* (Exact match to frames 00:01, 00:04, 00:08 in reference video) */}
         {/* ======================================================== */}
-        <div className="space-y-6 pt-6">
+        <div className="space-y-5 pt-2">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <h3 className="text-3xl sm:text-5xl md:text-6xl font-extrabold font-heading text-slate-900 tracking-tight">
               The New Link Engineering Tribe

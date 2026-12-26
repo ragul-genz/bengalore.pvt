@@ -168,11 +168,11 @@ export function AboutPreview() {
       {/* ======================================================== */}
       <section
         id="about-details"
-        className="py-20 md:py-28 bg-[#F4F5F7] text-slate-900 relative overflow-hidden select-none border-b border-slate-200"
+        className="py-10 md:py-14 bg-[#F4F5F7] text-slate-900 relative overflow-hidden select-none border-b border-slate-200"
       >
         <Container size="default" className="relative z-10">
           {/* Subtitle / Moments Quote Header (Exact match to top of video frames 00:01 - 00:07) */}
-          <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-1.5 px-4">
+          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-1.5 px-4">
             <p className="text-base sm:text-lg md:text-xl text-slate-500 font-light">
               We measure success not just in milestones, but in mission-critical uptime
             </p>

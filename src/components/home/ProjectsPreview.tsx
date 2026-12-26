@@ -105,8 +105,8 @@ export function ProjectsPreview() {
   const activeProject = FLAGSHIP_PROJECTS[activeIndex];
 
   return (
-    <section className="py-24 md:py-36 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-b border-slate-200 select-none">
-      <Container size="default" className="relative z-10 space-y-12 sm:space-y-16">
+    <section className="py-10 md:py-14 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-b border-slate-200 select-none">
+      <Container size="default" className="relative z-10 space-y-8 sm:space-y-10">
         {/* ======================================================== */}
         {/* SECTION HEADER MATCHING "Flagship Creations" EXACT STYLE */}
         {/* ======================================================== */}

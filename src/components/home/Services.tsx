@@ -103,8 +103,8 @@ export function Services() {
   const activeService = SERVICES_SPLIT_LIST[activeIndex];
 
   return (
-    <section className="py-24 md:py-36 bg-[#0B1F3A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
-      <Container size="default" className="relative z-10 space-y-14 sm:space-y-16">
+    <section className="py-10 md:py-14 bg-[#0B1F3A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
+      <Container size="default" className="relative z-10 space-y-8 sm:space-y-10">
         {/* ======================================================== */}
         {/* SECTION HEADER MATCHING "What We Do" EXACT STYLE */}
         {/* ======================================================== */}
