@@ -365,14 +365,14 @@ export default function ClientsPage() {
                 >
                   <div className="space-y-4">
                     {/* Official Client Photo / Logo Container (Large Capsule for Maximum Clarity) */}
-                    <div className="relative w-full h-40 rounded-2xl bg-slate-50 border border-slate-200 p-3 flex items-center justify-center overflow-hidden shadow-xs group-hover:scale-[1.02] transition-all">
+                    <div className="relative w-full h-44 rounded-2xl bg-slate-50 border border-slate-200 p-2 flex items-center justify-center overflow-hidden shadow-xs group-hover:scale-[1.02] transition-all">
                       {client.logo ? (
                         <Image
                           src={client.logo}
                           alt={`${client.name} official emblem`}
-                          width={320}
-                          height={160}
-                          className="max-h-32 max-w-[92%] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                          width={360}
+                          height={180}
+                          className="max-h-36 max-w-[95%] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
                         />
                       ) : (
                         <div className="w-16 h-16 rounded-xl bg-slate-100 flex items-center justify-center">
@@ -781,14 +781,14 @@ export default function ClientsPage() {
             {OEM_BRAND_PARTNERS.slice(0, 12).map((brand) => (
               <div
                 key={brand.name}
-                className="bg-white/95 p-3.5 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-24 sm:h-28 group hover:scale-105 transition-all"
+                className="bg-white/95 p-2.5 rounded-2xl border border-white/20 shadow-md flex items-center justify-center h-28 sm:h-32 group hover:scale-105 transition-all"
               >
-                <div className="relative w-full h-16 sm:h-20">
+                <div className="relative w-full h-20 sm:h-24">
                   <Image
                     src={brand.logo}
                     alt={`${brand.name} OEM Partner`}
                     fill
-                    className="object-contain p-1"
+                    className="object-contain p-0.5"
                   />
                 </div>
               </div>
