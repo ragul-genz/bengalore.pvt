@@ -42,7 +42,7 @@ export default function ServicesPage() {
       {/* ======================================================== */}
       {/* 1. HERO SECTION: ICONIC OVERLAPPING "OUR SERVICES" LAYOUT */}
       {/* ======================================================== */}
-      <section className="relative pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Philosophy & Services Purpose */}
@@ -114,7 +114,7 @@ export default function ServicesPage() {
       {/* ======================================================== */}
       {/* 2. FOUR HORIZONTAL VALUE CARDS */}
       {/* ======================================================== */}
-      <section className="py-12 sm:py-16 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-8 sm:py-10 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             <div className="bg-white rounded-3xl p-6 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[140px]">
@@ -151,7 +151,7 @@ export default function ServicesPage() {
       {/* ======================================================== */}
       {/* 3. SERVICES GRID SECTION */}
       {/* ======================================================== */}
-      <SectionReveal className="py-16 md:py-24 relative overflow-hidden bg-white border-b border-slate-200">
+      <SectionReveal className="py-10 md:py-14 relative overflow-hidden bg-white border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
             <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
@@ -322,7 +322,7 @@ export default function ServicesPage() {
       {/* ======================================================== */}
       {/* 4. BOTTOM CONSULTATION CTA */}
       {/* ======================================================== */}
-      <SectionReveal className="py-20 bg-[#F8FAFC] text-[#0F172A] border-t border-slate-200">
+      <SectionReveal className="py-10 md:py-12 bg-[#F8FAFC] text-[#0F172A] border-t border-slate-200">
         <Container size="default">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-10 sm:p-14 text-center text-white shadow-2xl space-y-6">
             <FadeIn mode="view" delay={0.04} y={8} duration={0.42}>

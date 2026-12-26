@@ -240,7 +240,7 @@ export default function EventsPage() {
       {/* ======================================================== */}
       {/* 1. HERO SECTION: ICONIC OVERLAPPING EVENT PILLAR LAYOUT */}
       {/* ======================================================== */}
-      <section className="relative pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Purpose Statement & Official Kannadotsava Metadata */}
@@ -418,7 +418,7 @@ export default function EventsPage() {
       {/* ======================================================== */}
       {/* 2. AUTHENTIC CASE STUDIES WITH "SHOW PHOTOS" TOGGLE */}
       {/* ======================================================== */}
-      <section className="py-20 sm:py-28 bg-[#F1F5F9] border-b border-slate-200 relative overflow-hidden">
+      <section className="py-10 sm:py-14 bg-[#F1F5F9] border-b border-slate-200 relative overflow-hidden">
         <Container size="default" className="space-y-20">
           {EVENT_CASE_STUDIES.map((event) => {
             const isExpanded = expandedEvents[event.id] ?? false;

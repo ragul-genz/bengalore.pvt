@@ -50,7 +50,7 @@ export default function ContactPage() {
       {/* ======================================================== */}
       {/* 1. HERO SECTION: ICONIC OVERLAPPING "CONTACT US" LAYOUT */}
       {/* ======================================================== */}
-      <section className="relative pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Philosophy & Contact Purpose */}
@@ -122,7 +122,7 @@ export default function ContactPage() {
       {/* ======================================================== */}
       {/* 2. FOUR HORIZONTAL VALUE CARDS */}
       {/* ======================================================== */}
-      <section className="py-12 sm:py-16 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-8 sm:py-10 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             <div className="bg-white rounded-3xl p-6 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[140px]">

@@ -63,7 +63,7 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:01 - 00:05) */}
       {/* Left: Manifesto & Purpose | Right: Vertical Logo Color Pillar + Overlapping "About Us" */}
       {/* ======================================================== */}
-      <section className="relative pt-32 sm:pt-40 pb-20 sm:pb-28 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Philosophy & Institutional Purpose */}
@@ -157,7 +157,7 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:06 - 00:13) */}
       {/* Curved Widescreen Display + Centered Headline + Clickable Next Arrow */}
       {/* ======================================================== */}
-      <section className="py-20 sm:py-28 bg-[#0B1F3A] border-b border-[#142B4A] relative overflow-hidden select-none text-white">
+      <section className="py-10 sm:py-14 bg-[#0B1F3A] border-b border-[#142B4A] relative overflow-hidden select-none text-white">
         <Container size="default" className="relative z-10 space-y-8">
           {/* Top Label & Counter */}
           <div className="flex items-center justify-between text-xs font-mono text-slate-300 border-b border-white/15 pb-4">
@@ -229,7 +229,7 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:14 - 00:16) */}
       {/* Alternating White Solid Cards & Dark Glass Cards on Brand Black Canvas */}
       {/* ======================================================== */}
-      <section className="py-14 sm:py-16 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-8 sm:py-10 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {/* Card 1: Collaborate (Solid White Card) */}
@@ -304,7 +304,7 @@ export function AboutClient() {
       {/* (1:1 Match to Video Frames 00:17 - 00:20) */}
       {/* Left: Detailed Mission Text | Right: Real Photographic Mosaic */}
       {/* ======================================================== */}
-      <section className="py-16 sm:py-24 bg-white border-b border-slate-200 relative overflow-hidden text-[#0F172A]">
+      <section className="py-10 sm:py-14 bg-white border-b border-slate-200 relative overflow-hidden text-[#0F172A]">
         <Container size="default">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left: Detailed Mission Narrative (Matching Text from Frame 00:20) */}
@@ -386,7 +386,7 @@ export function AboutClient() {
       {/* 5. "FOUNDER'S NOTE" */}
       {/* Frames: Director M.G. Girish Manifesto & Authentic Portrait */}
       {/* ======================================================== */}
-      <section className="py-16 sm:py-24 bg-[#0B1F3A] text-white relative overflow-hidden select-none border-b border-[#142B4A]">
+      <section className="py-10 sm:py-14 bg-[#0B1F3A] text-white relative overflow-hidden select-none border-b border-[#142B4A]">
         <Container size="default" className="relative z-10 space-y-12">
           {/* Header */}
           <div className="text-center max-w-4xl mx-auto space-y-4">
@@ -481,7 +481,7 @@ export function AboutClient() {
       {/* ======================================================== */}
       {/* 6. "HUMANS OF NEW LINK" LEADERSHIP BOARD (2 AUTHENTIC DIRECTORS) */}
       {/* ======================================================== */}
-      <section className="py-16 sm:py-24 bg-[#0E274A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
+      <section className="py-10 sm:py-14 bg-[#0E274A] text-white relative overflow-hidden border-b border-[#142B4A] select-none">
         <Container size="default" className="relative z-10 space-y-16">
           <div className="text-center max-w-4xl mx-auto space-y-3">
             <h2 className="text-4xl sm:text-6xl md:text-7xl font-extrabold font-heading text-white tracking-tight leading-none">
@@ -556,7 +556,7 @@ export function AboutClient() {
       {/* ======================================================== */}
       {/* 7. EXECUTIVE TURNKEY CONSULTATION CTA */}
       {/* ======================================================== */}
-      <section className="py-14 sm:py-20 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden">
+      <section className="py-10 sm:py-12 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden">
         <Container size="default">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-10 sm:p-14 text-center text-white shadow-2xl space-y-6">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-slate-200 text-xs font-mono uppercase tracking-wider">
