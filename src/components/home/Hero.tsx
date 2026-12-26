@@ -73,12 +73,12 @@ export function Hero() {
     }, 380);
   };
 
-  // 2. Initial Brand Logo Reveal Intro Sequence (Chain-Pull New + Link)
+  // 2. Initial Brand Logo Reveal Intro Sequence (Chain-Pull Letters -> New Link)
   useEffect(() => {
     const introTimer = setTimeout(() => {
       setShowIntroLogo(false);
       triggerRapidMontage();
-    }, 1300);
+    }, 2400);
 
     return () => clearTimeout(introTimer);
   }, []);
@@ -96,19 +96,19 @@ export function Hero() {
       slideStep++;
       if (slideStep < AUTHENTIC_PROJECT_REELS.length) {
         setCurrentSlide(slideStep);
-        cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
+        cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
       } else {
         setShowFinale(true);
         cinemaStepTimerRef.current = setTimeout(() => {
           setShowFinale(false);
           slideStep = 0;
           setCurrentSlide(0);
-          cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
-        }, 3200);
+          cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
+        }, 3600);
       }
     };
 
-    cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
+    cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
 
     return () => {
       if (cinemaStepTimerRef.current) clearTimeout(cinemaStepTimerRef.current);
