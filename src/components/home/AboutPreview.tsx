@@ -348,7 +348,7 @@ export function AboutPreview() {
                 {/* Photo Reveal on Hover (Smooth transition matching video frames 00:05) */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out pointer-events-none">
                   <Image
-                    src="/projects/project-modular-datacenter.png"
+                    src="/clients/photos/uas-raichur-server-farm.jpg"
                     alt="Mission-Critical SLA Accountability"
                     fill
                     sizes="400px"

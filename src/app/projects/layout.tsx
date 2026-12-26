@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description:
       "Demonstrated track record of enterprise IT, optical fiber networking, and turnkey infrastructure projects.",
     url: "https://www.newlinktec.com/projects",
-    images: ["/projects/project-modular-datacenter.png"],
+    images: ["/clients/photos/uas-raichur-server-farm.jpg"],
   },
 };
 

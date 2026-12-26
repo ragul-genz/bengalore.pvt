@@ -35,7 +35,7 @@ const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     location: "Raichur, Karnataka",
     specs: "Tier-3 Architecture • In-Row Precision Cooling • High-Density Racks",
     description: "Designed, engineered, and commissioned complete server room infrastructure with hot/cold aisle isolation, smart rack PDU distribution, and uninterrupted power backup for university academic computing.",
-    image: "/projects/project-modular-datacenter.png",
+    image: "/clients/photos/uas-raichur-server-farm.jpg",
     tag: "TURNKEY DATA CENTRE",
   },
   {
@@ -47,7 +47,7 @@ const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     location: "Bengaluru, Karnataka",
     specs: "Ultra-Narrow Bezel Displays • 4K Matrix Switching • Ergonomic Consoles",
     description: "Multi-screen matrix monitoring suite engineered for round-the-clock facility surveillance, physical security telemetry, and network operations center (NOC) situational awareness.",
-    image: "/projects/project-command-room-video-wall.png",
+    image: "/services/cctv-command-center.jpg",
     tag: "SURVEILLANCE & NOC",
   },
   {

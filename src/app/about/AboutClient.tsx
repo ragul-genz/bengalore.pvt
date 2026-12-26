@@ -17,7 +17,7 @@ import { COMPANY_DETAILS } from "@/data/company";
 const CINEMA_SLIDES = [
   {
     id: 1,
-    image: "/projects/project-modular-datacenter.png",
+    image: "/clients/photos/uas-raichur-server-farm.jpg",
     headline: "INFRASTRUCTURE THAT EMPOWERS",
     subline: "UAS Raichur • Turnkey Modular Data Centre Integration",
   },

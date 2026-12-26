@@ -26,7 +26,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "data-centre-solutions",
     client: "University of Agricultural Sciences (UAS), Raichur",
     specs: "Tier-3 Architecture • Cold Aisle Containment • Smart PDU Racks",
-    image: "/projects/project-modular-datacenter.png",
+    image: "/clients/photos/uas-raichur-server-farm.jpg",
   },
   {
     number: "02.",
