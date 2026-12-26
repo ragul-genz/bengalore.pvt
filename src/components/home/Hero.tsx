@@ -182,7 +182,7 @@ export function Hero() {
               {/* Official Authentic New Link Technologies Logo in Tight White Capsule */}
               <div className="relative px-4 py-2.5 sm:px-6 sm:py-3 rounded-3xl bg-white shadow-2xl border border-white/60 flex items-center justify-center">
                 <Image
-                  src="/logo/company-logo.png"
+                  src="/logo/newlink-logo-v2.png"
                   alt="New Link Technologies Bangalore Pvt. Ltd."
                   width={340}
                   height={136}

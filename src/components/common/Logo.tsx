@@ -34,7 +34,7 @@ export function Logo({
       )}
     >
       <Image
-        src="/logo/company-logo.png"
+        src="/logo/newlink-logo-v2.png"
         alt="New Link Technologies Bangalore Pvt. Ltd. - Connecting Values"
         width={currentDim.width}
         height={currentDim.height}
@@ -50,7 +50,7 @@ export function Logo({
       )}
     >
       <Image
-        src="/logo/company-logo-transparent.png"
+        src="/logo/newlink-logo-v2.png"
         alt="New Link Technologies Bangalore Pvt. Ltd. - Connecting Values"
         width={currentDim.width}
         height={currentDim.height}

@@ -90,7 +90,7 @@ export function Navbar() {
             aria-label="New Link Technologies Bangalore Pvt. Ltd. Home - Connecting Values"
           >
             <Image
-              src="/logo/company-logo.png"
+              src="/logo/newlink-logo-v2.png"
               alt="New Link Technologies Bangalore Pvt. Ltd. - Connecting Values"
               width={185}
               height={74}
@@ -159,11 +159,11 @@ export function Navbar() {
                   aria-label="New Link Technologies Home"
                 >
                   <Image
-                    src="/logo/company-logo-transparent.png"
+                    src="/logo/newlink-logo-v2.png"
                     alt="New Link Technologies Bangalore Pvt. Ltd."
-                    width={130}
-                    height={38}
-                    className="h-7 w-auto object-contain"
+                    width={165}
+                    height={66}
+                    className="h-9 w-auto object-contain"
                   />
                 </Link>
 

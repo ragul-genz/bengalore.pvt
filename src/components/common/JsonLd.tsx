@@ -13,7 +13,7 @@ export function JsonLd() {
         url: "https://www.newlinktec.com",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.newlinktec.com/logo/company-logo.png",
+          url: "https://www.newlinktec.com/logo/newlink-logo-v2.png",
           caption: COMPANY_DETAILS.name,
         },
         image: "https://www.newlinktec.com/leadership/director-mg-girish.jpg",
