@@ -179,15 +179,15 @@ export function Hero() {
               transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
               className="relative flex flex-col items-center text-center space-y-4 z-10 px-4"
             >
-              {/* Official Authentic New Link Technologies Logo in White Capsule */}
-              <div className="relative px-8 py-5 sm:px-12 sm:py-6 rounded-3xl bg-white shadow-2xl border border-white/60 flex items-center justify-center">
+              {/* Official Authentic New Link Technologies Logo in Tight White Capsule */}
+              <div className="relative px-4 py-2.5 sm:px-6 sm:py-3 rounded-3xl bg-white shadow-2xl border border-white/60 flex items-center justify-center">
                 <Image
                   src="/logo/company-logo.png"
                   alt="New Link Technologies Bangalore Pvt. Ltd."
-                  width={280}
-                  height={80}
+                  width={340}
+                  height={136}
                   priority
-                  className="h-12 sm:h-16 md:h-20 w-auto object-contain select-none"
+                  className="h-16 sm:h-20 md:h-24 w-auto object-contain select-none"
                 />
               </div>
 

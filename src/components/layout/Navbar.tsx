@@ -83,19 +83,19 @@ export function Navbar() {
         )}
       >
         <div className="flex items-center justify-between max-w-7xl mx-auto">
-          {/* Authentic New Link Technologies Logo (With Crisp White Glass Capsule) */}
+          {/* Authentic New Link Technologies Logo (Tight White Capsule, Larger Logo) */}
           <Link
             href="/"
-            className="inline-flex items-center bg-white/95 hover:bg-white backdrop-blur-md px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-2xl border border-white/40 shadow-lg shadow-black/20 hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 focus-visible:outline-none"
+            className="inline-flex items-center bg-white hover:bg-white px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-2xl border border-white/50 shadow-lg shadow-black/20 hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 focus-visible:outline-none"
             aria-label="New Link Technologies Bangalore Pvt. Ltd. Home - Connecting Values"
           >
             <Image
-              src="/logo/company-logo-transparent.png"
+              src="/logo/company-logo.png"
               alt="New Link Technologies Bangalore Pvt. Ltd. - Connecting Values"
-              width={145}
-              height={44}
+              width={185}
+              height={74}
               priority
-              className="h-7 sm:h-8 w-auto object-contain"
+              className="h-9 sm:h-11 w-auto object-contain"
             />
           </Link>
 

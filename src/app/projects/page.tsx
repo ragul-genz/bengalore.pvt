@@ -281,8 +281,8 @@ export default function ProjectsPage() {
                       isEven ? "lg:order-1" : "lg:order-2"
                     }`}
                   >
-                    <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#2563EB] uppercase tracking-wider">
-                      <Building2 className="w-4 h-4 text-[#2563EB]" />
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-[#2563EB]/10 border border-[#2563EB]/25 text-xs sm:text-sm font-mono font-extrabold text-[#0B1F3A] uppercase tracking-wide">
+                      <Building2 className="w-4 h-4 text-[#2563EB] shrink-0" />
                       <span>{project.client}</span>
                     </div>
 

@@ -81,10 +81,10 @@ export const COMPANY_DETAILS = {
       { display: "+91 95353 14141", raw: "+919535314141" },
       { display: "+91 95356 31616", raw: "+919535631616" },
     ],
-    email: "sales-support@newlinktec.com",
+    email: "girish.mg@newlinktec.com",
     emails: [
-      "sales-support@newlinktec.com",
       "girish.mg@newlinktec.com",
+      "sales-support@newlinktec.com",
     ],
     address: {
       line1: "No. 12/1, 1st Floor,",

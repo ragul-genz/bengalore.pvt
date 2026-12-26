@@ -19,9 +19,9 @@ export function Logo({
   const isDark = variant === "dark";
 
   const dimensions = {
-    sm: { width: 108, height: 38, maxHeight: "max-h-[36px]" },
-    md: { width: 136, height: 48, maxHeight: "max-h-[44px]" },
-    lg: { width: 165, height: 58, maxHeight: "max-h-[54px]" },
+    sm: { width: 140, height: 56, maxHeight: "max-h-[42px]" },
+    md: { width: 175, height: 70, maxHeight: "max-h-[52px]" },
+    lg: { width: 215, height: 86, maxHeight: "max-h-[64px]" },
   };
 
   const currentDim = dimensions[size];
@@ -29,7 +29,7 @@ export function Logo({
   const content = isDark ? (
     <div
       className={cn(
-        "inline-flex items-center bg-white px-3.5 py-2 rounded-xl border border-slate-700/60 shadow-sm transition-transform duration-200 hover:scale-[1.02]",
+        "inline-flex items-center bg-white px-2.5 py-1 rounded-xl border border-slate-700/60 shadow-sm transition-transform duration-200 hover:scale-[1.02]",
         className
       )}
     >

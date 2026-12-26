@@ -40,7 +40,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     id: "modular-datacenter",
     title: "Modular Data Centre (MDC) Implementation",
     category: "Data Centre Solutions",
-    client: "Institutional & Enterprise Computing Facility",
+    client: "University of Agricultural Sciences (UAS), Raichur",
     image: "/clients/photos/uas-raichur-server-farm.jpg",
     secondaryImage: "/clients/photos/uas-raichur-datacenter-inauguration.jpg",
     description:
@@ -98,7 +98,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "Enterprise Command Room Video Wall & Surveillance Center",
     category: "Surveillance & Control Room",
     client: "High-Security Operations & Command Center",
-    image: "/projects/project-command-room-video-wall.png",
+    image: "/services/cctv-command-center.jpg",
     description:
       "Turnkey architectural design and installation of an enterprise Command & Control Room. Encompasses an ultra-narrow bezel multi-display video wall, dual multi-monitor operator stations, ergonomic console integration with New Link branding, and 24/7 security monitoring visualization.",
     scope:

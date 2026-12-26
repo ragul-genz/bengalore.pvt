@@ -9,7 +9,6 @@ import {
   Camera,
   Maximize2,
   Phone,
-  Mail,
   ChevronDown,
   Calendar,
   MapPin,
@@ -22,7 +21,6 @@ import {
   Lightbox,
   CINEMATIC_EASE,
 } from "@/components/common";
-import { COMPANY_DETAILS } from "@/data/company";
 
 interface EventCaseStudy {
   id: string;
@@ -51,7 +49,7 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
   {
     id: "kannadotsava-marathon",
     index: "001",
-    total: "004",
+    total: "002",
     title: "KANNADOTSAVA MARATHON 2026",
     nativeTitle: "ಕನ್ನಡೋತ್ಸವ ಮ್ಯಾರಥಾನ್ 2026",
     tagline: "3 KM Walk & 5 KM Run • Saturday, 19 December 2026 • Bangalore University Campus",
@@ -106,101 +104,9 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
     ],
   },
   {
-    id: "schedule-amenities",
-    index: "002",
-    total: "004",
-    title: "EVENT ITINERARY & RUNNER AMENITIES",
-    nativeTitle: "ವೇಳಾಪಟ್ಟಿ & ಸವಲತ್ತುಗಳು",
-    tagline: "Tentative Schedule • ₹1,250 All-Inclusive Runner Kit • Medals & Finisher Apparel",
-    mainImage: "/events/kannadotsava/medal-front-back.jpg",
-    yearTag: "KIT & SCHEDULE",
-    description:
-      "EVERY REGISTERED PARTICIPANT (₹1,250 ENTRY) RECEIVES THE EXCLUSIVE OFFICIAL FINISHER PACKAGE: CUSTOMISED KANNADOTSAVA MARATHON DRI-FIT T-SHIRT, CAST COMMEMORATIVE FINISHER MEDAL WITH KANNADA MOTIFS, CERTIFICATE OF COMPLETION, ENERGIZING BREAKFAST PACK, BRANDED TOTE BAG, AND A DEDICATED KANNADA LEARNING BOOK.",
-    websiteUrl: "https://www.kannadotsava.com/event-details",
-    websiteLabel: "kannadotsava.com/event-details",
-    schedule: [
-      { time: "06:00 AM", event: "Registration & Bib Check-in" },
-      { time: "07:00 AM", event: "Zumba & Mass Energizer Warm-up" },
-      { time: "07:30 AM", event: "Ceremonial Flag Off (3K & 5K)" },
-      { time: "09:30 AM", event: "Prize Distribution & Breakfast" },
-    ],
-    kitItems: [
-      "Customised Kannadotsava Marathon T-Shirt",
-      "Cast Finisher Medal (Front & Back Engravings)",
-      "Official Certificate of Participation",
-      "Nutritious Breakfast Pack & Hydration",
-      "Branded Commemorative Tote Bag",
-      "Kannada Learning & Heritage Book",
-    ],
-    photos: [
-      {
-        title: "Commemorative Medal (Front & Back)",
-        caption: "Double-sided cast metal finisher medal with Karnataka state map and Kannada calligraphy.",
-        image: "/events/kannadotsava/medal-front-back.jpg",
-      },
-      {
-        title: "Official Kannadotsava T-Shirt",
-        caption: "Dri-fit athletic running t-shirt designed specifically for the 2026 Marathon.",
-        image: "/events/kannadotsava/tshirt.jpg",
-      },
-      {
-        title: "Finisher Certificate of Participation",
-        caption: "Official authenticated certificate awarded to all 3K Walk and 5K Run finishers.",
-        image: "/events/kannadotsava/certificate.jpg",
-      },
-      {
-        title: "Finisher Medal Close-up",
-        caption: "High-relief finish celebrating personal endurance and Kannada cultural preservation.",
-        image: "/events/kannadotsava/medal.jpg",
-      },
-    ],
-  },
-  {
-    id: "mission-partnership",
-    index: "003",
-    total: "004",
-    title: "MISSION, IDENTITY & PARTNERSHIP",
-    nativeTitle: "ನಮ್ಮ ದೃಷ್ಟಿಕೋನ · Our Vision",
-    tagline: "Concept by Raksana Foundation • Strategic Partner: New Link Technologies",
-    mainImage: "/events/kannadotsava/marathon-logo-trimmed.png",
-    yearTag: "CONNECTING VALUES",
-    description:
-      "“ಕನ್ನಡ ಕೇವಲ ನಾವು ಮಾತನಾಡುವ ಭಾಷೆಯಲ್ಲ; ಅದು ನಮ್ಮ ಅಸ್ಮಿತೆ, ನಮ್ಮ ಹೆಮ್ಮೆ ಮತ್ತು ನಮ್ಮ ಪರಂಪರೆ. ಅದನ್ನು ಉಳಿಸಿ, ಬೆಳೆಸಿ, ಮುಂದಿನ ಪೀಳಿಗೆಗೆ ಹೆಮ್ಮೆಯಿಂದ ಹಸ್ತಾಂತರಿಸುವುದು ನಮ್ಮೆಲ್ಲರ ಜವಾಬ್ದಾರಿ.” (KANNADA IS AN IDENTITY WE MUST PRESERVE, PRACTISE AND PASS ON). NEW LINK TECHNOLOGIES BANGALORE PVT. LTD. PROUDLY SERVES AS OFFICIAL STRATEGIC BUSINESS PARTNER UNDER OUR MOTTO 'CONNECTING VALUES'.",
-    websiteUrl: "https://www.kannadotsava.com",
-    websiteLabel: "www.kannadotsava.com",
-    highlights: [
-      "Strategic Business Partner: New Link Technologies Bangalore Pvt. Ltd.",
-      "Concept & Copyright: Raksana Foundation",
-      "Linguistic and cultural outreach across Karnataka schools, universities, and industries",
-      "Bridging generational gaps to establish Kannada as a digital and technological powerhouse",
-    ],
-    photos: [
-      {
-        title: "Kannadotsava Marathon Insignia",
-        caption: "Symbol of athletic perseverance, community solidarity, and Kannada linguistic heritage.",
-        image: "/events/kannadotsava/emblem-icon.png",
-      },
-      {
-        title: "Community Heritage Walk & Run",
-        caption: "Uniting citizens from across Karnataka under a single banner of cultural pride.",
-        image: "/events/kannadotsava/hero-group.webp",
-      },
-      {
-        title: "Campus Grounds & Scenic Course",
-        caption: "Bangalore University Jnana Bharathi campus course amidst lush greenery.",
-        image: "/events/kannadotsava/hero-vidhana-soudha.jpg",
-      },
-      {
-        title: "Official Finisher Certification",
-        caption: "Passing on Kannada literature, history, and linguistic pride to youth and children.",
-        image: "/events/kannadotsava/certificate.jpg",
-      },
-    ],
-  },
-  {
     id: "manufacturer-forum-2023",
-    index: "004",
-    total: "004",
+    index: "002",
+    total: "002",
     title: "2023 MANUFACTURER FORUM • BANGALORE",
     nativeTitle: "Corporate Conference & AV Production",
     tagline: "Presented by Sustainable Apparel Coalition • The Grand Magrath, Bengaluru",
@@ -298,8 +204,6 @@ const EVENT_CASE_STUDIES: EventCaseStudy[] = [
 export default function EventsPage() {
   const [expandedEvents, setExpandedEvents] = useState<Record<string, boolean>>({
     "kannadotsava-marathon": true,
-    "schedule-amenities": true,
-    "mission-partnership": false,
     "manufacturer-forum-2023": true,
   });
 
@@ -755,69 +659,6 @@ export default function EventsPage() {
               </div>
             );
           })}
-        </Container>
-      </section>
-
-      {/* ======================================================== */}
-      {/* 3. OFFICIAL WEB PORTAL & COMMUNITY CALL TO ACTION */}
-      {/* ======================================================== */}
-      <section className="py-20 bg-[#F8FAFC] text-[#0F172A] relative overflow-hidden border-t border-slate-200">
-        <Container size="default">
-          <div className="max-w-4xl mx-auto rounded-3xl bg-[#090C15] border border-white/10 p-8 sm:p-14 text-center text-white shadow-2xl space-y-6">
-            <span className="inline-flex items-center gap-2 text-[11px] font-mono font-bold uppercase tracking-wider text-amber-400 bg-white/10 px-3.5 py-1 rounded-full border border-white/20">
-              <Globe className="w-3.5 h-3.5" />
-              <span>Official Event Portal: www.kannadotsava.com</span>
-            </span>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold font-heading text-white tracking-tight leading-snug">
-              ಬನ್ನಿ, ಕನ್ನಡಕ್ಕಾಗಿ ಹೆಜ್ಜೆ ಹಾಕೋಣ! <br />
-              <span className="text-amber-400">Run. Walk. Celebrate Kannada.</span>
-            </h2>
-            <p className="text-sm sm:text-base text-slate-200 font-normal leading-relaxed max-w-2xl mx-auto">
-              Saturday, 19 December 2026 &bull; Bangalore University, Bengaluru. <br />
-              Registration package (₹1,250) includes customized athletic T-shirt, cast finisher medal, certificate of completion, breakfast, tote bag, and Kannada book.
-            </p>
-
-            <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
-              <a
-                href="https://www.kannadotsava.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-[#DC2626] hover:bg-[#B91C1C] active:scale-[0.98] text-white font-bold text-sm uppercase tracking-wider shadow-xl transition-all cursor-pointer"
-              >
-                <Globe className="w-4 h-4 text-white" />
-                <span>Register on www.kannadotsava.com</span>
-                <ExternalLink className="w-4 h-4 text-white" />
-              </a>
-
-              <a
-                href="tel:+919606916622"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 active:scale-[0.98] text-white border border-white/15 font-bold text-sm uppercase tracking-wider transition-all cursor-pointer"
-              >
-                <Phone className="w-4 h-4 text-amber-400" />
-                <span>Call +91 96069 16622</span>
-              </a>
-            </div>
-
-            <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 font-mono">
-              <a
-                href="mailto:admin@kannadotsava.com"
-                className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
-              >
-                <Mail className="w-3.5 h-3.5 text-amber-400" />
-                <span>admin@kannadotsava.com</span>
-              </a>
-              <span className="text-white/20 hidden sm:inline">•</span>
-              <a
-                href={`tel:${COMPANY_DETAILS.leadership.directors[0].phoneRaw}`}
-                className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
-              >
-                <Phone className="w-3.5 h-3.5 text-amber-400" />
-                <span>
-                  Strategic Partner: {COMPANY_DETAILS.leadership.directors[0].name} ({COMPANY_DETAILS.leadership.directors[0].phone})
-                </span>
-              </a>
-            </div>
-          </div>
         </Container>
       </section>
 
