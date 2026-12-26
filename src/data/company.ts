@@ -192,6 +192,8 @@ export const COMPANY_DETAILS = {
     { label: "Projects", href: "/projects" },
     { label: "Clients", href: "/clients" },
     { label: "Events", href: "/events" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "Career", href: "/careers" },
     { label: "Contact", href: "/contact" },
   ] as NavItem[],
   serviceLinks: [
@@ -209,6 +211,8 @@ export const COMPANY_DETAILS = {
     { label: "Projects", href: "/projects" },
     { label: "Clients", href: "/clients" },
     { label: "Events", href: "/events" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "Career", href: "/careers" },
     { label: "Contact Us", href: "/contact" },
     { label: "Privacy Policy", href: "/privacy" },
   ] as NavItem[],
