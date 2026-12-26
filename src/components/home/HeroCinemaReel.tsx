@@ -274,31 +274,53 @@ export function HeroCinemaReel({
         )}
       </motion.div>
 
-      {/* 1. Crisp High-Definition Real-Photo Background Showreel */}
+      {/* 1. Crisp High-Definition Real-Photo Background Showreel (Zero-Crop in Cinema Mode) */}
       <AnimatePresence mode="sync">
         <motion.div
           key={currentProject.id}
-          initial={{ opacity: 0, scale: 1.01 }}
+          initial={{ opacity: 0, scale: 1.0 }}
           animate={{
             opacity: 1,
-            scale: isCinemaMode ? 1.05 : isRapidMontage ? 1.03 : 1.04,
+            scale: isCinemaMode ? 1.01 : isRapidMontage ? 1.02 : 1.03,
           }}
-          exit={{ opacity: 0, scale: 1.06 }}
+          exit={{ opacity: 0, scale: 1.02 }}
           transition={{
-            opacity: { duration: isRapidMontage ? 0.25 : 0.75, ease: [0.16, 1, 0.3, 1] },
+            opacity: { duration: isRapidMontage ? 0.25 : 0.65, ease: [0.16, 1, 0.3, 1] },
             scale: { duration: isCinemaMode ? 3.5 : 7.0, ease: "linear" },
           }}
           className="absolute inset-0 w-full h-full will-change-transform pointer-events-none"
         >
-          <Image
-            src={currentProject.image}
-            alt={currentProject.title}
-            fill
-            priority
-            quality={95}
-            sizes="100vw"
-            className="object-cover object-[center_22%]"
-          />
+          {isCinemaMode ? (
+            <>
+              <Image
+                src={currentProject.image}
+                alt=""
+                fill
+                aria-hidden="true"
+                sizes="100vw"
+                className="object-cover object-center blur-2xl scale-110 opacity-35"
+              />
+              <Image
+                src={currentProject.image}
+                alt={currentProject.title}
+                fill
+                priority
+                quality={95}
+                sizes="100vw"
+                className="object-contain object-center px-2 py-14 sm:px-8 sm:py-16"
+              />
+            </>
+          ) : (
+            <Image
+              src={currentProject.image}
+              alt={currentProject.title}
+              fill
+              priority
+              quality={95}
+              sizes="100vw"
+              className="object-cover object-[center_22%]"
+            />
+          )}
         </motion.div>
       </AnimatePresence>
 
