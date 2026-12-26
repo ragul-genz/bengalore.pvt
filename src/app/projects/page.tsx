@@ -62,7 +62,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 1. HERO SECTION: ICONIC OVERLAPPING "FLAGSHIP PROJECTS" LAYOUT */}
       {/* ======================================================== */}
-      <section className="relative pt-28 sm:pt-32 pb-12 sm:pb-16 overflow-hidden border-b border-slate-200">
+      <section className="relative pt-24 sm:pt-28 pb-8 sm:pb-10 overflow-hidden border-b border-slate-200">
         <Container size="default" className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left: Philosophy & Project Purpose */}
@@ -134,7 +134,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 2. FOUR HORIZONTAL VALUE CARDS */}
       {/* ======================================================== */}
-      <section className="py-8 sm:py-12 bg-[#090C15] border-b border-white/10 select-none text-white">
+      <section className="py-6 sm:py-8 bg-[#090C15] border-b border-white/10 select-none text-white">
         <Container size="default">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             <div className="bg-white rounded-3xl p-6 sm:p-8 text-slate-950 flex flex-col justify-center items-center text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 min-h-[140px]">
@@ -171,7 +171,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 3. PROOF METRICS BAR */}
       {/* ======================================================== */}
-      <section className="bg-[#0B1F3A] text-white py-8 sm:py-10 border-b border-[#142B4A] relative overflow-hidden">
+      <section className="bg-[#0B1F3A] text-white py-6 sm:py-7 border-b border-[#142B4A] relative overflow-hidden">
         <Container size="default">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <FadeIn mode="view" delay={0.05} y={10} className="space-y-1 p-4 rounded-2xl bg-white/[0.04] border border-white/10">
@@ -197,9 +197,9 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 4. PRIMARY PROJECT CASE STUDIES */}
       {/* ======================================================== */}
-      <SectionReveal className="py-8 md:py-10 relative overflow-hidden bg-white border-b border-slate-200">
+      <SectionReveal className="py-6 md:py-8 relative overflow-hidden bg-white border-b border-slate-200">
         <Container size="default" className="relative z-10">
-          <div className="max-w-3xl mb-6 sm:mb-8 space-y-2">
+          <div className="max-w-3xl mb-5 sm:mb-6 space-y-2">
             <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
               Key Project Deliveries
             </FadeIn>
@@ -218,7 +218,7 @@ export default function ProjectsPage() {
             </FadeIn>
           </div>
 
-          <div className="space-y-8">
+          <div className="space-y-5">
             {PROJECTS_DATA.map((project: ProjectItem, index: number) => {
               const isEven = index % 2 === 1;
               return (
@@ -227,7 +227,7 @@ export default function ProjectsPage() {
                   mode="view"
                   delay={0.06}
                   y={18}
-                  className="rounded-3xl border border-slate-200 bg-white shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-6 items-center p-5 sm:p-8 hover:shadow-2xl transition-all duration-300 text-[#0F172A]"
+                  className="rounded-3xl border border-slate-200 bg-white shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-5 items-center p-4 sm:p-6 hover:shadow-2xl transition-all duration-300 text-[#0F172A]"
                 >
                   {/* Image Column (6 cols) */}
                   <div
@@ -246,7 +246,7 @@ export default function ProjectsPage() {
                         project.image.includes("standards") ||
                         project.image.includes("cert")
                           ? "object-contain p-4 group-hover:scale-105 transition-transform duration-700"
-                          : "object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                          : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"
                       }
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 pointer-events-none" />
@@ -323,9 +323,9 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 5. INSTALLATION GALLERY */}
       {/* ======================================================== */}
-      <SectionReveal className="py-12 md:py-16 bg-[#F8FAFC] border-b border-slate-200 relative overflow-hidden">
+      <SectionReveal className="py-8 md:py-10 bg-[#F8FAFC] border-b border-slate-200 relative overflow-hidden">
         <Container size="default">
-          <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-2.5">
+          <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-7 space-y-2">
             <FadeIn as="p" mode="view" delay={0.04} y={6} className="text-xs font-mono font-bold uppercase tracking-widest text-[#2563EB]">
               Field Engineering Showcase
             </FadeIn>
@@ -344,7 +344,7 @@ export default function ProjectsPage() {
             </FadeIn>
 
             {/* Filter Tabs */}
-            <FadeIn mode="view" delay={0.3} y={10} className="flex flex-wrap items-center justify-center gap-2.5 pt-4">
+            <FadeIn mode="view" delay={0.3} y={10} className="flex flex-wrap items-center justify-center gap-2 pt-2">
               {categories.map((cat) => (
                 <button
                   key={cat}
@@ -365,7 +365,7 @@ export default function ProjectsPage() {
           {/* Gallery Grid */}
           <div
             key={activeTab}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"
+            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
           >
             {filteredGallery.map((item: GalleryItem) => (
               <div
@@ -442,7 +442,7 @@ export default function ProjectsPage() {
       {/* ======================================================== */}
       {/* 6. CTA STRIP IN LOGO NAVY */}
       {/* ======================================================== */}
-      <SectionReveal className="py-6 sm:py-8 bg-[#F8FAFC] text-[#0F172A]">
+      <SectionReveal className="py-5 sm:py-6 bg-[#F8FAFC] text-[#0F172A]">
         <Container size="default">
           <div className="max-w-4xl mx-auto rounded-3xl bg-[#0B1F3A] p-6 sm:p-8 text-center text-white shadow-2xl space-y-4">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-slate-200 text-xs font-mono uppercase tracking-wider">

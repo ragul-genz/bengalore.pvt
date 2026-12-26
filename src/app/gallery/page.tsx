@@ -141,18 +141,10 @@ export default function GalleryPage() {
                 <div className="relative aspect-4/3 w-full bg-[#0B1F3A] overflow-hidden">
                   <Image
                     src={photo.src}
-                    alt=""
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    aria-hidden="true"
-                    className="object-cover object-center blur-2xl scale-110 opacity-35 pointer-events-none"
-                  />
-                  <Image
-                    src={photo.src}
                     alt={photo.title}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500"
+                    className="object-contain object-center group-hover:scale-[1.03] transition-transform duration-500"
                   />
 
                   <span className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-black/65 border border-white/25 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-md">

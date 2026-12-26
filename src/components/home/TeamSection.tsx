@@ -133,7 +133,7 @@ export function TeamSection() {
               alt="The New Link Engineering Team on-site"
               fill
               sizes="(max-width: 1200px) 100vw, 1200px"
-              className="object-cover object-center grayscale group-hover:grayscale-0 group-hover:scale-[1.02] transition-all duration-700 ease-out"
+              className="object-cover object-[center_20%] grayscale group-hover:grayscale-0 group-hover:scale-[1.02] transition-all duration-700 ease-out"
             />
 
             {/* Subtle Gradient Vignette */}

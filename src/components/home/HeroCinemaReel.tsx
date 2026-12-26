@@ -2,7 +2,6 @@
 
 import React from "react";
 import Image from "next/image";
-import { motion, AnimatePresence } from "motion/react";
 
 export interface ProjectReelItem {
   id: string;
@@ -12,59 +11,29 @@ export interface ProjectReelItem {
 
 export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
   {
-    id: "uas-datacenter-inaug",
-    title: "Turnkey Modular Data Centre Inauguration — UAS Raichur",
-    image: "/clients/photos/uas-raichur-datacenter-inauguration.jpg",
+    id: "hero-datacenter-hd",
+    title: "Modular Data Centre Server Corridor — New Link Technologies",
+    image: "/hero/server-datacenter-hero-hd.png",
   },
   {
-    id: "uas-server-farm",
-    title: "High-Density Server Enclosure & Rack Array — UAS Raichur",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    id: "datacenter-blue-aisle",
+    title: "High-Density Optical & Structured Patching Aisle",
+    image: "/projects/datacenter-blue-patch-aisle.jpg",
   },
   {
-    id: "uas-noc",
-    title: "Centralized NOC Telemetry & Monitoring — UAS Raichur",
-    image: "/clients/photos/uas-raichur-noc-monitoring.jpg",
+    id: "rooftop-solar-sunset",
+    title: "220 kWp Clean Rooftop Solar Photovoltaic Plant",
+    image: "/projects/rooftop-solar-pv-sunset.jpg",
   },
   {
-    id: "uas-patch",
-    title: "Certified Patch Panel Matrix & Rack Dressing — UAS Raichur",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
+    id: "auditorium-360-led",
+    title: "Turnkey Smart Auditorium & 360° LED Stage Integration",
+    image: "/projects/auditorium-360-led-stage.jpg",
   },
   {
-    id: "naac-solar-rooftop",
-    title: "220 kWp Rooftop Solar Photovoltaic Power Plant — NAAC",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
-  },
-  {
-    id: "naac-solar-leadership",
-    title: "Institutional Rooftop Solar Commissioning — NAAC",
-    image: "/clients/photos/naac-solar-leadership.jpg",
-  },
-  {
-    id: "naac-solar-inverter",
-    title: "Solar Inverter Array & Grid Synchronization — NAAC",
-    image: "/clients/photos/naac-solar-inverter.jpg",
-  },
-  {
-    id: "tumkur-auditorium",
-    title: "Smart Auditorium LED Wall & Acoustics — Tumkur University",
-    image: "/clients/photos/tumkur-auditorium.jpg",
-  },
-  {
-    id: "tumkur-lab",
-    title: "High-Speed Academic Computing Lab — Tumkur University",
-    image: "/clients/photos/tumkur-computer-lab.jpg",
-  },
-  {
-    id: "tumkur-inauguration",
-    title: "Institutional Project Inauguration — Tumkur University",
-    image: "/clients/photos/tumkur-inauguration.jpg",
-  },
-  {
-    id: "sjbit-fiber",
-    title: "14-Building Inter-Campus Optical Fiber Ring — SJBIT",
-    image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
+    id: "brocade-core-racks",
+    title: "Enterprise Core Switching & Optical Fiber Backbone",
+    image: "/projects/brocade-core-switching-racks.jpg",
   },
   {
     id: "command-room",
@@ -72,74 +41,49 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/services/cctv-command-center.jpg",
   },
   {
-    id: "kannadotsava-flagoff",
-    title: "Kannadotsava Marathon — Vidhana Soudha Bengaluru",
-    image: "/events/kannadotsava/hero-vidhana-soudha.jpg",
+    id: "naac-solar-rooftop",
+    title: "220 kWp Rooftop Solar Photovoltaic Power Plant — NAAC",
+    image: "/clients/photos/naac-solar-rooftop.jpg",
   },
   {
-    id: "kannadotsava-stage",
-    title: "Kannadotsava Marathon — Inauguration & Community",
-    image: "/events/kannadotsava/marathon-inauguration-2026.jpg",
+    id: "uas-server-farm",
+    title: "High-Density Server Enclosure & Rack Array — UAS Raichur",
+    image: "/clients/photos/uas-raichur-server-farm.jpg",
   },
   {
-    id: "manufacturer-forum",
-    title: "South India OEM & Enterprise Technology Summit",
-    image: "/events/manufacturer-forum/forum-07-stage-wide.jpg",
+    id: "tumkur-auditorium",
+    title: "Smart Auditorium LED Wall & Acoustics — Tumkur University",
+    image: "/clients/photos/tumkur-auditorium.jpg",
+  },
+  {
+    id: "corporate-convention-led",
+    title: "Large-Format Corporate Convention & AV Integration",
+    image: "/projects/corporate-convention-led-wall.jpg",
   },
 ];
 
-interface HeroCinemaReelProps {
-  currentIndex: number;
-}
-
-export function HeroCinemaReel({ currentIndex }: HeroCinemaReelProps) {
-  const safeIndex = currentIndex % AUTHENTIC_PROJECT_REELS.length;
-  const currentProject = AUTHENTIC_PROJECT_REELS[safeIndex];
-  const isEven = safeIndex % 2 === 0;
+export function HeroCinemaReel() {
+  const slides = [...AUTHENTIC_PROJECT_REELS, ...AUTHENTIC_PROJECT_REELS];
 
   return (
-    <div className="absolute inset-0 w-full h-full overflow-hidden select-none bg-[#050B14]">
-      {/* Smoothly Moving & Crossfading Real-Photo Background */}
-      <AnimatePresence mode="sync">
-        <motion.div
-          key={currentProject.id}
-          initial={{
-            opacity: 0,
-            scale: 1.05,
-            x: isEven ? "-1.5%" : "1.5%",
-          }}
-          animate={{
-            opacity: 1,
-            scale: 1.08,
-            x: isEven ? "1.5%" : "-1.5%",
-          }}
-          exit={{
-            opacity: 0,
-          }}
-          transition={{
-            opacity: { duration: 1.0, ease: [0.16, 1, 0.3, 1] },
-            scale: { duration: 4.5, ease: "linear" },
-            x: { duration: 4.5, ease: "linear" },
-          }}
-          className="absolute inset-0 w-full h-full will-change-transform pointer-events-none"
-        >
-          <Image
-            src={currentProject.image}
-            alt={currentProject.title}
-            fill
-            priority
-            quality={95}
-            sizes="100vw"
-            className="object-cover object-[center_22%]"
-          />
-        </motion.div>
-      </AnimatePresence>
-
-      {/* Balanced Editorial Vignette for Crisp Front Typography Readability */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-gradient-to-r from-[#050B14]/82 via-[#071324]/60 to-[#0B1F3A]/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A] via-[#050B14]/45 to-transparent" />
-        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#050B14]/70 to-transparent" />
+    <div className="w-full overflow-hidden select-none">
+      <div className="animate-hero-marquee flex gap-4 sm:gap-6 px-2 sm:px-3">
+        {slides.map((project, index) => (
+          <div
+            key={`${project.id}-${index}`}
+            className="relative w-[88vw] sm:w-[70vw] lg:w-[58vw] aspect-16/10 shrink-0 rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 bg-slate-900 shadow-2xl"
+          >
+            <Image
+              src={project.image}
+              alt={project.title}
+              fill
+              priority={index < 3}
+              quality={95}
+              sizes="(max-width: 640px) 88vw, (max-width: 1024px) 70vw, 58vw"
+              className="object-cover object-[center_20%]"
+            />
+          </div>
+        ))}
       </div>
     </div>
   );

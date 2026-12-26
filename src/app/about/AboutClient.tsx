@@ -126,7 +126,7 @@ export function AboutClient() {
                     alt="New Link Technologies Data Centre Infrastructure"
                     fill
                     sizes="400px"
-                    className="object-cover object-center"
+                    className="object-cover object-[center_20%]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#090C15] via-[#090C15]/80 to-[#090C15]/70" />
                 </div>
@@ -170,7 +170,7 @@ export function AboutClient() {
           </div>
 
           {/* Widescreen Cinema Reel Container */}
-          <div className="relative aspect-16/10 sm:aspect-21/9 w-full max-w-6xl mx-auto rounded-3xl overflow-hidden border border-white/20 bg-black shadow-2xl group">
+          <div className="relative aspect-16/10 sm:aspect-16/9 w-full max-w-6xl mx-auto rounded-3xl overflow-hidden border border-white/20 bg-black shadow-2xl group">
             <AnimatePresence mode="wait">
               <motion.div
                 key={CINEMA_SLIDES[currentSlide].id}
@@ -185,7 +185,7 @@ export function AboutClient() {
                   alt={CINEMA_SLIDES[currentSlide].headline}
                   fill
                   priority
-                  className="object-cover object-center"
+                  className="object-cover object-[center_20%]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/60" />
 
