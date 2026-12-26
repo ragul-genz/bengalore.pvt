@@ -5,7 +5,7 @@ import { HeroCinemaReel } from "./HeroCinemaReel";
 
 export function Hero() {
   return (
-    <section className="relative bg-[#050B14] pt-16 sm:pt-20 overflow-hidden">
+    <section className="relative bg-[#0B1F3A] pt-20 sm:pt-24 pb-6 sm:pb-8 overflow-hidden">
       <HeroCinemaReel />
     </section>
   );
