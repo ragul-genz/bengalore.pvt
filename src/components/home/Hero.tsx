@@ -96,19 +96,19 @@ export function Hero() {
       slideStep++;
       if (slideStep < AUTHENTIC_PROJECT_REELS.length) {
         setCurrentSlide(slideStep);
-        cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
+        cinemaStepTimerRef.current = setTimeout(advanceCinema, 1200);
       } else {
         setShowFinale(true);
         cinemaStepTimerRef.current = setTimeout(() => {
           setShowFinale(false);
           slideStep = 0;
           setCurrentSlide(0);
-          cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
+          cinemaStepTimerRef.current = setTimeout(advanceCinema, 1200);
         }, 3600);
       }
     };
 
-    cinemaStepTimerRef.current = setTimeout(advanceCinema, 1600);
+    cinemaStepTimerRef.current = setTimeout(advanceCinema, 1200);
 
     return () => {
       if (cinemaStepTimerRef.current) clearTimeout(cinemaStepTimerRef.current);
