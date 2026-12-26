@@ -180,7 +180,7 @@ export function ProjectsPreview() {
                 alt={FLAGSHIP_PROJECTS[prevIndex].title}
                 fill
                 sizes="300px"
-                className="object-cover"
+                className="object-cover object-[center_20%]"
               />
               <div className="absolute inset-0 bg-slate-900/40" />
             </div>
@@ -201,7 +201,7 @@ export function ProjectsPreview() {
                   fill
                   priority
                   sizes="(max-width: 768px) 100vw, 800px"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover object-[center_20%] transition-transform duration-700 group-hover:scale-105"
                 />
 
                 {/* Subtle Cinematic Vignette */}
@@ -250,7 +250,7 @@ export function ProjectsPreview() {
                 alt={FLAGSHIP_PROJECTS[nextIndex].title}
                 fill
                 sizes="300px"
-                className="object-cover"
+                className="object-cover object-[center_20%]"
               />
               <div className="absolute inset-0 bg-slate-900/40" />
             </div>

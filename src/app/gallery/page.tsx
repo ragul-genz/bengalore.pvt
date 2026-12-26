@@ -11,6 +11,7 @@ interface PhotoItem {
   src: string;
   title: string;
   category: Exclude<GalleryCategory, "All">;
+  isPortrait?: boolean;
 }
 
 const GALLERY_PHOTOS: PhotoItem[] = [
@@ -37,13 +38,13 @@ const GALLERY_PHOTOS: PhotoItem[] = [
   { src: "/events/kannadotsava/hero-action.jpg", title: "Kannadotsava — Run Action", category: "Kannadotsava" },
   { src: "/events/kannadotsava/hero-1.jpg", title: "Kannadotsava — Stage & Community", category: "Kannadotsava" },
   { src: "/events/kannadotsava/hero-2.jpg", title: "Kannadotsava — Event Highlights", category: "Kannadotsava" },
-  { src: "/events/kannadotsava/medal-front-back.jpg", title: "Kannadotsava — Finisher Medal", category: "Kannadotsava" },
-  { src: "/events/kannadotsava/medal.jpg", title: "Kannadotsava — Medal Showcase", category: "Kannadotsava" },
-  { src: "/events/kannadotsava/tshirt.jpg", title: "Kannadotsava — Official Jersey", category: "Kannadotsava" },
-  { src: "/events/kannadotsava/certificate.jpg", title: "Kannadotsava — Appreciation Certificate", category: "Kannadotsava" },
+  { src: "/events/kannadotsava/medal-front-back.jpg", title: "Kannadotsava — Finisher Medal", category: "Kannadotsava", isPortrait: true },
+  { src: "/events/kannadotsava/medal.jpg", title: "Kannadotsava — Medal Showcase", category: "Kannadotsava", isPortrait: true },
+  { src: "/events/kannadotsava/tshirt.jpg", title: "Kannadotsava — Official Jersey", category: "Kannadotsava", isPortrait: true },
+  { src: "/events/kannadotsava/certificate.jpg", title: "Kannadotsava — Appreciation Certificate", category: "Kannadotsava", isPortrait: true },
 
   // Manufacturer Forum 2023 Photos
-  { src: "/events/manufacturer-forum/forum-01-delegate.jpg", title: "Manufacturer Forum — Delegate Registration", category: "Manufacturer Forum" },
+  { src: "/events/manufacturer-forum/forum-01-delegate.jpg", title: "Manufacturer Forum — Delegate Registration", category: "Manufacturer Forum", isPortrait: true },
   { src: "/events/manufacturer-forum/forum-02-keynote-podium.jpg", title: "Manufacturer Forum — Keynote Podium", category: "Manufacturer Forum" },
   { src: "/events/manufacturer-forum/forum-03-welcome-banner.jpg", title: "Manufacturer Forum — Welcome Stage", category: "Manufacturer Forum" },
   { src: "/events/manufacturer-forum/forum-04-networking.jpg", title: "Manufacturer Forum — Industry Networking", category: "Manufacturer Forum" },
@@ -51,12 +52,12 @@ const GALLERY_PHOTOS: PhotoItem[] = [
   { src: "/events/manufacturer-forum/forum-06-badges.jpg", title: "Manufacturer Forum — Delegate Badges", category: "Manufacturer Forum" },
   { src: "/events/manufacturer-forum/forum-07-stage-wide.jpg", title: "Manufacturer Forum — Main Hall", category: "Manufacturer Forum" },
   { src: "/events/manufacturer-forum/forum-08-speaker-podium-1.jpg", title: "Manufacturer Forum — Speaker Address", category: "Manufacturer Forum" },
-  { src: "/events/manufacturer-forum/forum-09-speaker-podium-2.jpg", title: "Manufacturer Forum — Leadership Talk", category: "Manufacturer Forum" },
+  { src: "/events/manufacturer-forum/forum-09-speaker-podium-2.jpg", title: "Manufacturer Forum — Leadership Talk", category: "Manufacturer Forum", isPortrait: true },
   { src: "/events/manufacturer-forum/forum-10-speaker-podium-3.jpg", title: "Manufacturer Forum — Technical Session", category: "Manufacturer Forum" },
-  { src: "/events/manufacturer-forum/forum-11-moderator.jpg", title: "Manufacturer Forum — Panel Moderator", category: "Manufacturer Forum" },
-  { src: "/events/manufacturer-forum/forum-12-speaker-shankar.jpg", title: "Manufacturer Forum — Guest Speaker", category: "Manufacturer Forum" },
-  { src: "/events/manufacturer-forum/forum-13-speaker-podium-4.jpg", title: "Manufacturer Forum — Partner Address", category: "Manufacturer Forum" },
-  { src: "/events/manufacturer-forum/forum-14-panelist.jpg", title: "Manufacturer Forum — Panel Discussion", category: "Manufacturer Forum" },
+  { src: "/events/manufacturer-forum/forum-11-moderator.jpg", title: "Manufacturer Forum — Panel Moderator", category: "Manufacturer Forum", isPortrait: true },
+  { src: "/events/manufacturer-forum/forum-12-speaker-shankar.jpg", title: "Manufacturer Forum — Guest Speaker", category: "Manufacturer Forum", isPortrait: true },
+  { src: "/events/manufacturer-forum/forum-13-speaker-podium-4.jpg", title: "Manufacturer Forum — Partner Address", category: "Manufacturer Forum", isPortrait: true },
+  { src: "/events/manufacturer-forum/forum-14-panelist.jpg", title: "Manufacturer Forum — Panel Discussion", category: "Manufacturer Forum", isPortrait: true },
 ];
 
 const CATEGORIES: GalleryCategory[] = [
@@ -136,14 +137,30 @@ export default function GalleryPage() {
                     caption: photo.category,
                   })
                 }
-                className="group relative aspect-4/3 w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer"
+                className={`group relative aspect-4/3 w-full rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 text-left cursor-pointer ${
+                  photo.isPortrait ? "bg-[#0B1F3A]" : "bg-slate-900"
+                }`}
               >
+                {photo.isPortrait && (
+                  <Image
+                    src={photo.src}
+                    alt=""
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    aria-hidden="true"
+                    className="object-cover object-top blur-xl scale-110 opacity-40 pointer-events-none"
+                  />
+                )}
                 <Image
                   src={photo.src}
                   alt={photo.title}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500"
+                  className={
+                    photo.isPortrait
+                      ? "object-contain object-center p-2 group-hover:scale-105 transition-transform duration-500"
+                      : "object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500"
+                  }
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
 

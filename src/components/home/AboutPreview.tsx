@@ -234,7 +234,7 @@ export function AboutPreview() {
                     alt="Public Sector & Institutional Clients"
                     fill
                     sizes="400px"
-                    className="object-cover scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="object-cover object-[center_20%] scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                   <div className="absolute inset-0 bg-black/55" />
                 </div>
@@ -318,7 +318,7 @@ export function AboutPreview() {
                     alt="Clean Solar Energy Deployed"
                     fill
                     sizes="400px"
-                    className="object-cover scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="object-cover object-[center_20%] scale-100 group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                   <div className="absolute inset-0 bg-black/55" />
                 </div>

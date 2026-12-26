@@ -114,15 +114,23 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 mode="view"
                 delay={0.05}
                 y={16}
-                className="relative aspect-16/10 w-full rounded-3xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xl"
+                className="relative aspect-16/10 w-full rounded-3xl overflow-hidden border border-slate-200 bg-[#0B1F3A] shadow-xl"
               >
+                <Image
+                  src={service.image}
+                  alt=""
+                  fill
+                  aria-hidden="true"
+                  sizes="(max-width: 1024px) 100vw, 65vw"
+                  className="object-cover object-center blur-2xl scale-110 opacity-40 pointer-events-none"
+                />
                 <Image
                   src={service.image}
                   alt={`${service.title} - New Link Technologies`}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 65vw"
-                  className="object-cover object-center"
+                  className="object-contain object-center p-2"
                 />
               </FadeIn>
 
