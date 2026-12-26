@@ -1,12 +1,12 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
   X,
 } from "lucide-react";
 import { Container, CINEMATIC_EASE } from "@/components/common";
+import { NewLinkChainAnimation } from "@/components/common/NewLinkChainAnimation";
 import { HeroCinemaReel, AUTHENTIC_PROJECT_REELS } from "./HeroCinemaReel";
 import { cinematicAudio } from "@/lib/cinematicAudio";
 
@@ -47,10 +47,12 @@ export function Hero() {
   const [holdProgress, setHoldProgress] = useState(0);
   const [isRapidMontage, setIsRapidMontage] = useState(false);
   const [showIntroLogo, setShowIntroLogo] = useState(true);
+  const [showFinale, setShowFinale] = useState(false);
 
   const holdIntervalRef = useRef<NodeJS.Timeout | null>(null);
   const wordCycleTimerRef = useRef<NodeJS.Timeout | null>(null);
   const montageTimerRef = useRef<NodeJS.Timeout | null>(null);
+  const cinemaStepTimerRef = useRef<NodeJS.Timeout | null>(null);
 
   // 1. Rapid-Cut Kinetic Montage Engine
   const triggerRapidMontage = () => {
@@ -71,15 +73,47 @@ export function Hero() {
     }, 380);
   };
 
-  // 2. Initial Brand Logo Reveal Intro Sequence ("avanga logo style ah vandhu")
+  // 2. Initial Brand Logo Reveal Intro Sequence (Chain-Pull New + Link)
   useEffect(() => {
     const introTimer = setTimeout(() => {
       setShowIntroLogo(false);
       triggerRapidMontage();
-    }, 550);
+    }, 1300);
 
     return () => clearTimeout(introTimer);
   }, []);
+
+  // 2b. Cinema Video Sequence: Cycle through real project slides then play Chain-Pull Finale
+  useEffect(() => {
+    if (!isCinemaMode) {
+      if (cinemaStepTimerRef.current) clearTimeout(cinemaStepTimerRef.current);
+      return;
+    }
+
+    let slideStep = 0;
+
+    const advanceCinema = () => {
+      slideStep++;
+      if (slideStep < AUTHENTIC_PROJECT_REELS.length) {
+        setCurrentSlide(slideStep);
+        cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
+      } else {
+        setShowFinale(true);
+        cinemaStepTimerRef.current = setTimeout(() => {
+          setShowFinale(false);
+          slideStep = 0;
+          setCurrentSlide(0);
+          cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
+        }, 3200);
+      }
+    };
+
+    cinemaStepTimerRef.current = setTimeout(advanceCinema, 2400);
+
+    return () => {
+      if (cinemaStepTimerRef.current) clearTimeout(cinemaStepTimerRef.current);
+    };
+  }, [isCinemaMode]);
 
   // 3. Ambient Auto-Slide (every 6.5s when montage is not active)
   useEffect(() => {
@@ -143,6 +177,7 @@ export function Hero() {
     setIsCinemaMode(false);
     setIsHolding(false);
     setHoldProgress(0);
+    setShowFinale(false);
     cinematicAudio.stop();
   };
 
@@ -163,50 +198,23 @@ export function Hero() {
   return (
     <div className="relative bg-black text-white overflow-hidden min-h-screen">
       {/* ======================================================== */}
-      {/* BRAND INTRO REVEAL OVERLAY ("avanga logo style ah vandhu") */}
+      {/* BRAND INTRO REVEAL OVERLAY (CHAIN-PULL NEW + LINK) */}
       {/* ======================================================== */}
       <AnimatePresence>
         {showIntroLogo && (
           <motion.div
             initial={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
             className="fixed inset-0 z-50 bg-[#0B1F3A] flex flex-col items-center justify-center pointer-events-none select-none"
           >
-            <motion.div
-              initial={{ scale: 0.95, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-              className="relative flex flex-col items-center text-center space-y-4 z-10 px-4"
-            >
-              {/* Official Authentic New Link Technologies Logo in Tight White Capsule */}
-              <div className="relative px-4 py-2.5 sm:px-6 sm:py-3 rounded-3xl bg-white shadow-2xl border border-white/60 flex items-center justify-center">
-                <Image
-                  src="/logo/newlink-logo-v2.png"
-                  alt="New Link Technologies Bangalore Pvt. Ltd."
-                  width={340}
-                  height={136}
-                  priority
-                  className="h-16 sm:h-20 md:h-24 w-auto object-contain select-none"
-                />
-              </div>
-
-              {/* Full Company Name */}
-              <div className="space-y-1 text-center">
-                <h1 className="text-lg sm:text-xl md:text-2xl font-bold font-heading text-white tracking-wide">
-                  New Link Technologies Bangalore Pvt. Ltd.
-                </h1>
-                <p className="text-xs sm:text-sm font-mono tracking-[0.2em] text-slate-300 uppercase font-semibold">
-                  Connecting Values • Bangalore
-                </p>
-              </div>
-            </motion.div>
+            <NewLinkChainAnimation variant="loader" />
           </motion.div>
         )}
       </AnimatePresence>
 
       {/* ======================================================== */}
-      {/* MAIN VIEWPORT CINEMA SECTION (100% REPLICA OF REFERENCE) */}
+      {/* MAIN VIEWPORT CINEMA SECTION */}
       {/* ======================================================== */}
       <section className="relative min-h-[100dvh] w-full flex flex-col items-center justify-center overflow-hidden">
         {/* Background Fullscreen Cinema Showreel */}
@@ -217,6 +225,7 @@ export function Hero() {
           onCinemaModeChange={toggleCinemaMode}
           holdProgress={holdProgress}
           isRapidMontage={isRapidMontage}
+          showFinale={isCinemaMode && showFinale}
         />
 
         {/* ======================================================== */}
