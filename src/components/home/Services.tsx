@@ -63,8 +63,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "structured-cabling",
     client: "State Technical Directorate Facility, Bangalore",
     specs: "Fluke Certified • Color-Coded Trunk Dressing • 42U Server Enclosures",
-    image: "/projects/fiber-patch-matrix.jpg",
-    isPortrait: true,
+    image: "/clients/photos/uas-raichur-patch-panels.jpg",
   },
   {
     number: "06.",
@@ -83,8 +82,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "hardware-solutions",
     client: "State Government & Public Sector Undertakings",
     specs: "HP Enterprise & Dell PowerEdge • SAN Storage Arrays • VMware",
-    image: "/services/data-centre-monitoring.jpg",
-    isPortrait: true,
+    image: "/projects/datacenter-corridor-hd.png",
   },
   {
     number: "08.",

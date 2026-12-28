@@ -83,7 +83,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Boardroom Solutions",
     tag: "Executive AV",
     iconName: "MonitorCheck",
-    image: "/services/boardroom-dual-display.jpg",
+    image: "/services/boardroom-solutions.png",
     diagramImage: "/services/boardroom-features-diagram.png",
     shortDescription:
       "Modern executive meeting environments equipped with smart interactive touch screens, digital conference systems, booking management, and pro sound.",
@@ -166,8 +166,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Networking and Cabling",
     tag: "Core Infrastructure",
     iconName: "Network",
-    image: "/services/networking-cabling-rack.jpg",
-    isPortrait: true,
+    image: "/clients/photos/uas-raichur-patch-panels.jpg",
     diagramImage: "/services/optical-fiber-infrastructure.png",
     brands: ["D-Link", "Belden", "3M", "Molex", "Cisco"],
     shortDescription:
@@ -197,9 +196,8 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Data Centre Solutions",
     tag: "Mission-Critical",
     iconName: "Server",
-    image: "/services/data-centre-monitoring.jpg",
-    isPortrait: true,
-    diagramImage: "/projects/project-modular-datacenter.png",
+    image: "/projects/datacenter-corridor-hd.png",
+    diagramImage: "/clients/photos/uas-raichur-server-farm.jpg",
     shortDescription:
       "Modular data centre design, server rack infrastructure, precision cooling, power redundancy, and turnkey commissioning for enterprise computing.",
     fullDescription:
@@ -255,7 +253,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Electrical Substation Solutions",
     tag: "HV/LV Power & Switchgear",
     iconName: "Zap",
-    image: "/projects/substation-hv-cable-termination.jpg",
+    image: "/projects/substation-transformer-yard.png",
     isPortrait: true,
     brands: ["Schneider Electric", "ABB", "Siemens", "Mitsubishi Electric"],
     shortDescription:

@@ -12,6 +12,11 @@ export interface ProjectReelItem {
 
 export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
   {
+    id: "datacenter-corridor-hd",
+    title: "High-Density Modular Data Centre Corridor — New Link Technologies",
+    image: "/projects/datacenter-corridor-hd.png",
+  },
+  {
     id: "datacenter-blue-aisle",
     title: "High-Density Optical & Structured Patching Aisle",
     image: "/projects/datacenter-blue-patch-aisle.jpg",
