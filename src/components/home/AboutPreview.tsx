@@ -97,7 +97,7 @@ export function AboutPreview() {
       {/* ======================================================== */}
       <section
         id="about-impact"
-        className={`relative w-full text-white flex flex-col justify-center min-h-[65vh] sm:min-h-[75vh] py-24 sm:py-32 px-6 sm:px-12 md:px-20 overflow-hidden z-10 transition-colors duration-700 ease-out ${activeTheme.bgClass}`}
+        className={`relative w-full text-white flex flex-col justify-center py-10 sm:py-14 px-6 sm:px-12 md:px-20 overflow-hidden z-10 transition-colors duration-700 ease-out ${activeTheme.bgClass}`}
         style={{
           boxShadow: `inset 0 0 100px rgba(0,0,0,0.35)`,
         }}
