@@ -27,8 +27,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Solar & Clean Energy",
     client: "National Assessment and Accreditation Council (NAAC), Bengaluru",
     executedThrough: "ITI Limited (MSP-KTK / Regional Office)",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
-    secondaryImage: "/clients/photos/naac-solar-leadership.jpg",
+    image: "/projects/rooftop-solar-pv-sunset.jpg",
+    secondaryImage: "/projects/solar-inverter-battery-bank.jpg",
     description:
       "Supplying, installing, testing, commissioning, and operations & maintenance of a 220 kWp grid-tied Rooftop Solar Power Plant at NAAC Bengaluru. The project adhered strictly to safety protocols and was completed ahead of the scheduled timeline.",
     scope:
@@ -41,8 +41,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "Modular Data Centre (MDC) Implementation",
     category: "Data Centre Solutions",
     client: "University of Agricultural Sciences (UAS), Raichur",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
-    secondaryImage: "/clients/photos/uas-raichur-datacenter-inauguration.jpg",
+    image: "/projects/datacenter-corridor-hd.png",
+    secondaryImage: "/projects/datacenter-blue-patch-aisle.jpg",
     description:
       "Turnkey establishment and commissioning of an institutional Modular Data Centre. Encompasses hot/cold aisle containment, precision climate control, server racks with intelligent PDUs, and environmental monitoring.",
     scope:
@@ -56,8 +56,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Networking & Infrastructure",
     client: "University of Agricultural Sciences (UAS), Raichur Campus",
     executedThrough: "KEONICS (Karnataka State Electronics Development Corporation Ltd.)",
-    image: "/clients/photos/uas-raichur-noc-monitoring.jpg",
-    secondaryImage: "/clients/photos/uas-raichur-datacenter-inauguration.jpg",
+    image: "/projects/datacenter-blue-patch-aisle.jpg",
+    secondaryImage: "/projects/datacenter-corridor-hd.png",
     description:
       "Supply, installation, and multi-year maintenance contract for campus-wide optical fiber networking, managed switching matrices, high-density Wi-Fi solutions, and integrated CCTV surveillance connecting 14 academic and administrative buildings.",
     scope:
@@ -70,8 +70,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "Auditorium Acoustic Paneling, AV & False Ceiling",
     category: "Auditorium Solutions",
     client: "Tumkur University",
-    image: "/clients/photos/tumkur-auditorium.jpg",
-    secondaryImage: "/clients/photos/tumkur-inauguration.jpg",
+    image: "/projects/auditorium-360-led-stage.jpg",
+    secondaryImage: "/services/auditorium-led-hall.jpg",
     description:
       "Complete establishment of university auditorium facility encompassing specialized acoustic wall paneling, false ceilings, pro audio sound systems, and video conference infrastructure.",
     scope:
@@ -111,7 +111,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "14-Building Campus Fiber Networking, Switching & Wi-Fi at SJBIT",
     category: "Campus Network & Switching",
     client: "SJB Institute of Technology (SJBIT) - Sri Adichunchanagiri Shikshana Trust",
-    image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
+    image: "/projects/project-optical-fiber-cable.png",
     description:
       "Turnkey supply, termination, and multi-building commissioning of campus-wide optical fiber networking, managed switching matrices, and high-density Wi-Fi solutions providing seamless connectivity across 14 academic and administrative buildings.",
     scope:
@@ -140,7 +140,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-3",
     title: "Modular Data Centre Server Rack Inspection",
     category: "Data Centre",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    image: "/projects/datacenter-corridor-hd.png",
     caption: "Technical inspection of modular server enclosures and power distribution units.",
   },
   {
@@ -168,14 +168,14 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-7",
     title: "220 kWp Solar Rooftop Array at NAAC",
     category: "Clean Energy",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
+    image: "/projects/rooftop-solar-pv-sunset.jpg",
     caption: "High-capacity rooftop solar photovoltaic installation executed through ITI Limited for NAAC.",
   },
   {
     id: "gal-8",
     title: "Enterprise Command Room Video Wall",
     category: "Surveillance",
-    image: "/projects/project-command-room-video-wall.png",
+    image: "/services/cctv-command-center.jpg",
     caption: "Centralized command room video wall with dual operator workstations and integrated security feeds.",
   },
   {
