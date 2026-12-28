@@ -258,7 +258,7 @@ export default function ContactPage() {
                             {dir.name}
                           </p>
                           <p className="text-[11px] text-[#DC2626] font-bold font-mono truncate">
-                            {dir.role} • New Link Technologies
+                            {dir.role} • New Link Technologies Bangalore Pvt. Ltd.
                           </p>
                           <a
                             href={`tel:${dir.phoneRaw}`}

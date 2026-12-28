@@ -519,7 +519,7 @@ export function AboutClient() {
                       {director.name}
                     </h3>
                     <p className="text-xs font-mono uppercase tracking-wider text-[#DC2626] font-bold">
-                      {director.role} • New Link Technologies
+                      {director.role} • New Link Technologies Bangalore Pvt. Ltd.
                     </p>
                     <p className="text-xs text-slate-300 font-mono">
                       {director.designation}
