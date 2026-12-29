@@ -22,9 +22,29 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/projects/datacenter-blue-patch-aisle.jpg",
   },
   {
+    id: "hero-solar-rooftop",
+    title: "220 kWp Rooftop Solar Photovoltaic Power Plant — Bengaluru",
+    image: "/hero/hero-solar-rooftop-hd.jpg",
+  },
+  {
+    id: "hero-network-core",
+    title: "10Gbps Campus Optical Fiber & Core Switching Matrix",
+    image: "/hero/hero-network-core-hd.jpg",
+  },
+  {
     id: "command-room",
     title: "Enterprise Multi-Display Video Wall & Security Command",
     image: "/services/cctv-command-center.jpg",
+  },
+  {
+    id: "hero-substation",
+    title: "11kV/33kV Electrical Substation & HV/LV Switchgear Yard",
+    image: "/hero/hero-substation-hd.jpg",
+  },
+  {
+    id: "hero-auditorium",
+    title: "Smart University Auditorium LED Wall & Acoustic Engineering",
+    image: "/hero/hero-auditorium-hd.jpg",
   },
   {
     id: "uas-server-farm",
