@@ -74,7 +74,7 @@ export function HeroCinemaReel() {
 
   return (
     <div
-      className="relative w-full h-[300px] sm:h-[440px] md:h-[520px] lg:h-[560px] overflow-hidden select-none bg-[#050B14]"
+      className="relative w-full h-[220px] sm:h-[300px] md:h-[340px] lg:h-[380px] overflow-hidden select-none bg-[#0B1F3A]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -95,18 +95,18 @@ export function HeroCinemaReel() {
               priority={index === 0}
               quality={100}
               sizes="100vw"
-              className="object-cover object-center"
+              className="object-cover object-center saturate-[1.12] contrast-[1.04]"
             />
             {/* Top & Bottom Edge Gradients for Clean Navbar & Caption Contrast */}
-            <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#050B14]/65 to-transparent pointer-events-none" />
-            <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#050B14]/85 via-[#050B14]/35 to-transparent pointer-events-none" />
+            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#050B14]/65 to-transparent pointer-events-none" />
+            <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#050B14]/85 via-[#0B1F3A]/40 to-transparent pointer-events-none" />
 
-            {/* Crisp Bottom-Left Project Caption */}
-            <div className="absolute bottom-10 sm:bottom-12 left-4 sm:left-10 right-16 z-10 max-w-2xl pointer-events-none">
-              <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#DC2626] text-white text-[10px] font-mono font-bold uppercase tracking-wider mb-1.5 shadow-md">
+            {/* Crisp Bottom-Left Colorful Project Caption */}
+            <div className="absolute bottom-8 sm:bottom-9 left-4 sm:left-10 right-16 z-10 max-w-2xl pointer-events-none">
+              <span className="inline-block px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] via-[#E11D48] to-[#2563EB] text-white text-[10px] font-mono font-bold uppercase tracking-wider mb-1 shadow-md">
                 New Link Technologies Bangalore Pvt. Ltd.
               </span>
-              <p className="text-sm sm:text-xl md:text-2xl font-bold font-heading text-white leading-snug drop-shadow-lg line-clamp-1">
+              <p className="text-sm sm:text-lg md:text-xl font-bold font-heading text-white leading-snug drop-shadow-lg line-clamp-1">
                 {project.title}
               </p>
             </div>
@@ -135,7 +135,7 @@ export function HeroCinemaReel() {
       </button>
 
       {/* Bottom Indicator Pills */}
-      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-sm">
+      <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-sm border border-white/15">
         {AUTHENTIC_PROJECT_REELS.map((project, index) => {
           const isActive = index === currentIndex;
           return (
@@ -146,13 +146,16 @@ export function HeroCinemaReel() {
               aria-label={`Go to slide ${index + 1}`}
               className={`h-1.5 sm:h-2 rounded-full transition-all duration-300 cursor-pointer ${
                 isActive
-                  ? "w-5 sm:w-6 bg-white"
-                  : "w-1.5 sm:w-2 bg-white/50 hover:bg-white/80"
+                  ? "w-6 sm:w-7 bg-gradient-to-r from-[#38BDF8] via-[#2563EB] to-[#DC2626]"
+                  : "w-1.5 sm:w-2 bg-white/50 hover:bg-white/85"
               }`}
             />
           );
         })}
       </div>
+
+      {/* Vibrant Brand Accent Strip at Bottom */}
+      <div className="absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#DC2626] z-20 pointer-events-none" />
     </div>
   );
 }
