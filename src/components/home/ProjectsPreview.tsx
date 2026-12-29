@@ -35,7 +35,7 @@ const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     location: "Raichur, Karnataka",
     specs: "Tier-3 Architecture • In-Row Precision Cooling • High-Density Racks",
     description: "Designed, engineered, and commissioned complete server room infrastructure with hot/cold aisle isolation, smart rack PDU distribution, and uninterrupted power backup for university academic computing.",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    image: "/clients/photos/uas-raichur-server-farm-hd.jpg",
     tag: "TURNKEY DATA CENTRE",
   },
   {

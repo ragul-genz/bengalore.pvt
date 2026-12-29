@@ -17,13 +17,13 @@ import { COMPANY_DETAILS } from "@/data/company";
 const CINEMA_SLIDES = [
   {
     id: 1,
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    image: "/clients/photos/uas-raichur-server-farm-hd.jpg",
     headline: "INFRASTRUCTURE THAT EMPOWERS",
     subline: "UAS Raichur • Turnkey Modular Data Centre Integration",
   },
   {
     id: 2,
-    image: "/clients/photos/naac-solar-leadership.jpg",
+    image: "/clients/photos/naac-solar-leadership-hd.jpg",
     headline: "MILESTONES THAT MATTER",
     subline: "NAAC Bangalore • 220 kWp Clean Solar Power Plant Commissioning",
   },
@@ -334,7 +334,7 @@ export function AboutClient() {
             <div className="lg:col-span-6 space-y-4">
               <div className="relative aspect-16/10 w-full rounded-3xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xl group">
                 <Image
-                  src="/clients/photos/naac-solar-leadership.jpg"
+                  src="/clients/photos/naac-solar-leadership-hd.jpg"
                   alt="New Link Technologies Leadership and Engineering Directorate"
                   fill
                   className="object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-700"

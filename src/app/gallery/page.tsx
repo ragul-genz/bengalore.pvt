@@ -17,11 +17,11 @@ interface PhotoItem {
 const GALLERY_PHOTOS: PhotoItem[] = [
   // Project & Client Site Photos
   { src: "/clients/photos/uas-raichur-datacenter-inauguration.jpg", title: "UAS Raichur — Data Centre Inauguration", category: "Project Sites" },
-  { src: "/clients/photos/uas-raichur-server-farm.jpg", title: "UAS Raichur — Enterprise Server Farm", category: "Project Sites" },
+  { src: "/clients/photos/uas-raichur-server-farm-hd.jpg", title: "UAS Raichur — Enterprise Server Farm", category: "Project Sites" },
   { src: "/clients/photos/uas-raichur-noc-monitoring.jpg", title: "UAS Raichur — NOC Monitoring Room", category: "Project Sites" },
   { src: "/clients/photos/uas-raichur-patch-panels.jpg", title: "UAS Raichur — Structured Patch Panels", category: "Project Sites" },
   { src: "/clients/photos/naac-solar-rooftop.jpg", title: "NAAC — 220 kWp Rooftop Solar Plant", category: "Project Sites" },
-  { src: "/clients/photos/naac-solar-leadership.jpg", title: "NAAC — Solar EPC Handover", category: "Project Sites" },
+  { src: "/clients/photos/naac-solar-leadership-hd.jpg", title: "NAAC — Solar EPC Handover", category: "Project Sites" },
   { src: "/clients/photos/naac-solar-inverter.jpg", title: "NAAC — Solar Inverter & Grid Sync", category: "Project Sites" },
   { src: "/clients/photos/tumkur-auditorium.jpg", title: "Tumkur University — Smart Auditorium", category: "Project Sites" },
   { src: "/clients/photos/tumkur-computer-lab.jpg", title: "Tumkur University — Computer Lab", category: "Project Sites" },

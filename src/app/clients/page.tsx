@@ -179,7 +179,7 @@ export default function ClientsPage() {
                 {/* Subtle Authentic Background */}
                 <div className="absolute inset-0 pointer-events-none opacity-20">
                   <Image
-                    src="/clients/photos/naac-solar-leadership.jpg"
+                    src="/clients/photos/naac-solar-leadership-hd.jpg"
                     alt=""
                     fill
                     sizes="400px"

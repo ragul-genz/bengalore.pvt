@@ -230,7 +230,7 @@ export function AboutPreview() {
                 {/* Photo Reveal on Hover (Smooth transition matching video frames 00:05 - 00:06) */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out pointer-events-none">
                   <Image
-                    src="/clients/photos/naac-solar-leadership.jpg"
+                    src="/clients/photos/naac-solar-leadership-hd.jpg"
                     alt="Public Sector & Institutional Clients"
                     fill
                     sizes="400px"
@@ -348,7 +348,7 @@ export function AboutPreview() {
                 {/* Photo Reveal on Hover (Smooth transition matching video frames 00:05) */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out pointer-events-none">
                   <Image
-                    src="/clients/photos/uas-raichur-server-farm.jpg"
+                    src="/clients/photos/uas-raichur-server-farm-hd.jpg"
                     alt="Mission-Critical SLA Accountability"
                     fill
                     sizes="400px"

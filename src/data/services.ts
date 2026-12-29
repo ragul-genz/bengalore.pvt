@@ -197,7 +197,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     tag: "Mission-Critical",
     iconName: "Server",
     image: "/projects/datacenter-corridor-hd.png",
-    diagramImage: "/clients/photos/uas-raichur-server-farm.jpg",
+    diagramImage: "/clients/photos/uas-raichur-server-farm-hd.jpg",
     shortDescription:
       "Modular data centre design, server rack infrastructure, precision cooling, power redundancy, and turnkey commissioning for enterprise computing.",
     fullDescription:

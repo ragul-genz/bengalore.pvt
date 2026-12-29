@@ -129,7 +129,7 @@ export function TeamSection() {
           >
             {/* Authentic Team Handover Photo (Grayscale -> Full Color on Hover) */}
             <Image
-              src="/clients/photos/naac-solar-leadership.jpg"
+              src="/clients/photos/naac-solar-leadership-hd.jpg"
               alt="The New Link Engineering Team on-site"
               fill
               sizes="(max-width: 1200px) 100vw, 1200px"

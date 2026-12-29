@@ -47,9 +47,9 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/hero/hero-auditorium-hd.jpg",
   },
   {
-    id: "uas-server-farm",
-    title: "Modular Data Centre Commissioning — UAS Raichur",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    id: "hero-boardroom",
+    title: "Executive Smart Boardroom & 4K Video Conferencing Suite",
+    image: "/hero/hero-boardroom-hd.jpg",
   },
 ];
 
