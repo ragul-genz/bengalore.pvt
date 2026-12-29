@@ -83,7 +83,7 @@ const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     location: "Bengaluru, Karnataka",
     specs: "Cat6A F/UTP Structured Dressing • Fluke Certified • 42U Server Racks",
     description: "Fluke-certified structured cabling infrastructure featuring neat vertical and horizontal trunking, color-coded patch assignments, and clean zero-downtime wire management.",
-    image: "/projects/project-color-patching-dressing.png",
+    image: "/projects/datacenter-blue-patch-aisle.jpg",
     tag: "STRUCTURED CABLING",
   },
 ];

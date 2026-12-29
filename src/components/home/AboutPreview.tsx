@@ -197,7 +197,7 @@ export function AboutPreview() {
                 {/* Photo Reveal on Hover (Smooth transition matching video frame 00:02) */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out pointer-events-none">
                   <Image
-                    src="/projects/project-color-patching-dressing.png"
+                    src="/projects/datacenter-blue-patch-aisle.jpg"
                     alt="Years of engineering heritage"
                     fill
                     sizes="400px"
