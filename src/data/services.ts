@@ -56,8 +56,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Auditorium Solutions",
     tag: "Large Venue AV",
     iconName: "Presentation",
-    image: "/services/auditorium-led-hall.jpg",
-    isPortrait: true,
+    image: "/hero/hero-auditorium-hd.jpg",
     shortDescription:
       "Turnkey auditorium integration including acoustic wall paneling, false ceilings, stage lighting, pro sound, and large-format projection.",
     fullDescription:
@@ -111,7 +110,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Video Conferencing Solutions",
     tag: "Hybrid Collaboration",
     iconName: "Video",
-    image: "/services/yealink-video-conferencing.jpg",
+    image: "/hero/hero-boardroom-hd.jpg",
     brands: ["Polycom", "Cisco"],
     shortDescription:
       "Enterprise video conferencing systems featuring PTZ optical zoom cameras, dual-display video walls, beamforming audio, and multi-party connectivity.",
@@ -223,8 +222,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Solar and Fire Safety Solutions",
     tag: "Energy & Fire Safety",
     iconName: "Sun",
-    image: "/services/solar-pv-closeup.jpg",
-    isPortrait: true,
+    image: "/hero/hero-solar-rooftop-hd.jpg",
     diagramImage: "/services/fire-safety-equipment-oem.png",
     brands: ["Bosch", "Honeywell", "Agni Protection", "ITI Limited"],
     shortDescription:
@@ -253,8 +251,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Electrical Substation Solutions",
     tag: "HV/LV Power & Switchgear",
     iconName: "Zap",
-    image: "/projects/substation-transformer-yard.png",
-    isPortrait: true,
+    image: "/hero/hero-substation-hd.jpg",
     brands: ["Schneider Electric", "ABB", "Siemens", "Mitsubishi Electric"],
     shortDescription:
       "Turnkey HT/LT electrical substation engineering, 11kV/33kV transformer yards, RMU switchgear, HV cable termination, earthing, and institutional power distribution.",

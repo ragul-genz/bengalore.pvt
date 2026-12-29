@@ -27,8 +27,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Solar & Clean Energy",
     client: "National Assessment and Accreditation Council (NAAC), Bengaluru",
     executedThrough: "ITI Limited (MSP-KTK / Regional Office)",
-    image: "/projects/rooftop-solar-pv-sunset.jpg",
-    secondaryImage: "/projects/solar-inverter-battery-bank.jpg",
+    image: "/hero/hero-solar-rooftop-hd.jpg",
+    secondaryImage: "/clients/photos/naac-solar-leadership-hd.jpg",
     description:
       "Supplying, installing, testing, commissioning, and operations & maintenance of a 220 kWp grid-tied Rooftop Solar Power Plant at NAAC Bengaluru. The project adhered strictly to safety protocols and was completed ahead of the scheduled timeline.",
     scope:
@@ -70,8 +70,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "Auditorium Acoustic Paneling, AV & False Ceiling",
     category: "Auditorium Solutions",
     client: "Tumkur University",
-    image: "/projects/auditorium-360-led-stage.jpg",
-    secondaryImage: "/services/auditorium-led-hall.jpg",
+    image: "/hero/hero-auditorium-hd.jpg",
+    secondaryImage: "/clients/photos/tumkur-auditorium.jpg",
     description:
       "Complete establishment of university auditorium facility encompassing specialized acoustic wall paneling, false ceilings, pro audio sound systems, and video conference infrastructure.",
     scope:
@@ -111,7 +111,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "14-Building Campus Fiber Networking, Switching & Wi-Fi at SJBIT",
     category: "Campus Network & Switching",
     client: "SJB Institute of Technology (SJBIT) - Sri Adichunchanagiri Shikshana Trust",
-    image: "/projects/project-optical-fiber-cable.png",
+    image: "/hero/hero-network-core-hd.jpg",
     description:
       "Turnkey supply, termination, and multi-building commissioning of campus-wide optical fiber networking, managed switching matrices, and high-density Wi-Fi solutions providing seamless connectivity across 14 academic and administrative buildings.",
     scope:
@@ -168,7 +168,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-7",
     title: "220 kWp Solar Rooftop Array at NAAC",
     category: "Clean Energy",
-    image: "/projects/rooftop-solar-pv-sunset.jpg",
+    image: "/hero/hero-solar-rooftop-hd.jpg",
     caption: "High-capacity rooftop solar photovoltaic installation executed through ITI Limited for NAAC.",
   },
   {
@@ -182,7 +182,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-9",
     title: "Armored Optical Fiber Infrastructure",
     category: "Campus Network",
-    image: "/projects/project-optical-fiber-cable.png",
+    image: "/hero/hero-network-core-hd.jpg",
     caption: "Multi-core armored optical fiber cable infrastructure deployed for inter-building high-speed campus backbones.",
   },
   {
@@ -472,7 +472,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-48",
     title: "Institutional Rooftop Solar PV Plant",
     category: "Clean Energy",
-    image: "/projects/rooftop-solar-pv-sunset.jpg",
+    image: "/hero/hero-solar-rooftop-hd.jpg",
     caption: "Large-scale grid-tied rooftop photovoltaic arrays engineered for high-yield institutional clean power.",
     isPortrait: true,
   },

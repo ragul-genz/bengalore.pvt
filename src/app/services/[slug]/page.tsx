@@ -118,19 +118,15 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               >
                 <Image
                   src={service.image}
-                  alt=""
-                  fill
-                  aria-hidden="true"
-                  sizes="(max-width: 1024px) 100vw, 65vw"
-                  className="object-cover object-center blur-2xl scale-110 opacity-40 pointer-events-none"
-                />
-                <Image
-                  src={service.image}
                   alt={`${service.title} - New Link Technologies`}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 65vw"
-                  className="object-contain object-center p-2"
+                  className={
+                    service.image.endsWith(".png") && !service.image.includes("datacenter-corridor")
+                      ? "object-contain object-center p-2"
+                      : "object-cover object-center"
+                  }
                 />
               </FadeIn>
 

@@ -29,13 +29,13 @@ const CINEMA_SLIDES = [
   },
   {
     id: 3,
-    image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
+    image: "/hero/hero-network-core-hd.jpg",
     headline: "ENGINEERED WITH UNCOMPROMISING INTEGRITY",
     subline: "SJBIT Bangalore • 10Gbps Multi-Building Campus OFC Backbone",
   },
   {
     id: 4,
-    image: "/clients/photos/tumkur-auditorium.jpg",
+    image: "/hero/hero-auditorium-hd.jpg",
     headline: "SOLUTIONS DELIVERED WITH PASSION",
     subline: "Tumkur University • Smart Auditorium Acoustics & Digital AV",
   },
