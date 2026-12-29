@@ -22,39 +22,14 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/projects/datacenter-blue-patch-aisle.jpg",
   },
   {
-    id: "naac-solar-rooftop",
-    title: "220 kWp Rooftop Solar Photovoltaic Power Plant — NAAC",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
-  },
-  {
-    id: "uas-server-farm",
-    title: "High-Density Server Enclosure & Rack Array — UAS Raichur",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
-  },
-  {
     id: "command-room",
     title: "Enterprise Multi-Display Video Wall & Security Command",
     image: "/services/cctv-command-center.jpg",
   },
   {
-    id: "tumkur-auditorium",
-    title: "Smart Auditorium LED Wall & Acoustics — Tumkur University",
-    image: "/clients/photos/tumkur-auditorium.jpg",
-  },
-  {
-    id: "uas-patch-panels",
-    title: "Certified Optical & Copper Patch Cabling — UAS Raichur",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
-  },
-  {
-    id: "naac-solar-inverter",
-    title: "Grid-Tied Solar Inverter Station — NAAC",
-    image: "/clients/photos/naac-solar-inverter.jpg",
-  },
-  {
-    id: "tumkur-lab",
-    title: "High-Density University Computing Laboratory — Tumkur University",
-    image: "/clients/photos/tumkur-computer-lab.jpg",
+    id: "uas-server-farm",
+    title: "Modular Data Centre Commissioning — UAS Raichur",
+    image: "/clients/photos/uas-raichur-server-farm.jpg",
   },
 ];
 
@@ -100,7 +75,7 @@ export function HeroCinemaReel() {
               priority={index === 0}
               quality={100}
               sizes="100vw"
-              className="object-cover object-[center_20%]"
+              className="object-cover object-center"
             />
             {/* Top & Bottom Edge Gradients for Clean Navbar & Caption Contrast */}
             <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#050B14]/65 to-transparent pointer-events-none" />
