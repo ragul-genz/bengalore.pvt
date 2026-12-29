@@ -26,7 +26,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "data-centre-solutions",
     client: "University of Agricultural Sciences (UAS), Raichur",
     specs: "Tier-3 Architecture • Cold Aisle Containment • Smart PDU Racks",
-    image: "/clients/photos/uas-raichur-server-farm.jpg",
+    image: "/projects/datacenter-corridor-hd.png",
   },
   {
     number: "02.",
@@ -35,7 +35,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "networking-solutions",
     client: "SJB Institute of Technology (SJBIT), Bangalore",
     specs: "14 Buildings Linked • Armored Multi-Core OFC • OTDR Certified",
-    image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
+    image: "/hero/hero-network-core-hd.jpg",
   },
   {
     number: "03.",
@@ -53,8 +53,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "solar-power-solutions",
     client: "NAAC Bangalore (Executed through ITI Limited)",
     specs: "220 kWp Solar PV Array • Tier-1 Inverters • Net-Metering Compliant",
-    image: "/services/solar-engineer-install.jpg",
-    isPortrait: true,
+    image: "/hero/hero-solar-rooftop-hd.jpg",
   },
   {
     number: "05.",
@@ -63,7 +62,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "structured-cabling",
     client: "State Technical Directorate Facility, Bangalore",
     specs: "Fluke Certified • Color-Coded Trunk Dressing • 42U Server Enclosures",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
+    image: "/projects/datacenter-blue-patch-aisle.jpg",
   },
   {
     number: "06.",
@@ -72,8 +71,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "auditorium-solutions",
     client: "Institutional Auditoriums & Executive Boardrooms",
     specs: "Acoustic Tuning • Automated DSP Switching • 4K Laser Projection",
-    image: "/services/auditorium-led-hall.jpg",
-    isPortrait: true,
+    image: "/hero/hero-auditorium-hd.jpg",
   },
   {
     number: "07.",
@@ -82,7 +80,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "hardware-solutions",
     client: "State Government & Public Sector Undertakings",
     specs: "HP Enterprise & Dell PowerEdge • SAN Storage Arrays • VMware",
-    image: "/projects/datacenter-corridor-hd.png",
+    image: "/hero/hero-substation-hd.jpg",
   },
   {
     number: "08.",
@@ -91,7 +89,7 @@ const SERVICES_SPLIT_LIST: ServiceItemData[] = [
     slug: "turnkey-solutions",
     client: "Universities, Government Bodies & Defense Establishments",
     specs: "24/7 Response SLA • Preventative Audits • OEM Certified Spares",
-    image: "/clients/photos/sjbit-campus-fiber-handover.jpg",
+    image: "/hero/hero-network-core-hd.jpg",
   },
 ];
 
