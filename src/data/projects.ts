@@ -147,7 +147,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-4",
     title: "Modular Data Centre Commissioning at UAS Raichur",
     category: "Data Centre",
-    image: "/clients/photos/uas-raichur-datacenter-inauguration.jpg",
+    image: "/clients/photos/uas-raichur-server-farm-hd.jpg",
     caption: "Inauguration and client handover of turnkey modular data centre and Wi-Fi facility at UAS Raichur.",
   },
   {
