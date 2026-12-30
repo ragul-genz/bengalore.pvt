@@ -74,68 +74,69 @@ export function HeroCinemaReel() {
 
   return (
     <div
-      className="relative w-full h-[220px] sm:h-[300px] md:h-[340px] lg:h-[380px] overflow-hidden select-none bg-[#0B1F3A]"
+      className="relative w-full max-w-[1440px] mx-auto px-3 sm:px-6 overflow-hidden select-none"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
-      {/* Horizontal Sliding Full-Bleed Banner Track */}
-      <div
-        className="flex h-full w-full transition-transform duration-700 ease-out will-change-transform"
-        style={{ transform: `translateX(-${currentIndex * 100}%)` }}
-      >
-        {AUTHENTIC_PROJECT_REELS.map((project, index) => (
-          <div
-            key={project.id}
-            className="relative w-full h-full shrink-0"
-          >
-            <Image
-              src={project.image}
-              alt={project.title}
-              fill
-              priority={index === 0}
-              quality={100}
-              sizes="100vw"
-              className="object-cover object-center saturate-[1.12] contrast-[1.04]"
-            />
-            {/* Top & Bottom Edge Gradients for Clean Navbar & Caption Contrast */}
-            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#050B14]/65 to-transparent pointer-events-none" />
-            <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#050B14]/85 via-[#0B1F3A]/40 to-transparent pointer-events-none" />
+      {/* Exact 16:9 Uncropped Horizontal Sliding Track (1-up mobile, 2-up desktop) */}
+      <div className="relative overflow-hidden rounded-2xl [--slide-step:100%] md:[--slide-step:50%]">
+        <div
+          className="flex transition-transform duration-700 ease-out will-change-transform"
+          style={{ transform: `translateX(calc(-${currentIndex} * var(--slide-step)))` }}
+        >
+          {[...AUTHENTIC_PROJECT_REELS, AUTHENTIC_PROJECT_REELS[0]].map((project, index) => (
+            <div
+              key={`${project.id}-${index}`}
+              className="w-full md:w-1/2 shrink-0 px-1.5"
+            >
+              <div className="relative w-full aspect-16/9 rounded-2xl overflow-hidden border border-white/15 bg-[#050B14] shadow-xl">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  priority={index < 2}
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center saturate-[1.1] contrast-[1.03]"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#050B14]/90 via-[#0B1F3A]/45 to-transparent pointer-events-none" />
 
-            {/* Crisp Bottom-Left Colorful Project Caption */}
-            <div className="absolute bottom-8 sm:bottom-9 left-4 sm:left-10 right-16 z-10 max-w-2xl pointer-events-none">
-              <span className="inline-block px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] via-[#E11D48] to-[#2563EB] text-white text-[10px] font-mono font-bold uppercase tracking-wider mb-1 shadow-md">
-                New Link Technologies Bangalore Pvt. Ltd.
-              </span>
-              <p className="text-sm sm:text-lg md:text-xl font-bold font-heading text-white leading-snug drop-shadow-lg line-clamp-1">
-                {project.title}
-              </p>
+                <div className="absolute bottom-3 left-4 right-4 z-10 pointer-events-none">
+                  <span className="inline-block px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] via-[#E11D48] to-[#2563EB] text-white text-[9px] sm:text-[10px] font-mono font-bold uppercase tracking-wider mb-1 shadow-md">
+                    New Link Technologies Bangalore Pvt. Ltd.
+                  </span>
+                  <p className="text-xs sm:text-base font-bold font-heading text-white leading-snug drop-shadow-md line-clamp-1">
+                    {project.title}
+                  </p>
+                </div>
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
+
+        {/* Left Arrow Button */}
+        <button
+          type="button"
+          onClick={goPrev}
+          aria-label="Previous slide"
+          className="absolute left-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-black/55 hover:bg-black/85 text-white flex items-center justify-center border border-white/25 backdrop-blur-sm transition-all cursor-pointer shadow-lg"
+        >
+          <ChevronLeft className="w-5 h-5" />
+        </button>
+
+        {/* Right Arrow Button */}
+        <button
+          type="button"
+          onClick={goNext}
+          aria-label="Next slide"
+          className="absolute right-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-black/55 hover:bg-black/85 text-white flex items-center justify-center border border-white/25 backdrop-blur-sm transition-all cursor-pointer shadow-lg"
+        >
+          <ChevronRight className="w-5 h-5" />
+        </button>
       </div>
 
-      {/* Left Arrow Button */}
-      <button
-        type="button"
-        onClick={goPrev}
-        aria-label="Previous slide"
-        className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-black/45 hover:bg-black/75 text-white flex items-center justify-center border border-white/25 backdrop-blur-sm transition-all cursor-pointer shadow-lg"
-      >
-        <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
-      </button>
-
-      {/* Right Arrow Button */}
-      <button
-        type="button"
-        onClick={goNext}
-        aria-label="Next slide"
-        className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-black/45 hover:bg-black/75 text-white flex items-center justify-center border border-white/25 backdrop-blur-sm transition-all cursor-pointer shadow-lg"
-      >
-        <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
-      </button>
-
       {/* Bottom Indicator Pills */}
-      <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/45 backdrop-blur-sm border border-white/15">
+      <div className="mt-2.5 flex items-center justify-center gap-1.5">
         {AUTHENTIC_PROJECT_REELS.map((project, index) => {
           const isActive = index === currentIndex;
           return (
@@ -147,15 +148,12 @@ export function HeroCinemaReel() {
               className={`h-1.5 sm:h-2 rounded-full transition-all duration-300 cursor-pointer ${
                 isActive
                   ? "w-6 sm:w-7 bg-gradient-to-r from-[#38BDF8] via-[#2563EB] to-[#DC2626]"
-                  : "w-1.5 sm:w-2 bg-white/50 hover:bg-white/85"
+                  : "w-1.5 sm:w-2 bg-white/40 hover:bg-white/80"
               }`}
             />
           );
         })}
       </div>
-
-      {/* Vibrant Brand Accent Strip at Bottom */}
-      <div className="absolute bottom-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#2563EB] via-[#38BDF8] to-[#DC2626] z-20 pointer-events-none" />
     </div>
   );
 }
