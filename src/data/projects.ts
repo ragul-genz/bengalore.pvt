@@ -449,9 +449,8 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-45",
     title: "Solar Hybrid Inverter & Battery Storage Bank",
     category: "Clean Energy",
-    image: "/projects/solar-inverter-battery-bank.jpg",
+    image: "/clients/photos/naac-solar-inverter.jpg",
     caption: "Wall-mounted hybrid solar inverter with rack-mounted lithium battery energy storage and AC/DC protection.",
-    isPortrait: true,
   },
   {
     id: "gal-46",
@@ -554,9 +553,8 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-59",
     title: "Grid-Tied Solar Photovoltaic Array",
     category: "Clean Energy",
-    image: "/services/solar-pv-closeup.jpg",
+    image: "/hero/hero-solar-rooftop-hd.jpg",
     caption: "High-efficiency monocrystalline solar PV modules engineered for institutional clean power.",
-    isPortrait: true,
   },
   {
     id: "gal-60",

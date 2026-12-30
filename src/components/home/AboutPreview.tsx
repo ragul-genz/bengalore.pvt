@@ -314,7 +314,7 @@ export function AboutPreview() {
                 {/* Photo Reveal on Hover (Smooth transition matching video frames 00:03 - 00:04) */}
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-out pointer-events-none">
                   <Image
-                    src="/clients/photos/naac-solar-rooftop.jpg"
+                    src="/projects/projects-solar-rooftop-hd.jpg"
                     alt="Clean Solar Energy Deployed"
                     fill
                     sizes="400px"

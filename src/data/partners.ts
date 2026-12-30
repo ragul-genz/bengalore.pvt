@@ -405,7 +405,7 @@ export const CLIENT_PROJECT_PHOTOS: ClientProjectPhoto[] = [
     category: "Solar Clean Energy",
     sectorTag: "solar",
     location: "Bengaluru, Karnataka",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
+    image: "/projects/projects-solar-rooftop-hd.jpg",
     caption: "High-efficiency crystalline solar PV module installation generating continuous clean renewable energy across the institutional campus.",
     highlights: ["High-Efficiency PV Modules", "Zero-Disruption Roof Mounting", "Grid-Tied Generation"],
   },

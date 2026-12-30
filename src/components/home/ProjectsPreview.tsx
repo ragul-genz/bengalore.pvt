@@ -59,7 +59,7 @@ const FLAGSHIP_PROJECTS: FlagshipProject[] = [
     location: "Nagarbhavi, Bengaluru",
     specs: "220 kWp Solar PV Array • Tier-1 Inverters • Executed via ITI Limited",
     description: "Institutional rooftop clean energy generation project generating over 320,000+ clean units annually, contributing significantly to green campus certification and institutional power resilience.",
-    image: "/clients/photos/naac-solar-rooftop.jpg",
+    image: "/projects/projects-solar-rooftop-hd.jpg",
     tag: "CLEAN ENERGY",
   },
   {
