@@ -235,7 +235,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-16",
     title: "High-Speed Optical Fiber Patch Matrix",
     category: "Networking",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
+    image: "/clients/photos/uas-raichur-patch-panels-hd.jpg",
     caption: "Enterprise core switch interconnects with high-throughput optical fiber patch cords.",
   },
   {

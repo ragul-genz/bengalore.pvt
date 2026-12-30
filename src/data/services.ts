@@ -165,7 +165,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     title: "Networking and Cabling",
     tag: "Core Infrastructure",
     iconName: "Network",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
+    image: "/clients/photos/uas-raichur-patch-panels-hd.jpg",
     diagramImage: "/services/optical-fiber-infrastructure.png",
     brands: ["D-Link", "Belden", "3M", "Molex", "Cisco"],
     shortDescription:

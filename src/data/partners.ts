@@ -493,7 +493,7 @@ export const CLIENT_PROJECT_PHOTOS: ClientProjectPhoto[] = [
     category: "Modular Data Centre",
     sectorTag: "datacenter",
     location: "Raichur, Karnataka",
-    image: "/clients/photos/uas-raichur-patch-panels.jpg",
+    image: "/clients/photos/uas-raichur-patch-panels-hd.jpg",
     caption: "Colour-coded Cat6 and optical fiber patch panel dressing with zero-strain cable routing and verified port labelling.",
     highlights: ["Zero-Strain Cable Dressing", "High-Density Fiber Trays", "Color-Coded Patching"],
   },

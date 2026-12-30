@@ -19,7 +19,7 @@ const GALLERY_PHOTOS: PhotoItem[] = [
   { src: "/clients/photos/uas-raichur-datacenter-inauguration.jpg", title: "UAS Raichur — Data Centre Inauguration", category: "Project Sites" },
   { src: "/clients/photos/uas-raichur-server-farm-hd.jpg", title: "UAS Raichur — Enterprise Server Farm", category: "Project Sites" },
   { src: "/clients/photos/uas-raichur-noc-monitoring.jpg", title: "UAS Raichur — NOC Monitoring Room", category: "Project Sites" },
-  { src: "/clients/photos/uas-raichur-patch-panels.jpg", title: "UAS Raichur — Structured Patch Panels", category: "Project Sites" },
+  { src: "/clients/photos/uas-raichur-patch-panels-hd.jpg", title: "UAS Raichur — Structured Patch Panels", category: "Project Sites" },
   { src: "/projects/projects-solar-rooftop-hd.jpg", title: "NAAC — 220 kWp Rooftop Solar Plant", category: "Project Sites" },
   { src: "/clients/photos/naac-solar-leadership-hd.jpg", title: "NAAC — Solar EPC Handover", category: "Project Sites" },
   { src: "/clients/photos/naac-solar-inverter.jpg", title: "NAAC — Solar Inverter & Grid Sync", category: "Project Sites" },
