@@ -24,7 +24,7 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
   {
     id: "hero-solar-rooftop",
     title: "220 kWp Rooftop Solar Photovoltaic Power Plant — Bengaluru",
-    image: "/hero/hero-solar-rooftop-hd.jpg",
+    image: "/projects/projects-solar-rooftop-hd.jpg",
   },
   {
     id: "hero-network-core",
