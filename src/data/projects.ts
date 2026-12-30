@@ -27,8 +27,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Solar & Clean Energy",
     client: "National Assessment and Accreditation Council (NAAC), Bengaluru",
     executedThrough: "ITI Limited (MSP-KTK / Regional Office)",
-    image: "/hero/hero-solar-rooftop-hd.jpg",
-    secondaryImage: "/clients/photos/naac-solar-leadership-hd.jpg",
+    image: "/clients/photos/naac-solar-leadership-hd.jpg",
+    secondaryImage: "/clients/photos/naac-solar-inverter.jpg",
     description:
       "Supplying, installing, testing, commissioning, and operations & maintenance of a 220 kWp grid-tied Rooftop Solar Power Plant at NAAC Bengaluru. The project adhered strictly to safety protocols and was completed ahead of the scheduled timeline.",
     scope:
@@ -168,7 +168,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-7",
     title: "220 kWp Solar Rooftop Array at NAAC",
     category: "Clean Energy",
-    image: "/hero/hero-solar-rooftop-hd.jpg",
+    image: "/clients/photos/naac-solar-inverter.jpg",
     caption: "High-capacity rooftop solar photovoltaic installation executed through ITI Limited for NAAC.",
   },
   {
@@ -472,7 +472,7 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-48",
     title: "Institutional Rooftop Solar PV Plant",
     category: "Clean Energy",
-    image: "/hero/hero-solar-rooftop-hd.jpg",
+    image: "/clients/photos/naac-solar-inverter.jpg",
     caption: "Large-scale grid-tied rooftop photovoltaic arrays engineered for high-yield institutional clean power.",
     isPortrait: true,
   },
