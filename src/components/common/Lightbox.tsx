@@ -58,13 +58,24 @@ export function Lightbox({
 
   return createPortal(
     <div
-      className="fixed inset-0 z-[9999] h-[100dvh] w-screen flex flex-col items-center justify-between bg-black/95 backdrop-blur-md p-4 sm:p-6 select-none"
+      className="fixed inset-0 z-[9999] h-[100dvh] w-screen flex flex-col items-center justify-between bg-[#071426]/95 p-3 sm:p-5 select-none overflow-hidden"
       onClick={onClose}
       onDoubleClick={onClose}
     >
+      {/* Ambient full-screen image backdrop so there are no harsh black bars */}
+      <Image
+        src={imageSrc}
+        alt=""
+        fill
+        aria-hidden="true"
+        sizes="100vw"
+        className="object-cover object-center blur-2xl scale-110 opacity-30 pointer-events-none"
+      />
+      <div className="absolute inset-0 bg-[#050B14]/55 pointer-events-none" />
+
       {/* Header Bar */}
       <div
-        className="w-full max-w-6xl flex items-center justify-between gap-4 text-white z-10 shrink-0"
+        className="relative w-full max-w-[1440px] flex items-center justify-between gap-4 text-white z-20 shrink-0 bg-[#050B14]/70 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-white/15"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="space-y-0.5 min-w-0">
@@ -110,29 +121,30 @@ export function Lightbox({
         </div>
       </div>
 
-      {/* Image Preview Area */}
+      {/* Full-Screen Image Preview Area */}
       <div
-        className="flex-1 w-full max-w-6xl min-h-0 flex items-center justify-center p-2 sm:p-4 overflow-auto"
+        className="relative z-10 flex-1 w-full max-w-[1440px] min-h-0 flex items-center justify-center p-2 sm:p-3 overflow-auto"
         onClick={(e) => e.stopPropagation()}
         onDoubleClick={onClose}
       >
         <div
-          className="relative transition-transform duration-200 ease-out max-h-full max-w-full flex items-center justify-center"
+          className="relative w-full h-full flex items-center justify-center transition-transform duration-200 ease-out"
           style={{ transform: `scale(${zoomLevel})` }}
         >
           <Image
             src={imageSrc}
             alt={imageAlt}
-            width={1600}
-            height={1000}
-            className="max-h-[76dvh] w-auto max-w-full object-contain rounded-xl shadow-2xl border border-white/15 cursor-zoom-out"
+            width={1920}
+            height={1080}
+            quality={100}
+            className="max-h-[82dvh] max-w-[94vw] w-auto h-auto object-contain rounded-xl shadow-2xl border border-white/15 cursor-zoom-out"
             priority
           />
         </div>
       </div>
 
       {/* Bottom Hint */}
-      <div className="text-center text-xs text-slate-300 py-1 shrink-0">
+      <div className="relative z-20 text-center text-xs text-slate-300 py-1 shrink-0">
         <span>Double-click image, press Esc, or click Close to return</span>
       </div>
     </div>,

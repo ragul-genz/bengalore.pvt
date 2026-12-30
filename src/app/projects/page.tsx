@@ -373,7 +373,8 @@ export default function ProjectsPage() {
                 className="group relative rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-md hover:border-[#2563EB] hover:shadow-xl transition-all duration-300"
               >
                 <div
-                  className={`relative aspect-4/3 w-full overflow-hidden ${
+                  onClick={() => openLightbox(item.image, item.title, item.caption)}
+                  className={`relative aspect-4/3 w-full overflow-hidden cursor-pointer ${
                     item.isPortrait ? "bg-[#0B1F3A]" : "bg-black/60"
                   }`}
                 >

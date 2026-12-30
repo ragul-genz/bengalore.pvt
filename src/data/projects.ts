@@ -219,9 +219,8 @@ export const INSTALLATION_GALLERY: GalleryItem[] = [
     id: "gal-14",
     title: "Cold-Aisle Containment Data Centre Corridor",
     category: "Data Centre",
-    image: "/projects/datacenter-aisle-corridor.jpg",
+    image: "/projects/datacenter-corridor-hd.png",
     caption: "Symmetrical high-density server aisle with overhead cable trays and precision climate control.",
-    isPortrait: true,
   },
   {
     id: "gal-15",
