@@ -17,9 +17,9 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/projects/datacenter-corridor-hd.png",
   },
   {
-    id: "datacenter-blue-aisle",
+    id: "hero-structured-cabling",
     title: "High-Density Optical & Structured Patching Aisle",
-    image: "/projects/datacenter-blue-patch-aisle.jpg",
+    image: "/hero/hero-structured-cabling-hd.jpg",
   },
   {
     id: "hero-solar-rooftop",
