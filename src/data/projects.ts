@@ -42,7 +42,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Data Centre Solutions",
     client: "University of Agricultural Sciences (UAS), Raichur",
     image: "/projects/datacenter-corridor-hd.png",
-    secondaryImage: "/projects/datacenter-blue-patch-aisle.jpg",
+    secondaryImage: "/clients/photos/uas-raichur-server-farm-hd.jpg",
     description:
       "Turnkey establishment and commissioning of an institutional Modular Data Centre. Encompasses hot/cold aisle containment, precision climate control, server racks with intelligent PDUs, and environmental monitoring.",
     scope:
@@ -56,8 +56,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: "Networking & Infrastructure",
     client: "University of Agricultural Sciences (UAS), Raichur Campus",
     executedThrough: "KEONICS (Karnataka State Electronics Development Corporation Ltd.)",
-    image: "/projects/datacenter-blue-patch-aisle.jpg",
-    secondaryImage: "/projects/datacenter-corridor-hd.png",
+    image: "/hero/hero-network-core-hd.jpg",
+    secondaryImage: "/clients/photos/uas-raichur-noc-monitoring.jpg",
     description:
       "Supply, installation, and multi-year maintenance contract for campus-wide optical fiber networking, managed switching matrices, high-density Wi-Fi solutions, and integrated CCTV surveillance connecting 14 academic and administrative buildings.",
     scope:
@@ -111,7 +111,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "14-Building Campus Fiber Networking, Switching & Wi-Fi at SJBIT",
     category: "Campus Network & Switching",
     client: "SJB Institute of Technology (SJBIT) - Sri Adichunchanagiri Shikshana Trust",
-    image: "/hero/hero-network-core-hd.jpg",
+    image: "/projects/datacenter-blue-patch-aisle.jpg",
     description:
       "Turnkey supply, termination, and multi-building commissioning of campus-wide optical fiber networking, managed switching matrices, and high-density Wi-Fi solutions providing seamless connectivity across 14 academic and administrative buildings.",
     scope:
