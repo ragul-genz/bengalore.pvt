@@ -1,12 +1,13 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Image from "next/image";
 
 export interface ProjectReelItem {
   id: string;
   title: string;
   image: string;
+  hideOverlay?: boolean;
 }
 
 export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
@@ -16,34 +17,39 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     image: "/projects/datacenter-corridor-hd.png",
   },
   {
-    id: "hero-structured-cabling",
-    title: "High-Density Optical & Structured Patching Aisle",
-    image: "/hero/hero-structured-cabling-hd.jpg",
+    id: "slide2-networking-wifi-cctv",
+    title: "Networking, Wi-Fi & CCTV Solutions",
+    image: "/hero/slide2-networking-wifi-cctv.jpg",
+    hideOverlay: true,
+  },
+  {
+    id: "slide3-ai-automation",
+    title: "AI & Intelligent Infrastructure Automation",
+    image: "/hero/slide3-ai-automation.jpg",
+    hideOverlay: true,
+  },
+  {
+    id: "slide4-digital-connectivity",
+    title: "Digital Connectivity & Enterprise Mobility",
+    image: "/hero/slide4-digital-connectivity.jpg",
+    hideOverlay: true,
+  },
+  {
+    id: "slide5-smart-interior-av",
+    title: "Smart Interior Fit-Out & Acoustic Design",
+    image: "/hero/slide5-smart-interior-av.jpg",
+    hideOverlay: true,
+  },
+  {
+    id: "slide6-power-electrical",
+    title: "Power & Electrical Substation Infrastructure",
+    image: "/hero/slide6-power-electrical.jpg",
+    hideOverlay: true,
   },
   {
     id: "hero-solar-rooftop",
     title: "220 kWp Rooftop Solar Photovoltaic Power Plant — Bengaluru",
     image: "/projects/projects-solar-rooftop-hd.jpg",
-  },
-  {
-    id: "hero-network-core",
-    title: "10Gbps Campus Optical Fiber & Core Switching Matrix",
-    image: "/hero/hero-network-core-hd.jpg",
-  },
-  {
-    id: "command-room",
-    title: "Enterprise Multi-Display Video Wall & Security Command",
-    image: "/services/cctv-command-center.jpg",
-  },
-  {
-    id: "hero-substation",
-    title: "11kV/33kV Electrical Substation & HV/LV Switchgear Yard",
-    image: "/hero/hero-substation-hd.jpg",
-  },
-  {
-    id: "hero-auditorium",
-    title: "Smart University Auditorium LED Wall & Acoustic Engineering",
-    image: "/hero/hero-auditorium-hd.jpg",
   },
   {
     id: "hero-boardroom",
@@ -53,11 +59,23 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
 ];
 
 export function HeroCinemaReel() {
+  const [isPaused, setIsPaused] = useState(false);
   const slides = [...AUTHENTIC_PROJECT_REELS, ...AUTHENTIC_PROJECT_REELS];
 
   return (
-    <div className="w-full overflow-hidden select-none">
-      <div className="animate-hero-marquee flex gap-3 sm:gap-4 px-2">
+    <div
+      className="w-full overflow-hidden select-none cursor-pointer"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      onMouseDown={() => setIsPaused(true)}
+      onMouseUp={() => setIsPaused(false)}
+      onTouchStart={() => setIsPaused(true)}
+      onTouchEnd={() => setIsPaused(false)}
+    >
+      <div
+        className="animate-hero-marquee flex gap-3 sm:gap-4 px-2"
+        style={{ animationPlayState: isPaused ? "paused" : "running" }}
+      >
         {slides.map((project, index) => (
           <div
             key={`${project.id}-${index}`}
@@ -70,18 +88,22 @@ export function HeroCinemaReel() {
               priority={index < 3}
               quality={100}
               sizes="(max-width: 640px) 90vw, (max-width: 1024px) 48vw, 44vw"
-              className="object-cover object-center saturate-[1.1] contrast-[1.03]"
+              className="object-cover object-center"
             />
-            <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#050B14]/90 via-[#0B1F3A]/45 to-transparent pointer-events-none" />
+            {!project.hideOverlay && (
+              <>
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#050B14]/90 via-[#0B1F3A]/45 to-transparent pointer-events-none" />
 
-            <div className="absolute bottom-3 left-4 right-4 z-10 pointer-events-none">
-              <span className="inline-block px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] via-[#E11D48] to-[#2563EB] text-white text-[9px] sm:text-[10px] font-mono font-bold uppercase tracking-wider mb-1 shadow-md">
-                New Link Technologies Bangalore Pvt. Ltd.
-              </span>
-              <p className="text-xs sm:text-base font-bold font-heading text-white leading-snug drop-shadow-md line-clamp-1">
-                {project.title}
-              </p>
-            </div>
+                <div className="absolute bottom-3 left-4 right-4 z-10 pointer-events-none">
+                  <span className="inline-block px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] via-[#E11D48] to-[#2563EB] text-white text-[9px] sm:text-[10px] font-mono font-bold uppercase tracking-wider mb-1 shadow-md">
+                    New Link Technologies Bangalore Pvt. Ltd.
+                  </span>
+                  <p className="text-xs sm:text-base font-bold font-heading text-white leading-snug drop-shadow-md line-clamp-1">
+                    {project.title}
+                  </p>
+                </div>
+              </>
+            )}
           </div>
         ))}
       </div>
