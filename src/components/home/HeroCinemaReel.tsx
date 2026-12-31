@@ -24,6 +24,11 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     hideOverlay: true,
   },
   {
+    id: "command-av-operations",
+    title: "24/7 Command & AV — Surveillance & NOC Operations",
+    image: "/services/cctv-command-center.jpg",
+  },
+  {
     id: "slide4-digital-connectivity",
     title: "Digital Connectivity & Enterprise Mobility",
     image: "/hero/slide4-digital-connectivity.jpg",
@@ -34,11 +39,6 @@ export const AUTHENTIC_PROJECT_REELS: ProjectReelItem[] = [
     title: "Smart Interior Fit-Out & Acoustic Design",
     image: "/hero/slide5-smart-interior-av.jpg",
     hideOverlay: true,
-  },
-  {
-    id: "command-av-operations",
-    title: "24/7 Command & AV — Surveillance & NOC Operations",
-    image: "/services/cctv-command-center.jpg",
   },
   {
     id: "slide6-power-electrical",
