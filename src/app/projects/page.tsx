@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
-  Maximize2,
   Building2,
   ShieldCheck,
 } from "lucide-react";
@@ -252,22 +251,6 @@ export default function ProjectsPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 pointer-events-none" />
 
                     {/* Expand button */}
-                    <button
-                      type="button"
-                      onClick={() =>
-                        openLightbox(
-                          project.image,
-                          project.title,
-                          `Client: ${project.client}`
-                        )
-                      }
-                      className="absolute bottom-3 right-3 w-10 h-10 rounded-xl bg-black/60 backdrop-blur-md border border-white/20 hover:bg-white/20 text-white flex items-center justify-center shadow-lg transition-transform group-hover:scale-110 cursor-pointer"
-                      title="View full-size photograph"
-                      aria-label={`View full-size photograph of ${project.title}`}
-                    >
-                      <Maximize2 className="w-4 h-4 text-white" />
-                    </button>
-
                     <div className="absolute top-3 left-3">
                       <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[#0B1F3A]/90 text-white border border-white/20 backdrop-blur-md">
                         {project.category}
@@ -412,17 +395,6 @@ export default function ProjectsPage() {
                       {item.category}
                     </span>
                   </div>
-
-                  {/* Expand button */}
-                  <button
-                    type="button"
-                    onClick={() => openLightbox(item.image, item.title, item.caption)}
-                    className="absolute top-3 right-3 z-10 w-9 h-9 rounded-xl bg-black/60 backdrop-blur-md border border-white/20 hover:bg-white/20 text-white flex items-center justify-center shadow-md transition-transform group-hover:scale-110 cursor-pointer"
-                    title="Expand photograph"
-                    aria-label={`Expand ${item.title}`}
-                  >
-                    <Maximize2 className="w-4 h-4 text-white" />
-                  </button>
 
                   {/* Caption & Title overlay */}
                   <div className="absolute bottom-3 left-4 right-4 text-white space-y-1 z-10 pointer-events-none">

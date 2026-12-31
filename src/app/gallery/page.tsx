@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { Camera, Maximize2 } from "lucide-react";
+import { Camera } from "lucide-react";
 import { Container, Lightbox } from "@/components/common";
 
 type GalleryCategory = "All" | "Project Sites" | "Kannadotsava" | "Manufacturer Forum";
@@ -146,10 +146,6 @@ export default function GalleryPage() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-contain object-center group-hover:scale-[1.03] transition-transform duration-500"
                   />
-
-                  <span className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-black/65 border border-white/25 text-white flex items-center justify-center group-hover:scale-110 transition-transform shadow-md">
-                    <Maximize2 className="w-3.5 h-3.5" />
-                  </span>
                 </div>
 
                 <div className="p-3.5 sm:p-4 bg-white border-t border-slate-100 flex items-center justify-between gap-2">
