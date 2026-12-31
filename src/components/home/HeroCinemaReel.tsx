@@ -82,76 +82,78 @@ export function HeroCinemaReel() {
             className="relative w-[90vw] sm:w-[68vw] md:w-[48vw] lg:w-[44vw] aspect-16/9 shrink-0 rounded-2xl overflow-hidden border border-white/15 bg-[#050B14] shadow-xl"
           >
             {project.isPowerElectricalSplit ? (
-              <div className="w-full h-full bg-[#090D16] p-2 sm:p-3 flex flex-col justify-between gap-1.5 sm:gap-2">
-                {/* Crisp Header */}
-                <div className="flex items-center justify-between px-3 py-1.5 rounded-xl bg-[#11192B] border border-white/15 shrink-0">
+              <div className="w-full h-full bg-[#060D1A] p-2 sm:p-3 flex flex-col justify-between gap-1.5 sm:gap-2">
+                {/* Crisp High-Contrast Header */}
+                <div className="flex items-center justify-between px-3 py-1.5 rounded-xl bg-[#0E1E38] border border-sky-400/25 shrink-0">
                   <div className="min-w-0">
-                    <p className="text-xs sm:text-sm md:text-base font-extrabold font-heading tracking-wide text-white leading-tight">
+                    <p className="text-sm sm:text-base md:text-lg font-extrabold font-heading tracking-wide text-white leading-tight">
                       POWER &amp; ELECTRICAL
                     </p>
-                    <p className="text-[9px] sm:text-[10px] text-slate-300 font-normal leading-tight truncate">
+                    <p className="text-[10px] sm:text-xs text-sky-200 font-normal leading-tight truncate">
                       Substation infrastructure and precision electrical distribution
                     </p>
                   </div>
                 </div>
 
-                {/* Two Full-Bleed Cards Without Any Zoom Icons or White Borders */}
-                <div className="grid grid-cols-2 gap-2 sm:gap-2.5 flex-1 min-h-0">
-                  <div className="relative rounded-xl overflow-hidden border border-white/15 bg-[#050B14]">
-                    <Image
-                      src="/projects/substation-hv-cable-termination.jpg"
-                      alt="High-Voltage Substation & Power Cable Termination"
-                      fill
-                      priority={index < 3}
-                      quality={100}
-                      sizes="(max-width: 640px) 45vw, 22vw"
-                      className="object-cover object-center"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/45 to-transparent" />
-                    <div className="absolute top-2 left-2">
-                      <span className="px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-white text-[8px] sm:text-[9px] font-semibold">
-                        Power &amp; Electrical
-                      </span>
+                {/* Two Clean Split Cards: Sharp Photo Top + Dedicated High-Contrast Readable Text Panel Bottom */}
+                <div className="grid grid-cols-2 gap-2 sm:gap-3 flex-1 min-h-0">
+                  <div className="flex flex-col rounded-xl overflow-hidden border border-white/20 bg-[#0B172B]">
+                    <div className="relative flex-1 min-h-0 w-full overflow-hidden">
+                      <Image
+                        src="/projects/substation-hv-cable-termination.jpg"
+                        alt="High-Voltage Substation & Power Cable Termination"
+                        fill
+                        priority={index < 3}
+                        quality={100}
+                        sizes="(max-width: 640px) 45vw, 22vw"
+                        className="object-cover object-center"
+                      />
+                      <div className="absolute top-1.5 left-1.5">
+                        <span className="px-2 py-0.5 rounded-full bg-[#060D1A]/85 border border-sky-400/35 text-sky-200 text-[9px] sm:text-[10px] font-semibold">
+                          Power &amp; Electrical
+                        </span>
+                      </div>
                     </div>
-                    <div className="absolute bottom-2 left-2.5 right-2.5 space-y-0.5">
-                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-tight drop-shadow">
+                    <div className="p-2 sm:p-2.5 bg-[#091528] border-t border-white/15 shrink-0 space-y-0.5">
+                      <p className="text-[11px] sm:text-xs md:text-sm font-extrabold font-heading text-white leading-snug line-clamp-2">
                         High-Voltage Substation &amp; Power Cable Termination
                       </p>
-                      <p className="hidden sm:block text-[8px] md:text-[9px] text-slate-200/90 leading-snug line-clamp-2">
+                      <p className="hidden sm:block text-[10px] md:text-[11px] text-slate-200 leading-snug line-clamp-2">
                         Heavy-duty armored HV/LV power cable terminations and outdoor substation switchgear.
                       </p>
                     </div>
                   </div>
 
-                  <div className="relative rounded-xl overflow-hidden border border-white/15 bg-[#050B14]">
-                    <Image
-                      src="/projects/electrical-distribution-panel.jpg"
-                      alt="Precision Electrical Distribution & Switchgear Panel"
-                      fill
-                      priority={index < 3}
-                      quality={100}
-                      sizes="(max-width: 640px) 45vw, 22vw"
-                      className="object-cover object-center"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/45 to-transparent" />
-                    <div className="absolute top-2 left-2">
-                      <span className="px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-white text-[8px] sm:text-[9px] font-semibold">
-                        Power &amp; Electrical
-                      </span>
+                  <div className="flex flex-col rounded-xl overflow-hidden border border-white/20 bg-[#0B172B]">
+                    <div className="relative flex-1 min-h-0 w-full overflow-hidden">
+                      <Image
+                        src="/projects/electrical-distribution-panel.jpg"
+                        alt="Precision Electrical Distribution & Switchgear Panel"
+                        fill
+                        priority={index < 3}
+                        quality={100}
+                        sizes="(max-width: 640px) 45vw, 22vw"
+                        className="object-cover object-center"
+                      />
+                      <div className="absolute top-1.5 left-1.5">
+                        <span className="px-2 py-0.5 rounded-full bg-[#060D1A]/85 border border-sky-400/35 text-sky-200 text-[9px] sm:text-[10px] font-semibold">
+                          Power &amp; Electrical
+                        </span>
+                      </div>
                     </div>
-                    <div className="absolute bottom-2 left-2.5 right-2.5 space-y-0.5">
-                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-tight drop-shadow">
+                    <div className="p-2 sm:p-2.5 bg-[#091528] border-t border-white/15 shrink-0 space-y-0.5">
+                      <p className="text-[11px] sm:text-xs md:text-sm font-extrabold font-heading text-white leading-snug line-clamp-2">
                         Precision Electrical Distribution &amp; Switchgear Panel
                       </p>
-                      <p className="hidden sm:block text-[8px] md:text-[9px] text-slate-200/90 leading-snug line-clamp-2">
-                        Neatly dressed industrial MCB/MCCB distribution board with structured phase wiring and safety labeling.
+                      <p className="hidden sm:block text-[10px] md:text-[11px] text-slate-200 leading-snug line-clamp-2">
+                        Neatly dressed industrial MCB/MCCB distribution board with structured phase wiring.
                       </p>
                     </div>
                   </div>
                 </div>
 
-                {/* Clean Bottom Footer Tagline */}
-                <p className="text-[8px] sm:text-[9px] font-mono tracking-wider text-slate-300 px-1 shrink-0">
+                {/* Clean Readable Bottom Footer */}
+                <p className="text-[9px] sm:text-[11px] font-mono font-semibold tracking-wider text-sky-300 px-1 shrink-0">
                   POWER SYSTEMS &nbsp;|&nbsp; SWITCHGEAR &nbsp;|&nbsp; CABLE TERMINATION
                 </p>
               </div>
