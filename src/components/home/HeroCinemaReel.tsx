@@ -82,25 +82,22 @@ export function HeroCinemaReel() {
             className="relative w-[90vw] sm:w-[68vw] md:w-[48vw] lg:w-[44vw] aspect-16/9 shrink-0 rounded-2xl overflow-hidden border border-white/15 bg-[#050B14] shadow-xl"
           >
             {project.isPowerElectricalSplit ? (
-              <div className="w-full h-full bg-gradient-to-br from-[#071426] via-[#0B1F3A] to-[#050B14] p-2.5 sm:p-3.5 flex flex-col justify-between gap-2">
-                {/* Crisp Responsive System-Style Header (No Zoom Icons) */}
-                <div className="flex items-center justify-between px-3 py-1.5 rounded-xl bg-[#0F2747]/90 border border-[#38BDF8]/30 shrink-0">
-                  <div>
+              <div className="w-full h-full bg-[#090D16] p-2 sm:p-3 flex flex-col justify-between gap-1.5 sm:gap-2">
+                {/* Crisp Header */}
+                <div className="flex items-center justify-between px-3 py-1.5 rounded-xl bg-[#11192B] border border-white/15 shrink-0">
+                  <div className="min-w-0">
                     <p className="text-xs sm:text-sm md:text-base font-extrabold font-heading tracking-wide text-white leading-tight">
                       POWER &amp; ELECTRICAL
                     </p>
-                    <p className="text-[9px] sm:text-[11px] text-sky-200 font-medium leading-tight">
-                      Substation Infrastructure &amp; Precision Electrical Distribution
+                    <p className="text-[9px] sm:text-[10px] text-slate-300 font-normal leading-tight truncate">
+                      Substation infrastructure and precision electrical distribution
                     </p>
                   </div>
-                  <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-gradient-to-r from-[#DC2626] to-[#2563EB] text-white text-[9px] font-mono font-bold uppercase tracking-wider">
-                    4K EPC Systems
-                  </span>
                 </div>
 
-                {/* Two Clean High-Contrast Cards Without Any Zoom Marks */}
-                <div className="grid grid-cols-2 gap-2 sm:gap-3 flex-1 min-h-0">
-                  <div className="relative rounded-xl overflow-hidden border border-white/20 bg-[#050B14]">
+                {/* Two Full-Bleed Cards Without Any Zoom Icons or White Borders */}
+                <div className="grid grid-cols-2 gap-2 sm:gap-2.5 flex-1 min-h-0">
+                  <div className="relative rounded-xl overflow-hidden border border-white/15 bg-[#050B14]">
                     <Image
                       src="/projects/substation-hv-cable-termination.jpg"
                       alt="High-Voltage Substation & Power Cable Termination"
@@ -110,20 +107,23 @@ export function HeroCinemaReel() {
                       sizes="(max-width: 640px) 45vw, 22vw"
                       className="object-cover object-center"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/95 via-[#050B14]/35 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/45 to-transparent" />
                     <div className="absolute top-2 left-2">
-                      <span className="px-2 py-0.5 rounded-full bg-[#0B1F3A]/90 border border-sky-400/40 text-sky-200 text-[8px] sm:text-[9px] font-mono font-bold">
+                      <span className="px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-white text-[8px] sm:text-[9px] font-semibold">
                         Power &amp; Electrical
                       </span>
                     </div>
-                    <div className="absolute bottom-2 left-2.5 right-2.5">
-                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-snug drop-shadow">
-                        High-Voltage Substation &amp; Cable Termination
+                    <div className="absolute bottom-2 left-2.5 right-2.5 space-y-0.5">
+                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-tight drop-shadow">
+                        High-Voltage Substation &amp; Power Cable Termination
+                      </p>
+                      <p className="hidden sm:block text-[8px] md:text-[9px] text-slate-200/90 leading-snug line-clamp-2">
+                        Heavy-duty armored HV/LV power cable terminations and outdoor substation switchgear.
                       </p>
                     </div>
                   </div>
 
-                  <div className="relative rounded-xl overflow-hidden border border-white/20 bg-[#050B14]">
+                  <div className="relative rounded-xl overflow-hidden border border-white/15 bg-[#050B14]">
                     <Image
                       src="/projects/electrical-distribution-panel.jpg"
                       alt="Precision Electrical Distribution & Switchgear Panel"
@@ -133,19 +133,27 @@ export function HeroCinemaReel() {
                       sizes="(max-width: 640px) 45vw, 22vw"
                       className="object-cover object-center"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/95 via-[#050B14]/35 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/45 to-transparent" />
                     <div className="absolute top-2 left-2">
-                      <span className="px-2 py-0.5 rounded-full bg-[#0B1F3A]/90 border border-sky-400/40 text-sky-200 text-[8px] sm:text-[9px] font-mono font-bold">
-                        Switchgear Panel
+                      <span className="px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-white text-[8px] sm:text-[9px] font-semibold">
+                        Power &amp; Electrical
                       </span>
                     </div>
-                    <div className="absolute bottom-2 left-2.5 right-2.5">
-                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-snug drop-shadow">
-                        Precision Electrical Distribution &amp; Switchgear
+                    <div className="absolute bottom-2 left-2.5 right-2.5 space-y-0.5">
+                      <p className="text-[10px] sm:text-xs font-extrabold font-heading text-white leading-tight drop-shadow">
+                        Precision Electrical Distribution &amp; Switchgear Panel
+                      </p>
+                      <p className="hidden sm:block text-[8px] md:text-[9px] text-slate-200/90 leading-snug line-clamp-2">
+                        Neatly dressed industrial MCB/MCCB distribution board with structured phase wiring and safety labeling.
                       </p>
                     </div>
                   </div>
                 </div>
+
+                {/* Clean Bottom Footer Tagline */}
+                <p className="text-[8px] sm:text-[9px] font-mono tracking-wider text-slate-300 px-1 shrink-0">
+                  POWER SYSTEMS &nbsp;|&nbsp; SWITCHGEAR &nbsp;|&nbsp; CABLE TERMINATION
+                </p>
               </div>
             ) : (
               <>
